@@ -134,7 +134,7 @@
     <p class="small">Record of work completed, what it produced, and what is waiting on whom. Updated manually — the number at the top of each section is the count in that table.</p>
     <div class="meta-row">
       <span>trocglobal.com</span>
-      <span>Last updated: November 17, 2026</span>
+      <span>Last updated: December 15, 2026</span>
       <span><a href="../">← Live dashboard</a></span>
       <span><a href="seo-report-2026-09-09.html">Performance report, Sep 9</a></span>
       <span><a href="kpi-plan-2026-08-en.html">Performance &amp; Recovery Plan</a></span>
@@ -144,9 +144,9 @@
 
   <section>
     <div class="counts">
-      <div class="count"><span class="n n-done">73</span><span class="l">Completed</span></div>
+      <div class="count"><span class="n n-done">79</span><span class="l">Completed</span></div>
       <div class="count"><span class="n n-block">10</span><span class="l">Blocked on access</span></div>
-      <div class="count"><span class="n n-next">11</span><span class="l">Next up</span></div>
+      <div class="count"><span class="n n-next">16</span><span class="l">Next up</span></div>
       <div class="count"><span class="n n-watch">8</span><span class="l">Watching</span></div>
     </div>
 
@@ -159,8 +159,23 @@
   <!-- ================= COMPLETED ================= -->
   <section>
     <div class="sec-head">
-      <span class="eyebrow">Completed · 51 items</span>
+      <span class="eyebrow">Completed · 57 items</span>
       <h2>Work done</h2>
+    </div>
+
+    <h3 style="font-size:1rem">Landing pages &amp; email</h3>
+    <div class="t-wrap">
+      <table>
+        <thead><tr><th>Date</th><th>Work</th><th>Outcome</th><th>Status</th></tr></thead>
+        <tbody>
+            <tr><td class="date">Dec 15</td><td><strong>CES 2027 landing: meeting scheduler replaced with a HubSpot form</strong><br><span class="small"><a href="https://landingstroc.github.io/ces-2027-landing/">ces-2027-landing</a> &middot; form 452387c7</span></td><td>The HubSpot calendar in the hero and in the closing section is now the meeting-request form, styled to the page. <strong>Eight lines of copy that promised a live calendar and instant confirmation were rewritten</strong> so the page no longer promises what the form does not do. Mia Ashford, Director of Business Development, added to &ldquo;Who you&rsquo;ll meet&rdquo; from the Capabilities Brief. Live check: 2 forms render, reCAPTCHA valid, 0 JS errors.</td><td><span class="chip c-done">Live</span></td></tr>
+            <tr><td class="date">Dec 11</td><td><strong>ARKI thank-you page with the landing&rsquo;s key visual</strong><br><span class="small"><a href="https://trocglobal.com/arki-2026/thanks/">/arki-2026/thanks/</a></span></td><td>Same event bar, header, hero photo and footer as the landing; copy taken from the landing&rsquo;s own confirmation message. The form now sends people there after submitting. GTM, Google Ads and Meta Pixel each load once on the page, so it can carry the conversion.</td><td><span class="chip c-done">Live</span></td></tr>
+            <tr><td class="date">Dec 10</td><td><strong>VIBA at ARKI landing moved to trocglobal.com</strong><br><span class="small"><a href="https://trocglobal.com/viba-arki-2026/">/viba-arki-2026/</a> &middot; form 2679efa2</span></td><td>Copied 1:1 from the Netlify original, which was verified identical to the supplied HTML, with its 7 original images and its &ldquo;Got it.&rdquo; page. The Netlify form, which would not work on WP Engine, was replaced with the HubSpot form styled as the original. <strong>The meeting day and time picker was removed</strong> because the HubSpot form has no fields to receive it. GTM, Ads and Pixel each load once.</td><td><span class="chip c-done">Live</span></td></tr>
+            <tr><td class="date">Dec 10</td><td><strong>Careers newsletter: compact header with the original logo</strong><br><span class="small"><a href="https://landingstroc.github.io/troc-careers-newsletter/">troc-careers-newsletter</a></span></td><td>The supplied logo file carried large white margins that made the header tall. Only the margin was trimmed; the logo itself is unscaled. Header height roughly halved. Preview and HubSpot email template both updated.</td><td><span class="chip c-done">Published</span></td></tr>
+            <tr><td class="date">Dec 9</td><td><strong>ARKI 2026 Automated Retail Services landing built and published</strong><br><span class="small"><a href="https://trocglobal.com/arki-2026/">/arki-2026/</a> &middot; form a5a804d5</span></td><td>Rebuilt 1:1 from the supplied HTML and CSS. The reference site (<code>*.chatgpt.site</code>) is blocked by the corporate firewall, so <strong>all 17 images were extracted losslessly from the supplied PDF</strong> rather than recreated. HubSpot form connected and styled to the design; GTM added, loading only on trocglobal.com. Live check: 21 files size-matched, GTM, Ads and Pixel load once each, 0 JS errors.</td><td><span class="chip c-done">Live</span></td></tr>
+            <tr><td class="date">Dec 9</td><td><strong>Careers newsletter: original logo and the smart-vending footer</strong><br><span class="small">HubSpot email template + live preview</span></td><td>Header logo swapped for the original T-ROC logo. Footer rebuilt to match the <code>/smart-vending-30-day-pilot-c/</code> page, keeping the unsubscribe links and company address that HubSpot and CAN-SPAM require.</td><td><span class="chip c-done">Published</span></td></tr>
+        </tbody>
+      </table>
     </div>
 
     <h3 style="font-size:1rem">Content &amp; on-site</h3>
@@ -473,7 +488,7 @@
   <!-- ================= NEXT ================= -->
   <section>
     <div class="sec-head">
-      <span class="eyebrow">Next up · 6 items</span>
+      <span class="eyebrow">Next up · 11 items</span>
       <h2>Ready to start, in priority order</h2>
     </div>
 
@@ -490,6 +505,11 @@
           <tr><td class="date">7</td><td><strong>Trace the 90 unexplained 404s</strong></td><td>Not from the prune list &mdash; source unknown.</td><td>Nothing</td></tr>
           <tr><td class="date">8</td><td><strong>Submit the disavow</strong></td><td>Spam network confirmed, but no longer urgent: referring domains are falling on their own, 3,654 in July to 3,291 now, at about seven a day. Hygiene, not growth.</td><td>Search Console owner</td></tr>
           <tr><td class="date">9</td><td><strong>Rotate the service account key</strong></td><td>The credential was shared in chat and should be replaced.</td><td>Google Cloud access</td></tr>
+          <tr><td class="date">10</td><td><strong>Send one real test submission on each new landing form</strong><br><span class="small">ARKI, VIBA at ARKI, CES 2027</span></td><td>None of the three forms was submitted during setup, to avoid creating fake leads. Confirms each lead lands in HubSpot and each redirect ends on the right page.</td><td>Marketing team</td></tr>
+          <tr><td class="date">11</td><td><strong>HubSpot form fixes for the event landings</strong><br><span class="small">VIBA &middot; ARKI &middot; CES</span></td><td>VIBA: option &ldquo;Emply Support&rdquo; is misspelled, and there are no fields for meeting day, time or lead source. ARKI: the form redirect still pointed at the homepage at last check; it should be <code>/arki-2026/thanks/</code>. CES: step 2 asks for &ldquo;your priority&rdquo; but the form has no field for it.</td><td><span class="chip c-next">HubSpot form edits</span></td></tr>
+          <tr><td class="date">12</td><td><strong>CES 2027: thank-you page and tracking</strong></td><td>The form redirects to the homepage, and the page carries no GTM, so CES leads cannot be counted as conversions. Moving it to trocglobal.com would add GTM as on ARKI and VIBA.</td><td><span class="chip c-next">Your decision</span></td></tr>
+          <tr><td class="date">13</td><td><strong>Upload the newsletter images to HubSpot</strong></td><td><code>careers-logo-header.png</code> and <code>footer-logo-white.png</code> to Files &rarr; &ldquo;Email images&rdquo;, names unchanged. The template points at them.</td><td>HubSpot access</td></tr>
+          <tr><td class="date">14</td><td><strong>Rotate the WP Engine SFTP password</strong></td><td>The credential was shared in chat and should be replaced.</td><td>WP Engine access</td></tr>
         </tbody>
       </table>
     </div>
