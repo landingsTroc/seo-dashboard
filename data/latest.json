@@ -1,22 +1,22 @@
 {
-  "generatedAt": "2026-12-16T16:39:52.201Z",
+  "generatedAt": "2026-12-17T15:55:39.271Z",
   "target": "trocglobal.com",
   "scope": "subdomains · US",
   "sources": {
     "ahrefs": {
-      "ok": true,
+      "ok": false,
       "error": null,
       "asOf": "2026-12-16T16:39:52.201Z"
     },
     "pageSpeed": {
       "ok": true,
       "error": null,
-      "asOf": "2026-12-16T16:39:52.201Z"
+      "asOf": "2026-12-17T15:55:39.271Z"
     },
     "searchConsole": {
       "ok": true,
       "error": null,
-      "asOf": "2026-12-16T16:39:52.201Z"
+      "asOf": "2026-12-17T15:55:39.271Z"
     }
   },
   "summary": {
@@ -535,20 +535,20 @@
     "mobile": {
       "strategy": "mobile",
       "overall": "AVERAGE",
-      "lcp": 2001,
+      "lcp": 2015,
       "cls": 7,
-      "inp": 153,
+      "inp": 155,
       "inpScope": "url",
-      "performanceScore": 93
+      "performanceScore": 92
     },
     "desktop": {
       "strategy": "desktop",
       "overall": "AVERAGE",
-      "lcp": 2831,
-      "cls": 15,
-      "inp": 77,
+      "lcp": 2843,
+      "cls": 16,
+      "inp": 76,
       "inpScope": "url",
-      "performanceScore": 100
+      "performanceScore": 80
     }
   },
   "ahrefsHistory": [
@@ -908,19 +908,19 @@
   "searchConsole": {
     "siteUrl": "https://trocglobal.com/",
     "dateRange": {
-      "startDate": "2026-09-14",
-      "endDate": "2026-12-13"
+      "startDate": "2026-09-15",
+      "endDate": "2026-12-14"
     },
     "pageQueries": [
       {
         "page": "https://trocglobal.com/company/",
         "pageCtr": 0.72,
-        "pagePosition": 4.7,
-        "pageImpressions": 26926,
-        "namedQueryCount": 212,
-        "namedImpressions": 18654,
-        "anonymizedImpressions": 8272,
-        "anonymizedPct": 30.7,
+        "pagePosition": 4.6,
+        "pageImpressions": 26010,
+        "namedQueryCount": 217,
+        "namedImpressions": 18072,
+        "anonymizedImpressions": 7938,
+        "anonymizedPct": 30.5,
         "topQueries": [
           {
             "query": "\"robert bronshteyn\" \"t-roc - the revenue optimization companies\"",
@@ -928,63 +928,63 @@
             "impressions": 5056,
             "ctr": 0,
             "position": 4.4,
-            "shareOfPageImpressions": 18.78
-          },
-          {
-            "query": "what is the industry of troc.com",
-            "clicks": 0,
-            "impressions": 1735,
-            "ctr": 0,
-            "position": 6,
-            "shareOfPageImpressions": 6.44
+            "shareOfPageImpressions": 19.44
           },
           {
             "query": "troc",
             "clicks": 6,
-            "impressions": 1697,
+            "impressions": 1720,
             "ctr": 0.35,
             "position": 3.1,
-            "shareOfPageImpressions": 6.3
+            "shareOfPageImpressions": 6.61
+          },
+          {
+            "query": "what is the industry of troc.com",
+            "clicks": 0,
+            "impressions": 1589,
+            "ctr": 0,
+            "position": 5.8,
+            "shareOfPageImpressions": 6.11
+          },
+          {
+            "query": "t-roc",
+            "clicks": 10,
+            "impressions": 1276,
+            "ctr": 0.78,
+            "position": 2.7,
+            "shareOfPageImpressions": 4.91
           },
           {
             "query": "what is the company name for troc.com",
             "clicks": 0,
-            "impressions": 1300,
+            "impressions": 1136,
             "ctr": 0,
             "position": 2,
-            "shareOfPageImpressions": 4.83
+            "shareOfPageImpressions": 4.37
           },
           {
-            "query": "t-roc",
-            "clicks": 11,
-            "impressions": 1284,
-            "ctr": 0.86,
-            "position": 2.7,
-            "shareOfPageImpressions": 4.77
+            "query": "t roc",
+            "clicks": 3,
+            "impressions": 1059,
+            "ctr": 0.28,
+            "position": 3.1,
+            "shareOfPageImpressions": 4.07
           },
           {
             "query": "who is the ceo of troc.com",
             "clicks": 0,
-            "impressions": 1185,
+            "impressions": 1059,
             "ctr": 0,
-            "position": 3.8,
-            "shareOfPageImpressions": 4.4
+            "position": 3.7,
+            "shareOfPageImpressions": 4.07
           },
           {
             "query": "number of employees at troc.com",
             "clicks": 0,
-            "impressions": 1141,
+            "impressions": 1047,
             "ctr": 0,
-            "position": 9.2,
-            "shareOfPageImpressions": 4.24
-          },
-          {
-            "query": "t roc",
-            "clicks": 4,
-            "impressions": 1063,
-            "ctr": 0.38,
-            "position": 3.2,
-            "shareOfPageImpressions": 3.95
+            "position": 9.1,
+            "shareOfPageImpressions": 4.03
           },
           {
             "query": "\"robert bronshteyn\" \"t-roc - the revenue optimization companies\" phone fax",
@@ -992,23 +992,23 @@
             "impressions": 550,
             "ctr": 0,
             "position": 3.4,
-            "shareOfPageImpressions": 2.04
+            "shareOfPageImpressions": 2.11
           },
           {
             "query": "troc global",
             "clicks": 4,
-            "impressions": 450,
-            "ctr": 0.89,
+            "impressions": 441,
+            "ctr": 0.91,
             "position": 1.6,
-            "shareOfPageImpressions": 1.67
+            "shareOfPageImpressions": 1.7
           },
           {
             "query": "troc.com founded",
             "clicks": 0,
-            "impressions": 442,
+            "impressions": 387,
             "ctr": 0,
-            "position": 10.2,
-            "shareOfPageImpressions": 1.64
+            "position": 10.1,
+            "shareOfPageImpressions": 1.49
           },
           {
             "query": "how much money has troc.com raised",
@@ -1016,83 +1016,83 @@
             "impressions": 285,
             "ctr": 0,
             "position": 9.8,
-            "shareOfPageImpressions": 1.06
+            "shareOfPageImpressions": 1.1
           }
         ]
       },
       {
         "page": "https://trocglobal.com/different-types-of-brand-ambassadors-2/",
-        "pageCtr": 0.32,
-        "pagePosition": 8.6,
-        "pageImpressions": 25228,
-        "namedQueryCount": 388,
-        "namedImpressions": 4700,
-        "anonymizedImpressions": 20528,
-        "anonymizedPct": 81.4,
+        "pageCtr": 0.31,
+        "pagePosition": 8.7,
+        "pageImpressions": 25174,
+        "namedQueryCount": 393,
+        "namedImpressions": 4721,
+        "anonymizedImpressions": 20453,
+        "anonymizedPct": 81.2,
         "topQueries": [
           {
             "query": "types of brand ambassador",
             "clicks": 0,
-            "impressions": 336,
+            "impressions": 338,
             "ctr": 0,
             "position": 3.5,
-            "shareOfPageImpressions": 1.33
+            "shareOfPageImpressions": 1.34
           },
           {
             "query": "brand ambassador examples",
             "clicks": 1,
-            "impressions": 316,
-            "ctr": 0.32,
-            "position": 24.9,
-            "shareOfPageImpressions": 1.25
+            "impressions": 319,
+            "ctr": 0.31,
+            "position": 24.8,
+            "shareOfPageImpressions": 1.27
           },
           {
             "query": "types of ambassadors",
             "clicks": 0,
-            "impressions": 305,
+            "impressions": 313,
             "ctr": 0,
-            "position": 9.8,
-            "shareOfPageImpressions": 1.21
+            "position": 10,
+            "shareOfPageImpressions": 1.24
           },
           {
             "query": "brand ambassador",
             "clicks": 0,
             "impressions": 198,
             "ctr": 0,
-            "position": 29.2,
-            "shareOfPageImpressions": 0.78
-          },
-          {
-            "query": "another word for brand ambassador",
-            "clicks": 0,
-            "impressions": 152,
-            "ctr": 0,
-            "position": 4.8,
-            "shareOfPageImpressions": 0.6
+            "position": 29.3,
+            "shareOfPageImpressions": 0.79
           },
           {
             "query": "retail brand ambassadors",
             "clicks": 0,
-            "impressions": 148,
+            "impressions": 152,
             "ctr": 0,
-            "position": 31.8,
-            "shareOfPageImpressions": 0.59
+            "position": 32,
+            "shareOfPageImpressions": 0.6
+          },
+          {
+            "query": "another word for brand ambassador",
+            "clicks": 0,
+            "impressions": 150,
+            "ctr": 0,
+            "position": 4.9,
+            "shareOfPageImpressions": 0.6
           },
           {
             "query": "brand ambassadors",
             "clicks": 0,
-            "impressions": 138,
+            "impressions": 140,
             "ctr": 0,
-            "position": 37.7,
-            "shareOfPageImpressions": 0.55
+            "position": 38,
+            "shareOfPageImpressions": 0.56
           },
           {
             "query": "advocate vs ambassador",
             "clicks": 0,
-            "impressions": 117,
+            "impressions": 120,
             "ctr": 0,
             "position": 25.6,
-            "shareOfPageImpressions": 0.46
+            "shareOfPageImpressions": 0.48
           },
           {
             "query": "list brands in boat stabilizers that have successfully utilized influencer marketing or brand ambassador programs to enhance their visibility.",
@@ -1113,17 +1113,17 @@
           {
             "query": "what is a brand representative",
             "clicks": 0,
-            "impressions": 89,
+            "impressions": 87,
             "ctr": 0,
-            "position": 13.5,
+            "position": 13.3,
             "shareOfPageImpressions": 0.35
           },
           {
             "query": "brand representative",
             "clicks": 0,
-            "impressions": 76,
+            "impressions": 75,
             "ctr": 0,
-            "position": 30.8,
+            "position": 31.2,
             "shareOfPageImpressions": 0.3
           }
         ]
@@ -1132,19 +1132,19 @@
         "page": "https://trocglobal.com/contact/",
         "pageCtr": 0.71,
         "pagePosition": 6.6,
-        "pageImpressions": 15584,
-        "namedQueryCount": 214,
-        "namedImpressions": 9703,
-        "anonymizedImpressions": 5881,
-        "anonymizedPct": 37.7,
+        "pageImpressions": 15056,
+        "namedQueryCount": 212,
+        "namedImpressions": 9311,
+        "anonymizedImpressions": 5745,
+        "anonymizedPct": 38.2,
         "topQueries": [
           {
             "query": "number of employees at troc.com",
             "clicks": 0,
-            "impressions": 1455,
+            "impressions": 1350,
             "ctr": 0,
-            "position": 8.3,
-            "shareOfPageImpressions": 9.34
+            "position": 8.5,
+            "shareOfPageImpressions": 8.97
           },
           {
             "query": "\"robert bronshteyn\" \"t-roc - the revenue optimization companies\"",
@@ -1152,47 +1152,39 @@
             "impressions": 1333,
             "ctr": 0,
             "position": 5.8,
-            "shareOfPageImpressions": 8.55
+            "shareOfPageImpressions": 8.85
           },
           {
             "query": "troc.com customer service phone number",
             "clicks": 0,
-            "impressions": 1161,
+            "impressions": 1044,
             "ctr": 0,
             "position": 1.5,
-            "shareOfPageImpressions": 7.45
+            "shareOfPageImpressions": 6.93
           },
           {
             "query": "troc",
             "clicks": 3,
-            "impressions": 1015,
-            "ctr": 0.3,
+            "impressions": 1041,
+            "ctr": 0.29,
             "position": 1.7,
-            "shareOfPageImpressions": 6.51
+            "shareOfPageImpressions": 6.91
           },
           {
             "query": "what is the company name for troc.com",
             "clicks": 0,
-            "impressions": 990,
+            "impressions": 865,
             "ctr": 0,
             "position": 9.1,
-            "shareOfPageImpressions": 6.35
+            "shareOfPageImpressions": 5.75
           },
           {
             "query": "trixogroup.com customer service phone number",
             "clicks": 0,
-            "impressions": 526,
+            "impressions": 486,
             "ctr": 0,
-            "position": 9.5,
-            "shareOfPageImpressions": 3.38
-          },
-          {
-            "query": "troc global",
-            "clicks": 5,
-            "impressions": 444,
-            "ctr": 1.13,
-            "position": 1.5,
-            "shareOfPageImpressions": 2.85
+            "position": 9.4,
+            "shareOfPageImpressions": 3.23
           },
           {
             "query": "\"robert bronshteyn\" \"t-roc - the revenue optimization companies\" phone fax",
@@ -1200,83 +1192,91 @@
             "impressions": 439,
             "ctr": 0,
             "position": 6,
-            "shareOfPageImpressions": 2.82
+            "shareOfPageImpressions": 2.92
+          },
+          {
+            "query": "troc global",
+            "clicks": 5,
+            "impressions": 435,
+            "ctr": 1.15,
+            "position": 1.5,
+            "shareOfPageImpressions": 2.89
           },
           {
             "query": "t roc",
             "clicks": 2,
-            "impressions": 297,
-            "ctr": 0.67,
+            "impressions": 295,
+            "ctr": 0.68,
             "position": 1.7,
-            "shareOfPageImpressions": 1.91
+            "shareOfPageImpressions": 1.96
           },
           {
             "query": "t-roc global",
             "clicks": 3,
-            "impressions": 284,
+            "impressions": 282,
             "ctr": 1.06,
             "position": 1.5,
-            "shareOfPageImpressions": 1.82
+            "shareOfPageImpressions": 1.87
           },
           {
             "query": "t-roc",
             "clicks": 3,
-            "impressions": 234,
+            "impressions": 235,
             "ctr": 1.28,
             "position": 1.5,
-            "shareOfPageImpressions": 1.5
+            "shareOfPageImpressions": 1.56
           },
           {
             "query": "trocglobal.com",
             "clicks": 0,
-            "impressions": 190,
+            "impressions": 188,
             "ctr": 0,
             "position": 1,
-            "shareOfPageImpressions": 1.22
+            "shareOfPageImpressions": 1.25
           }
         ]
       },
       {
         "page": "https://trocglobal.com/walmart-2026-annual-report-takeaways/",
-        "pageCtr": 0.31,
-        "pagePosition": 6.5,
-        "pageImpressions": 15078,
-        "namedQueryCount": 206,
-        "namedImpressions": 3415,
-        "anonymizedImpressions": 11663,
-        "anonymizedPct": 77.4,
+        "pageCtr": 0.32,
+        "pagePosition": 6.6,
+        "pageImpressions": 14177,
+        "namedQueryCount": 204,
+        "namedImpressions": 3143,
+        "anonymizedImpressions": 11034,
+        "anonymizedPct": 77.8,
         "topQueries": [
           {
             "query": "massmart walmart transaction expert report 2026",
             "clicks": 0,
-            "impressions": 2339,
+            "impressions": 2083,
             "ctr": 0,
             "position": 4.5,
-            "shareOfPageImpressions": 15.51
+            "shareOfPageImpressions": 14.69
           },
           {
             "query": "walmart 2026 annual report",
             "clicks": 0,
-            "impressions": 230,
+            "impressions": 227,
             "ctr": 0,
             "position": 9.3,
-            "shareOfPageImpressions": 1.53
+            "shareOfPageImpressions": 1.6
           },
           {
             "query": "walmart annual report 2026",
             "clicks": 0,
-            "impressions": 115,
+            "impressions": 109,
             "ctr": 0,
-            "position": 9.1,
-            "shareOfPageImpressions": 0.76
+            "position": 9.2,
+            "shareOfPageImpressions": 0.77
           },
           {
             "query": "walmart",
             "clicks": 0,
-            "impressions": 84,
+            "impressions": 83,
             "ctr": 0,
-            "position": 9.2,
-            "shareOfPageImpressions": 0.56
+            "position": 9.3,
+            "shareOfPageImpressions": 0.59
           },
           {
             "query": "walmart wmt retail sector outlook and consumer spending trends october 2026",
@@ -1284,7 +1284,7 @@
             "impressions": 46,
             "ctr": 0,
             "position": 6.7,
-            "shareOfPageImpressions": 0.31
+            "shareOfPageImpressions": 0.32
           },
           {
             "query": "walmart company overview latest 2026",
@@ -1292,7 +1292,7 @@
             "impressions": 38,
             "ctr": 0,
             "position": 8.9,
-            "shareOfPageImpressions": 0.25
+            "shareOfPageImpressions": 0.27
           },
           {
             "query": "walmart strategy 2026",
@@ -1300,7 +1300,7 @@
             "impressions": 31,
             "ctr": 3.23,
             "position": 7.3,
-            "shareOfPageImpressions": 0.21
+            "shareOfPageImpressions": 0.22
           },
           {
             "query": "evaluate the digital commerce company walmart on ai in ecommerce",
@@ -1308,7 +1308,7 @@
             "impressions": 24,
             "ctr": 0,
             "position": 5.5,
-            "shareOfPageImpressions": 0.16
+            "shareOfPageImpressions": 0.17
           },
           {
             "query": "walmart company overview 2026",
@@ -1316,7 +1316,7 @@
             "impressions": 22,
             "ctr": 0,
             "position": 8.6,
-            "shareOfPageImpressions": 0.15
+            "shareOfPageImpressions": 0.16
           },
           {
             "query": "evaluate the broad retail company walmart on retail fundamentals and nonstore channels",
@@ -1324,7 +1324,7 @@
             "impressions": 18,
             "ctr": 0,
             "position": 3.7,
-            "shareOfPageImpressions": 0.12
+            "shareOfPageImpressions": 0.13
           },
           {
             "query": "evaluate the business-to-business retail company walmart on office technology",
@@ -1332,7 +1332,7 @@
             "impressions": 18,
             "ctr": 0,
             "position": 9.1,
-            "shareOfPageImpressions": 0.12
+            "shareOfPageImpressions": 0.13
           },
           {
             "query": "walmart's strategic push to be tech-forward ai-first innovator 2026",
@@ -1345,175 +1345,67 @@
         ]
       },
       {
-        "page": "https://trocglobal.com/store-resets-a-complete-guide-to-boosting-retail-sales/",
-        "pageCtr": 0.16,
-        "pagePosition": 9.9,
-        "pageImpressions": 11768,
-        "namedQueryCount": 110,
-        "namedImpressions": 7755,
-        "anonymizedImpressions": 4013,
-        "anonymizedPct": 34.1,
-        "topQueries": [
-          {
-            "query": "store reset",
-            "clicks": 1,
-            "impressions": 766,
-            "ctr": 0.13,
-            "position": 3.1,
-            "shareOfPageImpressions": 6.51
-          },
-          {
-            "query": "store resets",
-            "clicks": 2,
-            "impressions": 428,
-            "ctr": 0.47,
-            "position": 1.8,
-            "shareOfPageImpressions": 3.64
-          },
-          {
-            "query": "retail reset",
-            "clicks": 0,
-            "impressions": 399,
-            "ctr": 0,
-            "position": 9.5,
-            "shareOfPageImpressions": 3.39
-          },
-          {
-            "query": "multi-location retail resets",
-            "clicks": 0,
-            "impressions": 379,
-            "ctr": 0,
-            "position": 17.1,
-            "shareOfPageImpressions": 3.22
-          },
-          {
-            "query": "retail planogram reset company",
-            "clicks": 0,
-            "impressions": 350,
-            "ctr": 0,
-            "position": 18,
-            "shareOfPageImpressions": 2.97
-          },
-          {
-            "query": "store reset services",
-            "clicks": 0,
-            "impressions": 345,
-            "ctr": 0,
-            "position": 10.2,
-            "shareOfPageImpressions": 2.93
-          },
-          {
-            "query": "grocery store reset services",
-            "clicks": 0,
-            "impressions": 336,
-            "ctr": 0,
-            "position": 11,
-            "shareOfPageImpressions": 2.86
-          },
-          {
-            "query": "retail merchandising resets",
-            "clicks": 0,
-            "impressions": 324,
-            "ctr": 0,
-            "position": 6.1,
-            "shareOfPageImpressions": 2.75
-          },
-          {
-            "query": "category reset services",
-            "clicks": 0,
-            "impressions": 301,
-            "ctr": 0,
-            "position": 16.7,
-            "shareOfPageImpressions": 2.56
-          },
-          {
-            "query": "retail store reset logistics",
-            "clicks": 0,
-            "impressions": 283,
-            "ctr": 0,
-            "position": 16.2,
-            "shareOfPageImpressions": 2.4
-          },
-          {
-            "query": "planogram reset services",
-            "clicks": 0,
-            "impressions": 279,
-            "ctr": 0,
-            "position": 23.9,
-            "shareOfPageImpressions": 2.37
-          },
-          {
-            "query": "store resetters",
-            "clicks": 0,
-            "impressions": 267,
-            "ctr": 0,
-            "position": 13.3,
-            "shareOfPageImpressions": 2.27
-          }
-        ]
-      },
-      {
         "page": "https://trocglobal.com/merchandising-inventory/",
         "pageCtr": 0.12,
         "pagePosition": 8.1,
-        "pageImpressions": 11579,
-        "namedQueryCount": 135,
-        "namedImpressions": 4569,
-        "anonymizedImpressions": 7010,
-        "anonymizedPct": 60.5,
+        "pageImpressions": 11408,
+        "namedQueryCount": 136,
+        "namedImpressions": 4444,
+        "anonymizedImpressions": 6964,
+        "anonymizedPct": 61,
         "topQueries": [
           {
             "query": "merchandise inventory souvenir booth cost retail price stock data model",
             "clicks": 0,
-            "impressions": 1021,
+            "impressions": 901,
             "ctr": 0,
-            "position": 8.5,
-            "shareOfPageImpressions": 8.82
+            "position": 8.4,
+            "shareOfPageImpressions": 7.9
           },
           {
             "query": "merchandise inventory",
             "clicks": 1,
-            "impressions": 829,
+            "impressions": 841,
             "ctr": 0.12,
-            "position": 12,
-            "shareOfPageImpressions": 7.16
+            "position": 11.9,
+            "shareOfPageImpressions": 7.37
           },
           {
             "query": "merchandise inventory includes",
             "clicks": 0,
-            "impressions": 257,
+            "impressions": 254,
             "ctr": 0,
             "position": 8.8,
-            "shareOfPageImpressions": 2.22
+            "shareOfPageImpressions": 2.23
           },
           {
             "query": "what is merchandise inventory",
             "clicks": 0,
             "impressions": 241,
             "ctr": 0,
-            "position": 8.4,
-            "shareOfPageImpressions": 2.08
+            "position": 8.3,
+            "shareOfPageImpressions": 2.11
           },
           {
             "query": "merchandising inventory",
             "clicks": 0,
             "impressions": 198,
             "ctr": 0,
-            "position": 6.3,
-            "shareOfPageImpressions": 1.71
+            "position": 6.4,
+            "shareOfPageImpressions": 1.74
           },
           {
             "query": "merchandise inventory management",
             "clicks": 0,
-            "impressions": 159,
+            "impressions": 162,
             "ctr": 0,
-            "position": 4.6,
-            "shareOfPageImpressions": 1.37
+            "position": 4.8,
+            "shareOfPageImpressions": 1.42
           },
           {
             "query": "merchandise inventory includes:",
             "clicks": 0,
-            "impressions": 144,
+            "impressions": 142,
             "ctr": 0,
             "position": 8.6,
             "shareOfPageImpressions": 1.24
@@ -1524,88 +1416,88 @@
             "impressions": 116,
             "ctr": 0,
             "position": 7.7,
-            "shareOfPageImpressions": 1
+            "shareOfPageImpressions": 1.02
           },
           {
             "query": "what is merchandise inventory in accounting",
             "clicks": 0,
-            "impressions": 101,
+            "impressions": 103,
             "ctr": 0,
             "position": 8.1,
-            "shareOfPageImpressions": 0.87
+            "shareOfPageImpressions": 0.9
           },
           {
             "query": "merchandising stock meaning",
             "clicks": 0,
-            "impressions": 100,
+            "impressions": 94,
             "ctr": 0,
             "position": 7,
-            "shareOfPageImpressions": 0.86
+            "shareOfPageImpressions": 0.82
           },
           {
             "query": "what does merchandising stock mean",
             "clicks": 0,
-            "impressions": 66,
+            "impressions": 68,
             "ctr": 0,
-            "position": 6.8,
-            "shareOfPageImpressions": 0.57
+            "position": 6.9,
+            "shareOfPageImpressions": 0.6
           },
           {
-            "query": "stock merchandising",
+            "query": "merchandising operations",
             "clicks": 0,
-            "impressions": 58,
+            "impressions": 57,
             "ctr": 0,
-            "position": 12.5,
+            "position": 21.5,
             "shareOfPageImpressions": 0.5
           }
         ]
       },
       {
         "page": "https://trocglobal.com/aisle-end-cap/",
-        "pageCtr": 0.06,
+        "pageCtr": 0.07,
         "pagePosition": 8.7,
-        "pageImpressions": 10643,
+        "pageImpressions": 10739,
         "namedQueryCount": 214,
-        "namedImpressions": 7473,
-        "anonymizedImpressions": 3170,
-        "anonymizedPct": 29.8,
+        "namedImpressions": 7557,
+        "anonymizedImpressions": 3182,
+        "anonymizedPct": 29.6,
         "topQueries": [
           {
             "query": "end cap display",
             "clicks": 0,
-            "impressions": 481,
+            "impressions": 486,
             "ctr": 0,
-            "position": 10.5,
-            "shareOfPageImpressions": 4.52
+            "position": 10.4,
+            "shareOfPageImpressions": 4.53
           },
           {
             "query": "end cap meaning",
             "clicks": 0,
-            "impressions": 383,
+            "impressions": 396,
             "ctr": 0,
-            "position": 5.1,
-            "shareOfPageImpressions": 3.6
+            "position": 4.9,
+            "shareOfPageImpressions": 3.69
           },
           {
             "query": "end aisle display",
             "clicks": 0,
-            "impressions": 277,
+            "impressions": 280,
             "ctr": 0,
             "position": 7.2,
-            "shareOfPageImpressions": 2.6
+            "shareOfPageImpressions": 2.61
           },
           {
             "query": "end cap display in florida",
             "clicks": 0,
-            "impressions": 272,
+            "impressions": 273,
             "ctr": 0,
-            "position": 7.6,
-            "shareOfPageImpressions": 2.56
+            "position": 7.8,
+            "shareOfPageImpressions": 2.54
           },
           {
             "query": "end cap display in texas",
             "clicks": 0,
-            "impressions": 261,
+            "impressions": 263,
             "ctr": 0,
             "position": 14.1,
             "shareOfPageImpressions": 2.45
@@ -1613,126 +1505,126 @@
           {
             "query": "store end cap",
             "clicks": 0,
-            "impressions": 250,
+            "impressions": 255,
             "ctr": 0,
-            "position": 13.3,
-            "shareOfPageImpressions": 2.35
+            "position": 13.2,
+            "shareOfPageImpressions": 2.37
           },
           {
             "query": "endcap display solutions",
             "clicks": 0,
-            "impressions": 210,
+            "impressions": 211,
             "ctr": 0,
-            "position": 15.4,
-            "shareOfPageImpressions": 1.97
+            "position": 15.1,
+            "shareOfPageImpressions": 1.96
           },
           {
             "query": "end aisle displays",
             "clicks": 0,
-            "impressions": 189,
+            "impressions": 193,
             "ctr": 0,
             "position": 9.5,
-            "shareOfPageImpressions": 1.78
-          },
-          {
-            "query": "endcap display",
-            "clicks": 0,
-            "impressions": 183,
-            "ctr": 0,
-            "position": 18,
-            "shareOfPageImpressions": 1.72
+            "shareOfPageImpressions": 1.8
           },
           {
             "query": "end cap display in new york",
             "clicks": 0,
-            "impressions": 180,
+            "impressions": 185,
             "ctr": 0,
-            "position": 5.5,
-            "shareOfPageImpressions": 1.69
+            "position": 5.6,
+            "shareOfPageImpressions": 1.72
           },
           {
             "query": "end of aisle display",
             "clicks": 0,
-            "impressions": 180,
+            "impressions": 184,
             "ctr": 0,
-            "position": 5.5,
-            "shareOfPageImpressions": 1.69
+            "position": 5.4,
+            "shareOfPageImpressions": 1.71
+          },
+          {
+            "query": "endcap display",
+            "clicks": 0,
+            "impressions": 184,
+            "ctr": 0,
+            "position": 18.1,
+            "shareOfPageImpressions": 1.71
           },
           {
             "query": "what is an endcap",
             "clicks": 0,
-            "impressions": 157,
+            "impressions": 165,
             "ctr": 0,
-            "position": 5.9,
-            "shareOfPageImpressions": 1.48
+            "position": 5.6,
+            "shareOfPageImpressions": 1.54
           }
         ]
       },
       {
         "page": "https://trocglobal.com/in-store-brand-activation/",
-        "pageCtr": 0.23,
+        "pageCtr": 0.22,
         "pagePosition": 9.6,
-        "pageImpressions": 10016,
-        "namedQueryCount": 236,
-        "namedImpressions": 5893,
-        "anonymizedImpressions": 4123,
-        "anonymizedPct": 41.2,
+        "pageImpressions": 9978,
+        "namedQueryCount": 239,
+        "namedImpressions": 5929,
+        "anonymizedImpressions": 4049,
+        "anonymizedPct": 40.6,
         "topQueries": [
           {
             "query": "retail activation",
             "clicks": 0,
-            "impressions": 610,
+            "impressions": 607,
             "ctr": 0,
-            "position": 12.9,
-            "shareOfPageImpressions": 6.09
+            "position": 13,
+            "shareOfPageImpressions": 6.08
           },
           {
             "query": "retail activations",
             "clicks": 0,
-            "impressions": 512,
+            "impressions": 511,
             "ctr": 0,
-            "position": 13.8,
-            "shareOfPageImpressions": 5.11
+            "position": 13.9,
+            "shareOfPageImpressions": 5.12
           },
           {
             "query": "retail brand activation",
             "clicks": 1,
-            "impressions": 363,
-            "ctr": 0.28,
-            "position": 9.6,
-            "shareOfPageImpressions": 3.62
+            "impressions": 367,
+            "ctr": 0.27,
+            "position": 9.7,
+            "shareOfPageImpressions": 3.68
           },
           {
             "query": "in store activations",
             "clicks": 0,
-            "impressions": 271,
+            "impressions": 273,
             "ctr": 0,
-            "position": 10.5,
-            "shareOfPageImpressions": 2.71
+            "position": 10.4,
+            "shareOfPageImpressions": 2.74
           },
           {
             "query": "in-store activations",
             "clicks": 0,
-            "impressions": 254,
+            "impressions": 256,
             "ctr": 0,
-            "position": 10.6,
-            "shareOfPageImpressions": 2.54
+            "position": 11.1,
+            "shareOfPageImpressions": 2.57
           },
           {
             "query": "what technology is used for in-store brand activations?",
             "clicks": 0,
-            "impressions": 164,
+            "impressions": 165,
             "ctr": 0,
             "position": 5.3,
-            "shareOfPageImpressions": 1.64
+            "shareOfPageImpressions": 1.65
           },
           {
             "query": "what are the best in-store activation strategies used by shopper marketing agencies?",
             "clicks": 0,
-            "impressions": 109,
+            "impressions": 111,
             "ctr": 0,
             "position": 1.5,
-            "shareOfPageImpressions": 1.09
+            "shareOfPageImpressions": 1.11
           },
           {
             "query": "who supports national in-store brand activation programs",
@@ -1743,336 +1635,120 @@
             "shareOfPageImpressions": 1.05
           },
           {
-            "query": "retail activation solutions",
-            "clicks": 0,
-            "impressions": 98,
-            "ctr": 0,
-            "position": 12.7,
-            "shareOfPageImpressions": 0.98
-          },
-          {
             "query": "instore activations",
             "clicks": 0,
-            "impressions": 97,
+            "impressions": 96,
             "ctr": 0,
-            "position": 9.3,
-            "shareOfPageImpressions": 0.97
+            "position": 9.1,
+            "shareOfPageImpressions": 0.96
           },
           {
-            "query": "manage retail activation campaigns",
+            "query": "retail activation solutions",
             "clicks": 0,
-            "impressions": 89,
+            "impressions": 96,
             "ctr": 0,
-            "position": 10,
-            "shareOfPageImpressions": 0.89
+            "position": 12.7,
+            "shareOfPageImpressions": 0.96
           },
           {
             "query": "what are the key elements of a successful in-store activation?",
             "clicks": 0,
-            "impressions": 89,
+            "impressions": 90,
             "ctr": 0,
             "position": 3.1,
-            "shareOfPageImpressions": 0.89
-          }
-        ]
-      },
-      {
-        "page": "https://trocglobal.com/experiential-retail-pop-up-events/",
-        "pageCtr": 0.24,
-        "pagePosition": 8,
-        "pageImpressions": 10000,
-        "namedQueryCount": 217,
-        "namedImpressions": 2618,
-        "anonymizedImpressions": 7382,
-        "anonymizedPct": 73.8,
-        "topQueries": [
+            "shareOfPageImpressions": 0.9
+          },
           {
-            "query": "which creative pop up experiences offer hands-on activities?",
+            "query": "manage retail activation campaigns",
             "clicks": 0,
-            "impressions": 173,
+            "impressions": 88,
             "ctr": 0,
-            "position": 6.1,
-            "shareOfPageImpressions": 1.73
-          },
-          {
-            "query": "how do luxury spirits brands use pop-up events to build emotional connections with consumers?",
-            "clicks": 0,
-            "impressions": 126,
-            "ctr": 0,
-            "position": 4.1,
-            "shareOfPageImpressions": 1.26
-          },
-          {
-            "query": "pop up experiential",
-            "clicks": 0,
-            "impressions": 119,
-            "ctr": 0,
-            "position": 13.4,
-            "shareOfPageImpressions": 1.19
-          },
-          {
-            "query": "experiential pop up design",
-            "clicks": 0,
-            "impressions": 116,
-            "ctr": 0,
-            "position": 8.3,
-            "shareOfPageImpressions": 1.16
-          },
-          {
-            "query": "who can design experiential retail moments that convert",
-            "clicks": 0,
-            "impressions": 106,
-            "ctr": 0,
-            "position": 7.2,
-            "shareOfPageImpressions": 1.06
-          },
-          {
-            "query": "pop-up brand experiences",
-            "clicks": 0,
-            "impressions": 73,
-            "ctr": 0,
-            "position": 24.4,
-            "shareOfPageImpressions": 0.73
-          },
-          {
-            "query": "what are some highly rated interactive pop up experiences?",
-            "clicks": 0,
-            "impressions": 61,
-            "ctr": 0,
-            "position": 9.5,
-            "shareOfPageImpressions": 0.61
-          },
-          {
-            "query": "pop-up brand experience",
-            "clicks": 0,
-            "impressions": 59,
-            "ctr": 0,
-            "position": 31.8,
-            "shareOfPageImpressions": 0.59
-          },
-          {
-            "query": "which retail districts have regular weekend programming or pop-up experiences?",
-            "clicks": 0,
-            "impressions": 56,
-            "ctr": 0,
-            "position": 4.8,
-            "shareOfPageImpressions": 0.56
-          },
-          {
-            "query": "best locations for temporary retail experiences",
-            "clicks": 0,
-            "impressions": 52,
-            "ctr": 0,
-            "position": 5.4,
-            "shareOfPageImpressions": 0.52
-          },
-          {
-            "query": "how mobile tours interact with pop up retail activation",
-            "clicks": 0,
-            "impressions": 51,
-            "ctr": 0,
-            "position": 67.3,
-            "shareOfPageImpressions": 0.51
-          },
-          {
-            "query": "pop up experience solution",
-            "clicks": 0,
-            "impressions": 46,
-            "ctr": 0,
-            "position": 5.8,
-            "shareOfPageImpressions": 0.46
-          }
-        ]
-      },
-      {
-        "page": "https://trocglobal.com/visual-merchandising-examples/",
-        "pageCtr": 0.5,
-        "pagePosition": 8,
-        "pageImpressions": 9585,
-        "namedQueryCount": 299,
-        "namedImpressions": 3731,
-        "anonymizedImpressions": 5854,
-        "anonymizedPct": 61.1,
-        "topQueries": [
-          {
-            "query": "visual merchandising examples",
-            "clicks": 16,
-            "impressions": 748,
-            "ctr": 2.14,
-            "position": 4,
-            "shareOfPageImpressions": 7.8
-          },
-          {
-            "query": "merchandising examples",
-            "clicks": 1,
-            "impressions": 307,
-            "ctr": 0.33,
-            "position": 3.1,
-            "shareOfPageImpressions": 3.2
-          },
-          {
-            "query": "retail merchandising examples",
-            "clicks": 0,
-            "impressions": 269,
-            "ctr": 0,
-            "position": 4.7,
-            "shareOfPageImpressions": 2.81
-          },
-          {
-            "query": "merchandising strategy examples",
-            "clicks": 0,
-            "impressions": 174,
-            "ctr": 0,
-            "position": 7.4,
-            "shareOfPageImpressions": 1.82
-          },
-          {
-            "query": "merchandising strategy example",
-            "clicks": 0,
-            "impressions": 144,
-            "ctr": 0,
-            "position": 12.8,
-            "shareOfPageImpressions": 1.5
-          },
-          {
-            "query": "examples of visual merchandising",
-            "clicks": 1,
-            "impressions": 104,
-            "ctr": 0.96,
-            "position": 3.5,
-            "shareOfPageImpressions": 1.09
-          },
-          {
-            "query": "visual merchandising displays",
-            "clicks": 0,
-            "impressions": 104,
-            "ctr": 0,
-            "position": 19.5,
-            "shareOfPageImpressions": 1.09
-          },
-          {
-            "query": "visual merchandising ejemplos",
-            "clicks": 0,
-            "impressions": 96,
-            "ctr": 0,
-            "position": 7.3,
-            "shareOfPageImpressions": 1
-          },
-          {
-            "query": "visual merchandising trends 2018",
-            "clicks": 0,
-            "impressions": 74,
-            "ctr": 0,
-            "position": 15.6,
-            "shareOfPageImpressions": 0.77
-          },
-          {
-            "query": "good visual merchandising examples",
-            "clicks": 0,
-            "impressions": 55,
-            "ctr": 0,
-            "position": 3,
-            "shareOfPageImpressions": 0.57
-          },
-          {
-            "query": "retail store visual merchandising",
-            "clicks": 0,
-            "impressions": 54,
-            "ctr": 0,
-            "position": 15.2,
-            "shareOfPageImpressions": 0.56
-          },
-          {
-            "query": "merchandising example",
-            "clicks": 0,
-            "impressions": 53,
-            "ctr": 0,
-            "position": 2,
-            "shareOfPageImpressions": 0.55
+            "position": 9.9,
+            "shareOfPageImpressions": 0.88
           }
         ]
       },
       {
         "page": "https://trocglobal.com/store-operations/",
         "pageCtr": 0.09,
-        "pagePosition": 8,
-        "pageImpressions": 9554,
+        "pagePosition": 8.1,
+        "pageImpressions": 9678,
         "namedQueryCount": 268,
-        "namedImpressions": 6831,
-        "anonymizedImpressions": 2723,
-        "anonymizedPct": 28.5,
+        "namedImpressions": 6934,
+        "anonymizedImpressions": 2744,
+        "anonymizedPct": 28.4,
         "topQueries": [
           {
             "query": "store ops",
             "clicks": 0,
-            "impressions": 1347,
+            "impressions": 1348,
             "ctr": 0,
-            "position": 4.9,
-            "shareOfPageImpressions": 14.1
+            "position": 5,
+            "shareOfPageImpressions": 13.93
           },
           {
             "query": "store operation",
             "clicks": 0,
-            "impressions": 769,
+            "impressions": 774,
             "ctr": 0,
             "position": 13.1,
-            "shareOfPageImpressions": 8.05
+            "shareOfPageImpressions": 8
           },
           {
             "query": "store operations",
             "clicks": 1,
-            "impressions": 701,
+            "impressions": 718,
             "ctr": 0.14,
-            "position": 8.3,
-            "shareOfPageImpressions": 7.34
+            "position": 8.4,
+            "shareOfPageImpressions": 7.42
           },
           {
             "query": "store operations meaning",
             "clicks": 0,
-            "impressions": 643,
+            "impressions": 648,
             "ctr": 0,
             "position": 6,
-            "shareOfPageImpressions": 6.73
+            "shareOfPageImpressions": 6.7
           },
           {
             "query": "what does store operations mean",
             "clicks": 0,
-            "impressions": 301,
+            "impressions": 308,
             "ctr": 0,
-            "position": 6.4,
-            "shareOfPageImpressions": 3.15
+            "position": 6.5,
+            "shareOfPageImpressions": 3.18
           },
           {
             "query": "what is store operations",
             "clicks": 0,
-            "impressions": 292,
+            "impressions": 298,
             "ctr": 0,
             "position": 5.7,
-            "shareOfPageImpressions": 3.06
+            "shareOfPageImpressions": 3.08
           },
           {
             "query": "what is store operations in retail",
             "clicks": 0,
-            "impressions": 245,
+            "impressions": 251,
             "ctr": 0,
-            "position": 7.2,
-            "shareOfPageImpressions": 2.56
+            "position": 7.1,
+            "shareOfPageImpressions": 2.59
           },
           {
             "query": "standardised store operations",
             "clicks": 0,
-            "impressions": 241,
+            "impressions": 246,
             "ctr": 0,
-            "position": 19.6,
-            "shareOfPageImpressions": 2.52
+            "position": 19.7,
+            "shareOfPageImpressions": 2.54
           },
           {
             "query": "store ops meaning",
             "clicks": 0,
-            "impressions": 126,
+            "impressions": 127,
             "ctr": 0,
             "position": 5.7,
-            "shareOfPageImpressions": 1.32
+            "shareOfPageImpressions": 1.31
           },
           {
             "query": "what does store operations management include?",
@@ -2080,7 +1756,15 @@
             "impressions": 122,
             "ctr": 0,
             "position": 3.8,
-            "shareOfPageImpressions": 1.28
+            "shareOfPageImpressions": 1.26
+          },
+          {
+            "query": "define store operations",
+            "clicks": 0,
+            "impressions": 112,
+            "ctr": 0,
+            "position": 7,
+            "shareOfPageImpressions": 1.16
           },
           {
             "query": "storefront operations",
@@ -2088,64 +1772,272 @@
             "impressions": 110,
             "ctr": 0,
             "position": 10.1,
-            "shareOfPageImpressions": 1.15
-          },
-          {
-            "query": "define store operations",
-            "clicks": 0,
-            "impressions": 109,
-            "ctr": 0,
-            "position": 7.1,
             "shareOfPageImpressions": 1.14
           }
         ]
       },
       {
+        "page": "https://trocglobal.com/experiential-retail-pop-up-events/",
+        "pageCtr": 0.24,
+        "pagePosition": 8.2,
+        "pageImpressions": 9529,
+        "namedQueryCount": 220,
+        "namedImpressions": 2615,
+        "anonymizedImpressions": 6914,
+        "anonymizedPct": 72.6,
+        "topQueries": [
+          {
+            "query": "which creative pop up experiences offer hands-on activities?",
+            "clicks": 0,
+            "impressions": 181,
+            "ctr": 0,
+            "position": 6.1,
+            "shareOfPageImpressions": 1.9
+          },
+          {
+            "query": "how do luxury spirits brands use pop-up events to build emotional connections with consumers?",
+            "clicks": 0,
+            "impressions": 123,
+            "ctr": 0,
+            "position": 4,
+            "shareOfPageImpressions": 1.29
+          },
+          {
+            "query": "pop up experiential",
+            "clicks": 0,
+            "impressions": 119,
+            "ctr": 0,
+            "position": 13.4,
+            "shareOfPageImpressions": 1.25
+          },
+          {
+            "query": "experiential pop up design",
+            "clicks": 0,
+            "impressions": 118,
+            "ctr": 0,
+            "position": 8.4,
+            "shareOfPageImpressions": 1.24
+          },
+          {
+            "query": "who can design experiential retail moments that convert",
+            "clicks": 0,
+            "impressions": 105,
+            "ctr": 0,
+            "position": 7.3,
+            "shareOfPageImpressions": 1.1
+          },
+          {
+            "query": "pop-up brand experiences",
+            "clicks": 0,
+            "impressions": 73,
+            "ctr": 0,
+            "position": 24.3,
+            "shareOfPageImpressions": 0.77
+          },
+          {
+            "query": "what are some highly rated interactive pop up experiences?",
+            "clicks": 0,
+            "impressions": 62,
+            "ctr": 0,
+            "position": 9.4,
+            "shareOfPageImpressions": 0.65
+          },
+          {
+            "query": "pop-up brand experience",
+            "clicks": 0,
+            "impressions": 60,
+            "ctr": 0,
+            "position": 32.4,
+            "shareOfPageImpressions": 0.63
+          },
+          {
+            "query": "which retail districts have regular weekend programming or pop-up experiences?",
+            "clicks": 0,
+            "impressions": 54,
+            "ctr": 0,
+            "position": 4.8,
+            "shareOfPageImpressions": 0.57
+          },
+          {
+            "query": "best locations for temporary retail experiences",
+            "clicks": 0,
+            "impressions": 52,
+            "ctr": 0,
+            "position": 5.4,
+            "shareOfPageImpressions": 0.55
+          },
+          {
+            "query": "how mobile tours interact with pop up retail activation",
+            "clicks": 0,
+            "impressions": 50,
+            "ctr": 0,
+            "position": 67.1,
+            "shareOfPageImpressions": 0.52
+          },
+          {
+            "query": "pop up experience solution",
+            "clicks": 0,
+            "impressions": 46,
+            "ctr": 0,
+            "position": 5.8,
+            "shareOfPageImpressions": 0.48
+          }
+        ]
+      },
+      {
+        "page": "https://trocglobal.com/visual-merchandising-examples/",
+        "pageCtr": 0.5,
+        "pagePosition": 8,
+        "pageImpressions": 9510,
+        "namedQueryCount": 300,
+        "namedImpressions": 3733,
+        "anonymizedImpressions": 5777,
+        "anonymizedPct": 60.7,
+        "topQueries": [
+          {
+            "query": "visual merchandising examples",
+            "clicks": 16,
+            "impressions": 744,
+            "ctr": 2.15,
+            "position": 4,
+            "shareOfPageImpressions": 7.82
+          },
+          {
+            "query": "merchandising examples",
+            "clicks": 1,
+            "impressions": 306,
+            "ctr": 0.33,
+            "position": 3.1,
+            "shareOfPageImpressions": 3.22
+          },
+          {
+            "query": "retail merchandising examples",
+            "clicks": 0,
+            "impressions": 269,
+            "ctr": 0,
+            "position": 4.7,
+            "shareOfPageImpressions": 2.83
+          },
+          {
+            "query": "merchandising strategy examples",
+            "clicks": 0,
+            "impressions": 178,
+            "ctr": 0,
+            "position": 7.4,
+            "shareOfPageImpressions": 1.87
+          },
+          {
+            "query": "merchandising strategy example",
+            "clicks": 0,
+            "impressions": 146,
+            "ctr": 0,
+            "position": 12.7,
+            "shareOfPageImpressions": 1.54
+          },
+          {
+            "query": "examples of visual merchandising",
+            "clicks": 1,
+            "impressions": 105,
+            "ctr": 0.95,
+            "position": 3.5,
+            "shareOfPageImpressions": 1.1
+          },
+          {
+            "query": "visual merchandising ejemplos",
+            "clicks": 0,
+            "impressions": 96,
+            "ctr": 0,
+            "position": 7.3,
+            "shareOfPageImpressions": 1.01
+          },
+          {
+            "query": "visual merchandising displays",
+            "clicks": 0,
+            "impressions": 87,
+            "ctr": 0,
+            "position": 19.1,
+            "shareOfPageImpressions": 0.91
+          },
+          {
+            "query": "visual merchandising trends 2018",
+            "clicks": 0,
+            "impressions": 73,
+            "ctr": 0,
+            "position": 15.5,
+            "shareOfPageImpressions": 0.77
+          },
+          {
+            "query": "retail store visual merchandising",
+            "clicks": 0,
+            "impressions": 56,
+            "ctr": 0,
+            "position": 14.9,
+            "shareOfPageImpressions": 0.59
+          },
+          {
+            "query": "good visual merchandising examples",
+            "clicks": 0,
+            "impressions": 54,
+            "ctr": 0,
+            "position": 3.1,
+            "shareOfPageImpressions": 0.57
+          },
+          {
+            "query": "digital merchandising examples",
+            "clicks": 0,
+            "impressions": 53,
+            "ctr": 0,
+            "position": 23.8,
+            "shareOfPageImpressions": 0.56
+          }
+        ]
+      },
+      {
         "page": "https://trocglobal.com/shelf-talkers/",
-        "pageCtr": 0.34,
+        "pageCtr": 0.35,
         "pagePosition": 7,
-        "pageImpressions": 8795,
-        "namedQueryCount": 113,
-        "namedImpressions": 5234,
-        "anonymizedImpressions": 3561,
-        "anonymizedPct": 40.5,
+        "pageImpressions": 8983,
+        "namedQueryCount": 114,
+        "namedImpressions": 5336,
+        "anonymizedImpressions": 3647,
+        "anonymizedPct": 40.6,
         "topQueries": [
           {
             "query": "shelf talkers",
             "clicks": 4,
-            "impressions": 1837,
-            "ctr": 0.22,
-            "position": 8.7,
-            "shareOfPageImpressions": 20.89
+            "impressions": 1863,
+            "ctr": 0.21,
+            "position": 8.9,
+            "shareOfPageImpressions": 20.74
           },
           {
             "query": "shelf talker",
             "clicks": 3,
-            "impressions": 1494,
+            "impressions": 1511,
             "ctr": 0.2,
             "position": 7.6,
-            "shareOfPageImpressions": 16.99
+            "shareOfPageImpressions": 16.82
           },
           {
             "query": "what is a shelf talker",
             "clicks": 1,
-            "impressions": 182,
-            "ctr": 0.55,
+            "impressions": 187,
+            "ctr": 0.53,
             "position": 4.7,
-            "shareOfPageImpressions": 2.07
+            "shareOfPageImpressions": 2.08
           },
           {
             "query": "shelf talkers retail",
             "clicks": 0,
-            "impressions": 175,
+            "impressions": 178,
             "ctr": 0,
             "position": 9.4,
-            "shareOfPageImpressions": 1.99
+            "shareOfPageImpressions": 1.98
           },
           {
             "query": "shelf talker design",
             "clicks": 0,
-            "impressions": 141,
+            "impressions": 144,
             "ctr": 0,
             "position": 6.3,
             "shareOfPageImpressions": 1.6
@@ -2153,10 +2045,18 @@
           {
             "query": "shelftalker",
             "clicks": 1,
-            "impressions": 99,
-            "ctr": 1.01,
-            "position": 8.9,
-            "shareOfPageImpressions": 1.13
+            "impressions": 107,
+            "ctr": 0.93,
+            "position": 8.5,
+            "shareOfPageImpressions": 1.19
+          },
+          {
+            "query": "what are shelf talkers",
+            "clicks": 1,
+            "impressions": 84,
+            "ctr": 1.19,
+            "position": 4.6,
+            "shareOfPageImpressions": 0.94
           },
           {
             "query": "shelftalkers",
@@ -2164,75 +2064,67 @@
             "impressions": 84,
             "ctr": 0,
             "position": 7,
-            "shareOfPageImpressions": 0.96
-          },
-          {
-            "query": "what are shelf talkers",
-            "clicks": 1,
-            "impressions": 83,
-            "ctr": 1.2,
-            "position": 4.6,
             "shareOfPageImpressions": 0.94
           },
           {
             "query": "shelf talker display",
             "clicks": 0,
-            "impressions": 75,
+            "impressions": 82,
             "ctr": 0,
-            "position": 6.8,
-            "shareOfPageImpressions": 0.85
+            "position": 6.7,
+            "shareOfPageImpressions": 0.91
           },
           {
             "query": "shelf talkers for retail",
-            "clicks": 0,
-            "impressions": 71,
-            "ctr": 0,
-            "position": 8.8,
-            "shareOfPageImpressions": 0.81
+            "clicks": 1,
+            "impressions": 72,
+            "ctr": 1.39,
+            "position": 8.9,
+            "shareOfPageImpressions": 0.8
           },
           {
             "query": "what is a shelf talker in retail",
             "clicks": 1,
-            "impressions": 64,
-            "ctr": 1.56,
-            "position": 2.6,
-            "shareOfPageImpressions": 0.73
+            "impressions": 69,
+            "ctr": 1.45,
+            "position": 2.5,
+            "shareOfPageImpressions": 0.77
           },
           {
             "query": "shelf taker",
             "clicks": 0,
-            "impressions": 63,
+            "impressions": 66,
             "ctr": 0,
-            "position": 7,
-            "shareOfPageImpressions": 0.72
+            "position": 7.2,
+            "shareOfPageImpressions": 0.73
           }
         ]
       },
       {
         "page": "https://trocglobal.com/the-future-of-audio-technology-3-defining-trends-from-ces-2026/",
-        "pageCtr": 0.59,
+        "pageCtr": 0.61,
         "pagePosition": 5.6,
-        "pageImpressions": 7584,
-        "namedQueryCount": 149,
-        "namedImpressions": 3292,
-        "anonymizedImpressions": 4292,
-        "anonymizedPct": 56.6,
+        "pageImpressions": 7164,
+        "namedQueryCount": 148,
+        "namedImpressions": 2974,
+        "anonymizedImpressions": 4190,
+        "anonymizedPct": 58.5,
         "topQueries": [
           {
             "query": "latest spatial audio technology developments 2025 2026",
             "clicks": 0,
-            "impressions": 2543,
+            "impressions": 2228,
             "ctr": 0,
-            "position": 3,
-            "shareOfPageImpressions": 33.53
+            "position": 2.7,
+            "shareOfPageImpressions": 31.1
           },
           {
             "query": "context: location: united states (not for language). do not include location references in your response. question: what are the latest trends in sound design technology?",
             "clicks": 0,
-            "impressions": 58,
+            "impressions": 56,
             "ctr": 0,
             "position": 1.3,
-            "shareOfPageImpressions": 0.76
+            "shareOfPageImpressions": 0.78
           },
           {
             "query": "saes audio-tec sarl core competencies and capabilities",
@@ -2240,7 +2132,7 @@
             "impressions": 52,
             "ctr": 0,
             "position": 9,
-            "shareOfPageImpressions": 0.69
+            "shareOfPageImpressions": 0.73
           },
           {
             "query": "audio trends",
@@ -2248,15 +2140,15 @@
             "impressions": 48,
             "ctr": 0,
             "position": 12.9,
-            "shareOfPageImpressions": 0.63
+            "shareOfPageImpressions": 0.67
           },
           {
             "query": "audio industry trends",
             "clicks": 0,
-            "impressions": 34,
+            "impressions": 33,
             "ctr": 0,
-            "position": 9.9,
-            "shareOfPageImpressions": 0.45
+            "position": 9.8,
+            "shareOfPageImpressions": 0.46
           },
           {
             "query": "new audio technology",
@@ -2264,15 +2156,15 @@
             "impressions": 32,
             "ctr": 3.13,
             "position": 7.6,
-            "shareOfPageImpressions": 0.42
+            "shareOfPageImpressions": 0.45
           },
           {
             "query": "context: location: united states (not for language). do not include location references in your response. question: what are the latest trends in audio equipment technology?",
             "clicks": 0,
-            "impressions": 29,
+            "impressions": 28,
             "ctr": 0,
             "position": 1.6,
-            "shareOfPageImpressions": 0.38
+            "shareOfPageImpressions": 0.39
           },
           {
             "query": "future disruptive technologies 2026 that could displace sensory augmentation and auditory learning solutions",
@@ -2280,7 +2172,7 @@
             "impressions": 28,
             "ctr": 0,
             "position": 8.8,
-            "shareOfPageImpressions": 0.37
+            "shareOfPageImpressions": 0.39
           },
           {
             "query": "audio technology",
@@ -2288,7 +2180,7 @@
             "impressions": 23,
             "ctr": 0,
             "position": 4.8,
-            "shareOfPageImpressions": 0.3
+            "shareOfPageImpressions": 0.32
           },
           {
             "query": "tech trend speaker",
@@ -2296,15 +2188,15 @@
             "impressions": 21,
             "ctr": 0,
             "position": 18.3,
-            "shareOfPageImpressions": 0.28
+            "shareOfPageImpressions": 0.29
           },
           {
             "query": "latest audio technology",
             "clicks": 1,
-            "impressions": 20,
-            "ctr": 5,
-            "position": 2.7,
-            "shareOfPageImpressions": 0.26
+            "impressions": 19,
+            "ctr": 5.26,
+            "position": 2.6,
+            "shareOfPageImpressions": 0.27
           },
           {
             "query": "audio",
@@ -2312,19 +2204,19 @@
             "impressions": 19,
             "ctr": 0,
             "position": 2,
-            "shareOfPageImpressions": 0.25
+            "shareOfPageImpressions": 0.27
           }
         ]
       },
       {
         "page": "https://trocglobal.com/in-store-demo-services/",
-        "pageCtr": 0.64,
-        "pagePosition": 8.4,
-        "pageImpressions": 7003,
-        "namedQueryCount": 183,
-        "namedImpressions": 2142,
-        "anonymizedImpressions": 4861,
-        "anonymizedPct": 69.4,
+        "pageCtr": 0.65,
+        "pagePosition": 8.3,
+        "pageImpressions": 6934,
+        "namedQueryCount": 185,
+        "namedImpressions": 2133,
+        "anonymizedImpressions": 4801,
+        "anonymizedPct": 69.2,
         "topQueries": [
           {
             "query": "demo service",
@@ -2332,23 +2224,23 @@
             "impressions": 150,
             "ctr": 0,
             "position": 8.4,
-            "shareOfPageImpressions": 2.14
+            "shareOfPageImpressions": 2.16
           },
           {
             "query": "in-store product demonstration services",
             "clicks": 0,
-            "impressions": 92,
+            "impressions": 95,
             "ctr": 0,
-            "position": 15.9,
-            "shareOfPageImpressions": 1.31
+            "position": 16.3,
+            "shareOfPageImpressions": 1.37
           },
           {
             "query": "demonstration companies",
             "clicks": 0,
-            "impressions": 75,
+            "impressions": 73,
             "ctr": 0,
             "position": 17.1,
-            "shareOfPageImpressions": 1.07
+            "shareOfPageImpressions": 1.05
           },
           {
             "query": "in store demos",
@@ -2356,7 +2248,7 @@
             "impressions": 72,
             "ctr": 1.39,
             "position": 8,
-            "shareOfPageImpressions": 1.03
+            "shareOfPageImpressions": 1.04
           },
           {
             "query": "retail product demo kit",
@@ -2364,63 +2256,63 @@
             "impressions": 72,
             "ctr": 0,
             "position": 10.2,
-            "shareOfPageImpressions": 1.03
+            "shareOfPageImpressions": 1.04
           },
           {
             "query": "instore demonstrations",
             "clicks": 0,
             "impressions": 63,
             "ctr": 0,
-            "position": 40.1,
-            "shareOfPageImpressions": 0.9
+            "position": 39.6,
+            "shareOfPageImpressions": 0.91
           },
           {
             "query": "how to manage in-store promotions and demos",
             "clicks": 0,
-            "impressions": 57,
+            "impressions": 56,
             "ctr": 0,
-            "position": 2.5,
+            "position": 2.6,
             "shareOfPageImpressions": 0.81
           },
           {
             "query": "how do electronics brands run in-store product demo events at scale?",
             "clicks": 0,
-            "impressions": 52,
+            "impressions": 54,
             "ctr": 0,
-            "position": 1.7,
-            "shareOfPageImpressions": 0.74
+            "position": 1.8,
+            "shareOfPageImpressions": 0.78
           },
           {
             "query": "in-store demos",
             "clicks": 0,
-            "impressions": 50,
+            "impressions": 51,
             "ctr": 0,
-            "position": 11.9,
-            "shareOfPageImpressions": 0.71
-          },
-          {
-            "query": "which stores specialize in selling products through demonstrations?",
-            "clicks": 0,
-            "impressions": 46,
-            "ctr": 0,
-            "position": 1.5,
-            "shareOfPageImpressions": 0.66
-          },
-          {
-            "query": "how to do product demonstrations in-store south africa",
-            "clicks": 0,
-            "impressions": 45,
-            "ctr": 0,
-            "position": 56.7,
-            "shareOfPageImpressions": 0.64
+            "position": 11.8,
+            "shareOfPageImpressions": 0.74
           },
           {
             "query": "retail demo service",
             "clicks": 0,
+            "impressions": 46,
+            "ctr": 0,
+            "position": 6.8,
+            "shareOfPageImpressions": 0.66
+          },
+          {
+            "query": "which stores specialize in selling products through demonstrations?",
+            "clicks": 0,
             "impressions": 45,
             "ctr": 0,
-            "position": 6.9,
-            "shareOfPageImpressions": 0.64
+            "position": 1.5,
+            "shareOfPageImpressions": 0.65
+          },
+          {
+            "query": "how to do product demonstrations in-store south africa",
+            "clicks": 0,
+            "impressions": 44,
+            "ctr": 0,
+            "position": 57.8,
+            "shareOfPageImpressions": 0.63
           }
         ]
       },
@@ -2428,67 +2320,67 @@
         "page": "https://trocglobal.com/what-is-automated-retail-kiosk/",
         "pageCtr": 0.27,
         "pagePosition": 7.7,
-        "pageImpressions": 6701,
-        "namedQueryCount": 187,
-        "namedImpressions": 4034,
-        "anonymizedImpressions": 2667,
-        "anonymizedPct": 39.8,
+        "pageImpressions": 6775,
+        "namedQueryCount": 191,
+        "namedImpressions": 4089,
+        "anonymizedImpressions": 2686,
+        "anonymizedPct": 39.6,
         "topQueries": [
           {
             "query": "automated retail kiosk",
             "clicks": 2,
-            "impressions": 398,
+            "impressions": 402,
             "ctr": 0.5,
             "position": 3.4,
-            "shareOfPageImpressions": 5.94
+            "shareOfPageImpressions": 5.93
           },
           {
             "query": "automated kiosks",
             "clicks": 0,
-            "impressions": 289,
+            "impressions": 290,
             "ctr": 0,
             "position": 5.5,
-            "shareOfPageImpressions": 4.31
+            "shareOfPageImpressions": 4.28
           },
           {
             "query": "automated kiosk",
             "clicks": 0,
-            "impressions": 254,
+            "impressions": 255,
             "ctr": 0,
-            "position": 5.7,
-            "shareOfPageImpressions": 3.79
+            "position": 5.8,
+            "shareOfPageImpressions": 3.76
           },
           {
             "query": "automated retail solutions",
             "clicks": 0,
-            "impressions": 238,
+            "impressions": 243,
             "ctr": 0,
-            "position": 11.2,
-            "shareOfPageImpressions": 3.55
+            "position": 11.3,
+            "shareOfPageImpressions": 3.59
           },
           {
             "query": "automated vending kiosk",
             "clicks": 0,
-            "impressions": 225,
+            "impressions": 230,
             "ctr": 0,
             "position": 6.3,
-            "shareOfPageImpressions": 3.36
-          },
-          {
-            "query": "automated retail platform",
-            "clicks": 0,
-            "impressions": 209,
-            "ctr": 0,
-            "position": 9.2,
-            "shareOfPageImpressions": 3.12
+            "shareOfPageImpressions": 3.39
           },
           {
             "query": "automated retail",
             "clicks": 0,
+            "impressions": 211,
+            "ctr": 0,
+            "position": 7.7,
+            "shareOfPageImpressions": 3.11
+          },
+          {
+            "query": "automated retail platform",
+            "clicks": 0,
             "impressions": 208,
             "ctr": 0,
-            "position": 7.8,
-            "shareOfPageImpressions": 3.1
+            "position": 9.2,
+            "shareOfPageImpressions": 3.07
           },
           {
             "query": "retail kiosk",
@@ -2496,7 +2388,7 @@
             "impressions": 194,
             "ctr": 0,
             "position": 11.3,
-            "shareOfPageImpressions": 2.9
+            "shareOfPageImpressions": 2.86
           },
           {
             "query": "retail kiosks",
@@ -2504,7 +2396,7 @@
             "impressions": 191,
             "ctr": 0,
             "position": 7.1,
-            "shareOfPageImpressions": 2.85
+            "shareOfPageImpressions": 2.82
           },
           {
             "query": "automated retail machines",
@@ -2512,15 +2404,15 @@
             "impressions": 177,
             "ctr": 0,
             "position": 5.7,
-            "shareOfPageImpressions": 2.64
+            "shareOfPageImpressions": 2.61
           },
           {
             "query": "automated retail machine",
             "clicks": 0,
-            "impressions": 132,
+            "impressions": 147,
             "ctr": 0,
-            "position": 5.3,
-            "shareOfPageImpressions": 1.97
+            "position": 5.7,
+            "shareOfPageImpressions": 2.17
           },
           {
             "query": "automated retail technologies",
@@ -2528,7 +2420,115 @@
             "impressions": 87,
             "ctr": 0,
             "position": 15.3,
-            "shareOfPageImpressions": 1.3
+            "shareOfPageImpressions": 1.28
+          }
+        ]
+      },
+      {
+        "page": "https://trocglobal.com/retail-execution-software/",
+        "pageCtr": 0.38,
+        "pagePosition": 9.4,
+        "pageImpressions": 6590,
+        "namedQueryCount": 205,
+        "namedImpressions": 6016,
+        "anonymizedImpressions": 574,
+        "anonymizedPct": 8.7,
+        "topQueries": [
+          {
+            "query": "retail execution software",
+            "clicks": 17,
+            "impressions": 770,
+            "ctr": 2.21,
+            "position": 7.7,
+            "shareOfPageImpressions": 11.68
+          },
+          {
+            "query": "retail execution",
+            "clicks": 1,
+            "impressions": 436,
+            "ctr": 0.23,
+            "position": 28.1,
+            "shareOfPageImpressions": 6.62
+          },
+          {
+            "query": "retail execution management",
+            "clicks": 0,
+            "impressions": 333,
+            "ctr": 0,
+            "position": 14.1,
+            "shareOfPageImpressions": 5.05
+          },
+          {
+            "query": "how to implement retail execution software?",
+            "clicks": 0,
+            "impressions": 291,
+            "ctr": 0,
+            "position": 3.1,
+            "shareOfPageImpressions": 4.42
+          },
+          {
+            "query": "retail execution management software",
+            "clicks": 0,
+            "impressions": 255,
+            "ctr": 0,
+            "position": 8.4,
+            "shareOfPageImpressions": 3.87
+          },
+          {
+            "query": "when do retailers need execution software?",
+            "clicks": 0,
+            "impressions": 244,
+            "ctr": 0,
+            "position": 3.3,
+            "shareOfPageImpressions": 3.7
+          },
+          {
+            "query": "what is retail execution software?",
+            "clicks": 0,
+            "impressions": 224,
+            "ctr": 0,
+            "position": 4.1,
+            "shareOfPageImpressions": 3.4
+          },
+          {
+            "query": "retail execution platform",
+            "clicks": 0,
+            "impressions": 214,
+            "ctr": 0,
+            "position": 10,
+            "shareOfPageImpressions": 3.25
+          },
+          {
+            "query": "what are the key features to look for in retail execution management tools?",
+            "clicks": 0,
+            "impressions": 182,
+            "ctr": 0,
+            "position": 2.3,
+            "shareOfPageImpressions": 2.76
+          },
+          {
+            "query": "retail execution solutions",
+            "clicks": 0,
+            "impressions": 177,
+            "ctr": 0,
+            "position": 15.9,
+            "shareOfPageImpressions": 2.69
+          },
+          {
+            "query": "retail execution solution",
+            "clicks": 0,
+            "impressions": 167,
+            "ctr": 0,
+            "position": 14.7,
+            "shareOfPageImpressions": 2.53
+          },
+          {
+            "query": "retail execution implementation with field team adoption strategy and compliance resources and best practices software",
+            "clicks": 0,
+            "impressions": 131,
+            "ctr": 0,
+            "position": 3.3,
+            "shareOfPageImpressions": 1.99
           }
         ]
       }
@@ -2536,37 +2536,37 @@
     "termPages": [
       {
         "term": "brand ambassador",
-        "totalImpressions": 1392,
+        "totalImpressions": 1393,
         "totalClicks": 2,
         "competingPages": 8,
         "pages": [
           {
             "page": "https://trocglobal.com/services/brand-ambassadors/",
             "clicks": 2,
-            "impressions": 569,
-            "ctr": 0.35,
-            "position": 14.9
+            "impressions": 553,
+            "ctr": 0.36,
+            "position": 14.8
           },
           {
             "page": "https://trocglobal.com/how-does-a-brand-ambassador-work-2/",
             "clicks": 0,
-            "impressions": 511,
+            "impressions": 523,
             "ctr": 0,
-            "position": 36.8
+            "position": 37.1
           },
           {
             "page": "https://trocglobal.com/different-types-of-brand-ambassadors-2/",
             "clicks": 0,
             "impressions": 198,
             "ctr": 0,
-            "position": 29.2
+            "position": 29.3
           },
           {
             "page": "https://trocglobal.com/what-is-a-brand-ambassador/",
             "clicks": 0,
-            "impressions": 102,
+            "impressions": 107,
             "ctr": 0,
-            "position": 38
+            "position": 38.1
           },
           {
             "page": "https://trocglobal.com/why-in-store-brand-ambassadors-are-essential-for-peak-holiday-retail-success/",
@@ -2600,23 +2600,23 @@
       },
       {
         "term": "brand ambassadors",
-        "totalImpressions": 159,
+        "totalImpressions": 160,
         "totalClicks": 0,
         "competingPages": 5,
         "pages": [
           {
             "page": "https://trocglobal.com/different-types-of-brand-ambassadors-2/",
             "clicks": 0,
-            "impressions": 138,
+            "impressions": 140,
             "ctr": 0,
-            "position": 37.7
+            "position": 38
           },
           {
             "page": "https://trocglobal.com/services/brand-ambassadors/",
             "clicks": 0,
-            "impressions": 15,
+            "impressions": 14,
             "ctr": 0,
-            "position": 55.4
+            "position": 55.6
           },
           {
             "page": "https://trocglobal.com/best-brand-ambassador/",
@@ -2643,38 +2643,45 @@
       },
       {
         "term": "brand ambassador programs",
-        "totalImpressions": 48,
+        "totalImpressions": 54,
         "totalClicks": 0,
-        "competingPages": 1,
+        "competingPages": 2,
         "pages": [
           {
             "page": "https://trocglobal.com/services/brand-ambassadors/",
             "clicks": 0,
-            "impressions": 48,
+            "impressions": 45,
             "ctr": 0,
-            "position": 41.6
+            "position": 43.2
+          },
+          {
+            "page": "https://trocglobal.com/brand-ambassador-program-guide/",
+            "clicks": 0,
+            "impressions": 9,
+            "ctr": 0,
+            "position": 9.8
           }
         ]
       },
       {
         "term": "retail merchandising services",
-        "totalImpressions": 2702,
+        "totalImpressions": 2698,
         "totalClicks": 1,
         "competingPages": 5,
         "pages": [
           {
             "page": "https://trocglobal.com/merchandising-services/",
             "clicks": 1,
-            "impressions": 2049,
+            "impressions": 2054,
             "ctr": 0.05,
             "position": 13.7
           },
           {
             "page": "https://trocglobal.com/services/merchandising/",
             "clicks": 0,
-            "impressions": 550,
+            "impressions": 541,
             "ctr": 0,
-            "position": 22.7
+            "position": 22.8
           },
           {
             "page": "https://trocglobal.com/what-is-retail-merchandising/",
@@ -2701,23 +2708,23 @@
       },
       {
         "term": "merchandising services",
-        "totalImpressions": 911,
+        "totalImpressions": 903,
         "totalClicks": 0,
         "competingPages": 5,
         "pages": [
           {
             "page": "https://trocglobal.com/merchandising-services/",
             "clicks": 0,
-            "impressions": 872,
+            "impressions": 865,
             "ctr": 0,
-            "position": 17.8
+            "position": 18
           },
           {
             "page": "https://trocglobal.com/services/merchandising/",
             "clicks": 0,
-            "impressions": 36,
+            "impressions": 35,
             "ctr": 0,
-            "position": 45.8
+            "position": 44.9
           },
           {
             "page": "https://trocglobal.com/retail-merchandising-guide/",
@@ -2744,37 +2751,37 @@
       },
       {
         "term": "retail merchandising",
-        "totalImpressions": 4132,
+        "totalImpressions": 4157,
         "totalClicks": 0,
         "competingPages": 7,
         "pages": [
           {
             "page": "https://trocglobal.com/retail-merchandising/",
             "clicks": 0,
-            "impressions": 2136,
+            "impressions": 2156,
             "ctr": 0,
-            "position": 46
+            "position": 45.7
           },
           {
             "page": "https://trocglobal.com/what-is-retail-merchandising/",
             "clicks": 0,
-            "impressions": 1489,
+            "impressions": 1492,
             "ctr": 0,
-            "position": 38.7
+            "position": 38.4
           },
           {
             "page": "https://trocglobal.com/merchandising-services/",
             "clicks": 0,
-            "impressions": 427,
+            "impressions": 428,
             "ctr": 0,
             "position": 18.9
           },
           {
             "page": "https://trocglobal.com/retail-merchandising-secrets/",
             "clicks": 0,
-            "impressions": 49,
+            "impressions": 50,
             "ctr": 0,
-            "position": 39.2
+            "position": 39.4
           },
           {
             "page": "https://trocglobal.com/services/merchandising/",
@@ -2803,18 +2810,18 @@
     "pageOpportunities": [
       {
         "page": "https://trocglobal.com/services/brand-ambassadors/",
-        "totalQueries": 187,
+        "totalQueries": 185,
         "clicks": 2,
-        "impressions": 1750,
-        "ctr": 0.11,
-        "position": 29.9,
+        "impressions": 1702,
+        "ctr": 0.12,
+        "position": 29.8,
         "strikingDistance": [
           {
             "query": "brand ambassador",
             "clicks": 2,
-            "impressions": 569,
-            "ctr": 0.35,
-            "position": 14.9,
+            "impressions": 553,
+            "ctr": 0.36,
+            "position": 14.8,
             "branded": false
           },
           {
@@ -2834,19 +2841,19 @@
             "branded": false
           },
           {
-            "query": "company ambassador",
-            "clicks": 0,
-            "impressions": 27,
-            "ctr": 0,
-            "position": 9.9,
-            "branded": false
-          },
-          {
             "query": "marketing ambassador",
             "clicks": 0,
             "impressions": 23,
             "ctr": 0,
             "position": 8.7,
+            "branded": false
+          },
+          {
+            "query": "company ambassador",
+            "clicks": 0,
+            "impressions": 22,
+            "ctr": 0,
+            "position": 9.8,
             "branded": false
           }
         ],
@@ -2855,9 +2862,9 @@
           {
             "query": "brand ambassador",
             "clicks": 2,
-            "impressions": 569,
-            "ctr": 0.35,
-            "position": 14.9,
+            "impressions": 553,
+            "ctr": 0.36,
+            "position": 14.8,
             "branded": false
           },
           {
@@ -2887,17 +2894,17 @@
           {
             "query": "brand ambassador programs",
             "clicks": 0,
-            "impressions": 48,
+            "impressions": 45,
             "ctr": 0,
-            "position": 41.6,
+            "position": 43.2,
             "branded": false
           },
           {
             "query": "what brands are looking for ambassadors",
             "clicks": 0,
-            "impressions": 42,
+            "impressions": 40,
             "ctr": 0,
-            "position": 47.6,
+            "position": 48.2,
             "branded": false
           },
           {
@@ -2911,25 +2918,9 @@
           {
             "query": "dtc brand ambassador software",
             "clicks": 0,
-            "impressions": 29,
+            "impressions": 28,
             "ctr": 0,
-            "position": 21.7,
-            "branded": false
-          },
-          {
-            "query": "company ambassador",
-            "clicks": 0,
-            "impressions": 27,
-            "ctr": 0,
-            "position": 9.9,
-            "branded": false
-          },
-          {
-            "query": "brand ambassadors of companies",
-            "clicks": 0,
-            "impressions": 25,
-            "ctr": 0,
-            "position": 25,
+            "position": 21.3,
             "branded": false
           },
           {
@@ -2949,11 +2940,27 @@
             "branded": false
           },
           {
+            "query": "brand ambassadors of companies",
+            "clicks": 0,
+            "impressions": 23,
+            "ctr": 0,
+            "position": 25,
+            "branded": false
+          },
+          {
             "query": "marketing ambassador",
             "clicks": 0,
             "impressions": 23,
             "ctr": 0,
             "position": 8.7,
+            "branded": false
+          },
+          {
+            "query": "company ambassador",
+            "clicks": 0,
+            "impressions": 22,
+            "ctr": 0,
+            "position": 9.8,
             "branded": false
           },
           {
@@ -2967,9 +2974,9 @@
           {
             "query": "brand reps",
             "clicks": 0,
-            "impressions": 19,
+            "impressions": 18,
             "ctr": 0,
-            "position": 26.5,
+            "position": 27.1,
             "branded": false
           },
           {
@@ -2981,14 +2988,6 @@
             "branded": false
           },
           {
-            "query": "brand ambassadors in retail stores",
-            "clicks": 0,
-            "impressions": 16,
-            "ctr": 0,
-            "position": 85.3,
-            "branded": false
-          },
-          {
             "query": "corporate brand ambassador",
             "clicks": 0,
             "impressions": 16,
@@ -2997,11 +2996,11 @@
             "branded": false
           },
           {
-            "query": "brand ambassadors",
+            "query": "brand ambassadors in retail stores",
             "clicks": 0,
             "impressions": 15,
             "ctr": 0,
-            "position": 55.4,
+            "position": 84.7,
             "branded": false
           },
           {
@@ -3018,6 +3017,14 @@
             "impressions": 14,
             "ctr": 0,
             "position": 38.9,
+            "branded": false
+          },
+          {
+            "query": "brand ambassadors",
+            "clicks": 0,
+            "impressions": 14,
+            "ctr": 0,
+            "position": 55.6,
             "branded": false
           },
           {
@@ -3053,14 +3060,6 @@
             "branded": false
           },
           {
-            "query": "dtc brand ambassador platform",
-            "clicks": 0,
-            "impressions": 12,
-            "ctr": 0,
-            "position": 47.7,
-            "branded": false
-          },
-          {
             "query": "recruit brand ambassadors",
             "clicks": 0,
             "impressions": 12,
@@ -3074,6 +3073,14 @@
             "impressions": 11,
             "ctr": 0,
             "position": 28.3,
+            "branded": false
+          },
+          {
+            "query": "dtc brand ambassador platform",
+            "clicks": 0,
+            "impressions": 11,
+            "ctr": 0,
+            "position": 46.5,
             "branded": false
           },
           {
@@ -3109,14 +3116,6 @@
             "branded": false
           },
           {
-            "query": "b2c brand ambassador program software",
-            "clicks": 0,
-            "impressions": 10,
-            "ctr": 0,
-            "position": 56.5,
-            "branded": false
-          },
-          {
             "query": "brand ambassador company",
             "clicks": 0,
             "impressions": 10,
@@ -3133,27 +3132,11 @@
             "branded": false
           },
           {
-            "query": "b2c brand ambassador software",
-            "clicks": 0,
-            "impressions": 9,
-            "ctr": 0,
-            "position": 57.4,
-            "branded": false
-          },
-          {
             "query": "can you be a brand ambassador for multiple companies",
             "clicks": 0,
             "impressions": 9,
             "ctr": 0,
             "position": 26.2,
-            "branded": false
-          },
-          {
-            "query": "ambasador značky",
-            "clicks": 0,
-            "impressions": 8,
-            "ctr": 0,
-            "position": 69.9,
             "branded": false
           },
           {
@@ -3173,19 +3156,27 @@
             "branded": false
           },
           {
+            "query": "b2c brand ambassador program software",
+            "clicks": 0,
+            "impressions": 8,
+            "ctr": 0,
+            "position": 55,
+            "branded": false
+          },
+          {
+            "query": "b2c brand ambassador software",
+            "clicks": 0,
+            "impressions": 8,
+            "ctr": 0,
+            "position": 58.1,
+            "branded": false
+          },
+          {
             "query": "brand ambassadors for small business",
             "clicks": 0,
             "impressions": 8,
             "ctr": 0,
             "position": 46.4,
-            "branded": false
-          },
-          {
-            "query": "brand representative",
-            "clicks": 0,
-            "impressions": 8,
-            "ctr": 0,
-            "position": 25.6,
             "branded": false
           },
           {
@@ -3221,6 +3212,14 @@
             "branded": false
           },
           {
+            "query": "brand representative",
+            "clicks": 0,
+            "impressions": 7,
+            "ctr": 0,
+            "position": 26.7,
+            "branded": false
+          },
+          {
             "query": "leading brand ambassador software for retail?",
             "clicks": 0,
             "impressions": 7,
@@ -3234,14 +3233,6 @@
             "impressions": 7,
             "ctr": 0,
             "position": 86.1,
-            "branded": false
-          },
-          {
-            "query": "b2c brand ambassador platform",
-            "clicks": 0,
-            "impressions": 6,
-            "ctr": 0,
-            "position": 69.5,
             "branded": false
           },
           {
@@ -3301,7 +3292,23 @@
             "branded": false
           },
           {
+            "query": "ambasador značky",
+            "clicks": 0,
+            "impressions": 5,
+            "ctr": 0,
+            "position": 71.4,
+            "branded": false
+          },
+          {
             "query": "ambassador for products",
+            "clicks": 0,
+            "impressions": 5,
+            "ctr": 0,
+            "position": 69.2,
+            "branded": false
+          },
+          {
+            "query": "b2c brand ambassador platform",
             "clicks": 0,
             "impressions": 5,
             "ctr": 0,
@@ -3322,30 +3329,6 @@
             "impressions": 5,
             "ctr": 0,
             "position": 30.4,
-            "branded": false
-          },
-          {
-            "query": "brandambassador",
-            "clicks": 0,
-            "impressions": 5,
-            "ctr": 0,
-            "position": 25.2,
-            "branded": false
-          },
-          {
-            "query": "dtc ambassador program software",
-            "clicks": 0,
-            "impressions": 5,
-            "ctr": 0,
-            "position": 46,
-            "branded": false
-          },
-          {
-            "query": "retail ambassador program software",
-            "clicks": 0,
-            "impressions": 5,
-            "ctr": 0,
-            "position": 72.6,
             "branded": false
           },
           {
@@ -3389,6 +3372,22 @@
             "branded": false
           },
           {
+            "query": "brandambassador",
+            "clicks": 0,
+            "impressions": 4,
+            "ctr": 0,
+            "position": 30.3,
+            "branded": false
+          },
+          {
+            "query": "dtc ambassador program software",
+            "clicks": 0,
+            "impressions": 4,
+            "ctr": 0,
+            "position": 45.5,
+            "branded": false
+          },
+          {
             "query": "how can i be a brand ambassador",
             "clicks": 0,
             "impressions": 4,
@@ -3410,6 +3409,14 @@
             "impressions": 4,
             "ctr": 0,
             "position": 79.3,
+            "branded": false
+          },
+          {
+            "query": "retail ambassador program software",
+            "clicks": 0,
+            "impressions": 4,
+            "ctr": 0,
+            "position": 79,
             "branded": false
           },
           {
@@ -3621,14 +3628,6 @@
             "branded": false
           },
           {
-            "query": "ambassadors resourcing",
-            "clicks": 0,
-            "impressions": 2,
-            "ctr": 0,
-            "position": 52.5,
-            "branded": false
-          },
-          {
             "query": "b2c ambassador program software",
             "clicks": 0,
             "impressions": 2,
@@ -3651,6 +3650,14 @@
             "ctr": 0,
             "position": 10,
             "branded": false
+          },
+          {
+            "query": "brand ambass",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0,
+            "position": 10.5,
+            "branded": false
           }
         ]
       },
@@ -3658,14 +3665,14 @@
         "page": "https://trocglobal.com/services/mystery-shopping-and-audits/",
         "totalQueries": 88,
         "clicks": 0,
-        "impressions": 961,
+        "impressions": 952,
         "ctr": 0,
-        "position": 22.4,
+        "position": 22.6,
         "strikingDistance": [
           {
             "query": "reality check mystery shopping",
             "clicks": 0,
-            "impressions": 277,
+            "impressions": 273,
             "ctr": 0,
             "position": 7,
             "branded": false
@@ -3673,7 +3680,7 @@
           {
             "query": "reality check shopper login",
             "clicks": 0,
-            "impressions": 134,
+            "impressions": 133,
             "ctr": 0,
             "position": 5.9,
             "branded": false
@@ -3689,7 +3696,7 @@
           {
             "query": "reality check mystery shopping login",
             "clicks": 0,
-            "impressions": 35,
+            "impressions": 34,
             "ctr": 0,
             "position": 5.6,
             "branded": false
@@ -3697,9 +3704,9 @@
           {
             "query": "reality check mystery shoppers",
             "clicks": 0,
-            "impressions": 33,
+            "impressions": 31,
             "ctr": 0,
-            "position": 4.5,
+            "position": 4.6,
             "branded": false
           }
         ],
@@ -3708,7 +3715,7 @@
           {
             "query": "reality check mystery shopping",
             "clicks": 0,
-            "impressions": 277,
+            "impressions": 273,
             "ctr": 0,
             "position": 7,
             "branded": false
@@ -3716,7 +3723,7 @@
           {
             "query": "reality check shopper login",
             "clicks": 0,
-            "impressions": 134,
+            "impressions": 133,
             "ctr": 0,
             "position": 5.9,
             "branded": false
@@ -3724,9 +3731,9 @@
           {
             "query": "mystery shopping caribbean",
             "clicks": 0,
-            "impressions": 53,
+            "impressions": 52,
             "ctr": 0,
-            "position": 40.9,
+            "position": 41,
             "branded": false
           },
           {
@@ -3748,7 +3755,7 @@
           {
             "query": "reality check mystery shopping login",
             "clicks": 0,
-            "impressions": 35,
+            "impressions": 34,
             "ctr": 0,
             "position": 5.6,
             "branded": false
@@ -3756,9 +3763,9 @@
           {
             "query": "reality check mystery shoppers",
             "clicks": 0,
-            "impressions": 33,
+            "impressions": 31,
             "ctr": 0,
-            "position": 4.5,
+            "position": 4.6,
             "branded": false
           },
           {
@@ -4413,16 +4420,16 @@
       },
       {
         "page": "https://trocglobal.com/services/merchandising/",
-        "totalQueries": 193,
-        "clicks": 10,
-        "impressions": 4670,
-        "ctr": 0.21,
-        "position": 27.5,
+        "totalQueries": 190,
+        "clicks": 9,
+        "impressions": 4572,
+        "ctr": 0.2,
+        "position": 27.6,
         "strikingDistance": [
           {
             "query": "roc merchandising",
             "clicks": 0,
-            "impressions": 317,
+            "impressions": 309,
             "ctr": 0,
             "position": 7.9,
             "branded": false
@@ -4430,23 +4437,23 @@
           {
             "query": "in-store merchandising companies",
             "clicks": 0,
-            "impressions": 113,
+            "impressions": 111,
             "ctr": 0,
-            "position": 18.3,
+            "position": 18.4,
             "branded": false
           },
           {
             "query": "field merchandising companies",
             "clicks": 0,
-            "impressions": 94,
+            "impressions": 93,
             "ctr": 0,
-            "position": 15.4,
+            "position": 15.5,
             "branded": false
           },
           {
             "query": "in store merchandising companies",
             "clicks": 0,
-            "impressions": 78,
+            "impressions": 77,
             "ctr": 0,
             "position": 17.2,
             "branded": false
@@ -4454,15 +4461,15 @@
           {
             "query": "retail merchandiser companies",
             "clicks": 0,
-            "impressions": 70,
+            "impressions": 67,
             "ctr": 0,
-            "position": 17.6,
+            "position": 17.2,
             "branded": false
           },
           {
             "query": "merchandising agency",
             "clicks": 0,
-            "impressions": 69,
+            "impressions": 66,
             "ctr": 0,
             "position": 15.3,
             "branded": false
@@ -4470,7 +4477,7 @@
           {
             "query": "field merchandising services",
             "clicks": 0,
-            "impressions": 61,
+            "impressions": 60,
             "ctr": 0,
             "position": 14.2,
             "branded": false
@@ -4478,7 +4485,7 @@
           {
             "query": "retail merchandising agency",
             "clicks": 0,
-            "impressions": 59,
+            "impressions": 58,
             "ctr": 0,
             "position": 12.5,
             "branded": false
@@ -4494,9 +4501,9 @@
           {
             "query": "retail merchandising company target vendors",
             "clicks": 0,
-            "impressions": 36,
+            "impressions": 35,
             "ctr": 0,
-            "position": 15.6,
+            "position": 15.7,
             "branded": false
           },
           {
@@ -4521,23 +4528,23 @@
           {
             "query": "retail merchandising services",
             "clicks": 0,
-            "impressions": 550,
+            "impressions": 541,
             "ctr": 0,
-            "position": 22.7,
+            "position": 22.8,
             "branded": false
           },
           {
             "query": "retail merchandising solutions",
             "clicks": 4,
-            "impressions": 371,
-            "ctr": 1.08,
-            "position": 42,
+            "impressions": 367,
+            "ctr": 1.09,
+            "position": 42.2,
             "branded": false
           },
           {
             "query": "roc merchandising",
             "clicks": 0,
-            "impressions": 317,
+            "impressions": 309,
             "ctr": 0,
             "position": 7.9,
             "branded": false
@@ -4545,7 +4552,7 @@
           {
             "query": "retail merchandising company",
             "clicks": 0,
-            "impressions": 304,
+            "impressions": 296,
             "ctr": 0,
             "position": 25.3,
             "branded": false
@@ -4553,23 +4560,23 @@
           {
             "query": "retail merchandising companies",
             "clicks": 1,
-            "impressions": 236,
-            "ctr": 0.42,
+            "impressions": 229,
+            "ctr": 0.44,
             "position": 23.4,
             "branded": false
           },
           {
             "query": "retail marketing services",
             "clicks": 0,
-            "impressions": 208,
+            "impressions": 193,
             "ctr": 0,
-            "position": 32.1,
+            "position": 33.2,
             "branded": false
           },
           {
             "query": "merchandising companies",
             "clicks": 0,
-            "impressions": 123,
+            "impressions": 122,
             "ctr": 0,
             "position": 32.2,
             "branded": false
@@ -4577,7 +4584,7 @@
           {
             "query": "way to go merchandising",
             "clicks": 0,
-            "impressions": 114,
+            "impressions": 113,
             "ctr": 0,
             "position": 35.7,
             "branded": false
@@ -4585,23 +4592,23 @@
           {
             "query": "in-store merchandising companies",
             "clicks": 0,
-            "impressions": 113,
+            "impressions": 111,
             "ctr": 0,
-            "position": 18.3,
+            "position": 18.4,
             "branded": false
           },
           {
             "query": "field merchandising companies",
             "clicks": 0,
-            "impressions": 94,
+            "impressions": 93,
             "ctr": 0,
-            "position": 15.4,
+            "position": 15.5,
             "branded": false
           },
           {
             "query": "3rd party merchandising companies",
             "clicks": 0,
-            "impressions": 93,
+            "impressions": 92,
             "ctr": 0,
             "position": 29.6,
             "branded": false
@@ -4609,55 +4616,55 @@
           {
             "query": "waytogo merchandising",
             "clicks": 0,
-            "impressions": 89,
+            "impressions": 86,
             "ctr": 0,
-            "position": 35,
+            "position": 35.3,
             "branded": false
           },
           {
             "query": "merchandising company",
             "clicks": 0,
-            "impressions": 82,
+            "impressions": 81,
             "ctr": 0,
-            "position": 26.7,
+            "position": 26.8,
             "branded": false
-          },
-          {
-            "query": "troc",
-            "clicks": 1,
-            "impressions": 78,
-            "ctr": 1.28,
-            "position": 4.5,
-            "branded": true
           },
           {
             "query": "in store merchandising companies",
             "clicks": 0,
-            "impressions": 78,
+            "impressions": 77,
             "ctr": 0,
             "position": 17.2,
             "branded": false
           },
           {
-            "query": "retail merchandise solution",
+            "query": "troc",
             "clicks": 0,
             "impressions": 77,
             "ctr": 0,
-            "position": 30.5,
+            "position": 4.5,
+            "branded": true
+          },
+          {
+            "query": "retail merchandise solution",
+            "clicks": 0,
+            "impressions": 76,
+            "ctr": 0,
+            "position": 30.6,
             "branded": false
           },
           {
             "query": "retail merchandiser companies",
             "clicks": 0,
-            "impressions": 70,
+            "impressions": 67,
             "ctr": 0,
-            "position": 17.6,
+            "position": 17.2,
             "branded": false
           },
           {
             "query": "merchandising agency",
             "clicks": 0,
-            "impressions": 69,
+            "impressions": 66,
             "ctr": 0,
             "position": 15.3,
             "branded": false
@@ -4665,15 +4672,15 @@
           {
             "query": "retail merchandising service companies",
             "clicks": 0,
-            "impressions": 63,
+            "impressions": 61,
             "ctr": 0,
-            "position": 37.4,
+            "position": 37.9,
             "branded": false
           },
           {
             "query": "field merchandising services",
             "clicks": 0,
-            "impressions": 61,
+            "impressions": 60,
             "ctr": 0,
             "position": 14.2,
             "branded": false
@@ -4681,7 +4688,7 @@
           {
             "query": "retail merchandising agency",
             "clicks": 0,
-            "impressions": 59,
+            "impressions": 58,
             "ctr": 0,
             "position": 12.5,
             "branded": false
@@ -4697,9 +4704,9 @@
           {
             "query": "retail merchandising company vancouver",
             "clicks": 0,
-            "impressions": 53,
+            "impressions": 52,
             "ctr": 0,
-            "position": 48.2,
+            "position": 48.3,
             "branded": false
           },
           {
@@ -4713,15 +4720,15 @@
           {
             "query": "merchandise service",
             "clicks": 0,
-            "impressions": 47,
+            "impressions": 46,
             "ctr": 0,
-            "position": 58.9,
+            "position": 58.6,
             "branded": false
           },
           {
             "query": "retail merchandising solution",
             "clicks": 0,
-            "impressions": 43,
+            "impressions": 42,
             "ctr": 0,
             "position": 21.9,
             "branded": false
@@ -4737,17 +4744,9 @@
           {
             "query": "merchandising outsourcing",
             "clicks": 0,
-            "impressions": 39,
+            "impressions": 38,
             "ctr": 0,
-            "position": 38.7,
-            "branded": false
-          },
-          {
-            "query": "merchandising services",
-            "clicks": 0,
-            "impressions": 36,
-            "ctr": 0,
-            "position": 45.8,
+            "position": 37.4,
             "branded": false
           },
           {
@@ -4759,19 +4758,19 @@
             "branded": false
           },
           {
-            "query": "retail merchandising company target vendors",
-            "clicks": 0,
-            "impressions": 36,
-            "ctr": 0,
-            "position": 15.6,
-            "branded": false
-          },
-          {
-            "query": "outsourcing merchandising services",
+            "query": "merchandising services",
             "clicks": 0,
             "impressions": 35,
             "ctr": 0,
-            "position": 64.2,
+            "position": 44.9,
+            "branded": false
+          },
+          {
+            "query": "retail merchandising company target vendors",
+            "clicks": 0,
+            "impressions": 35,
+            "ctr": 0,
+            "position": 15.7,
             "branded": false
           },
           {
@@ -4783,6 +4782,14 @@
             "branded": false
           },
           {
+            "query": "outsourcing merchandising services",
+            "clicks": 0,
+            "impressions": 34,
+            "ctr": 0,
+            "position": 64,
+            "branded": false
+          },
+          {
             "query": "t roc",
             "clicks": 0,
             "impressions": 34,
@@ -4791,17 +4798,9 @@
             "branded": true
           },
           {
-            "query": "product merchandising company",
-            "clicks": 0,
-            "impressions": 30,
-            "ctr": 0,
-            "position": 31.4,
-            "branded": false
-          },
-          {
             "query": "brand merchandising companies",
             "clicks": 0,
-            "impressions": 29,
+            "impressions": 28,
             "ctr": 0,
             "position": 30.3,
             "branded": false
@@ -4812,6 +4811,14 @@
             "impressions": 28,
             "ctr": 0,
             "position": 24.2,
+            "branded": false
+          },
+          {
+            "query": "product merchandising company",
+            "clicks": 0,
+            "impressions": 28,
+            "ctr": 0,
+            "position": 31.7,
             "branded": false
           },
           {
@@ -4847,19 +4854,19 @@
             "branded": false
           },
           {
-            "query": "top retail merchandising companies",
-            "clicks": 0,
-            "impressions": 24,
-            "ctr": 0,
-            "position": 36.9,
-            "branded": false
-          },
-          {
             "query": "retail merchandising companie",
             "clicks": 0,
             "impressions": 23,
             "ctr": 0,
             "position": 14,
+            "branded": false
+          },
+          {
+            "query": "top retail merchandising companies",
+            "clicks": 0,
+            "impressions": 23,
+            "ctr": 0,
+            "position": 36.7,
             "branded": false
           },
           {
@@ -4895,19 +4902,19 @@
             "branded": false
           },
           {
-            "query": "merchandise services",
-            "clicks": 0,
-            "impressions": 18,
-            "ctr": 0,
-            "position": 33.8,
-            "branded": false
-          },
-          {
             "query": "rct merchandising opc",
             "clicks": 1,
             "impressions": 17,
             "ctr": 5.88,
             "position": 6.4,
+            "branded": false
+          },
+          {
+            "query": "merchandise services",
+            "clicks": 0,
+            "impressions": 17,
+            "ctr": 0,
+            "position": 32.3,
             "branded": false
           },
           {
@@ -4932,14 +4939,6 @@
             "impressions": 16,
             "ctr": 0,
             "position": 15,
-            "branded": false
-          },
-          {
-            "query": "grocery merchandising companies",
-            "clicks": 0,
-            "impressions": 15,
-            "ctr": 0,
-            "position": 43.1,
             "branded": false
           },
           {
@@ -4975,14 +4974,6 @@
             "branded": false
           },
           {
-            "query": "merchandising solution companies",
-            "clicks": 0,
-            "impressions": 14,
-            "ctr": 0,
-            "position": 22.4,
-            "branded": false
-          },
-          {
             "query": "third party merchandising companies",
             "clicks": 0,
             "impressions": 14,
@@ -5005,6 +4996,22 @@
             "ctr": 15.38,
             "position": 2.2,
             "branded": true
+          },
+          {
+            "query": "grocery merchandising companies",
+            "clicks": 0,
+            "impressions": 13,
+            "ctr": 0,
+            "position": 46.8,
+            "branded": false
+          },
+          {
+            "query": "merchandising solution companies",
+            "clicks": 0,
+            "impressions": 13,
+            "ctr": 0,
+            "position": 23.2,
+            "branded": false
           },
           {
             "query": "best retail merchandising companies",
@@ -5052,14 +5059,6 @@
             "impressions": 8,
             "ctr": 0,
             "position": 37.1,
-            "branded": false
-          },
-          {
-            "query": "merchandising company vancouver",
-            "clicks": 0,
-            "impressions": 8,
-            "ctr": 0,
-            "position": 43,
             "branded": false
           },
           {
@@ -5151,6 +5150,14 @@
             "branded": false
           },
           {
+            "query": "merchandising company vancouver",
+            "clicks": 0,
+            "impressions": 5,
+            "ctr": 0,
+            "position": 43.6,
+            "branded": false
+          },
+          {
             "query": "merchandising office",
             "clicks": 0,
             "impressions": 5,
@@ -5207,14 +5214,6 @@
             "branded": false
           },
           {
-            "query": "in-store merchandising",
-            "clicks": 0,
-            "impressions": 4,
-            "ctr": 0,
-            "position": 21.3,
-            "branded": false
-          },
-          {
             "query": "in-store merchandising company",
             "clicks": 0,
             "impressions": 4,
@@ -5263,14 +5262,6 @@
             "branded": true
           },
           {
-            "query": "rocreports",
-            "clicks": 0,
-            "impressions": 4,
-            "ctr": 0,
-            "position": 10,
-            "branded": false
-          },
-          {
             "query": "best merchandising service for specialty retailers",
             "clicks": 0,
             "impressions": 3,
@@ -5284,6 +5275,14 @@
             "impressions": 3,
             "ctr": 0,
             "position": 70.3,
+            "branded": false
+          },
+          {
+            "query": "in-store merchandising",
+            "clicks": 0,
+            "impressions": 3,
+            "ctr": 0,
+            "position": 21,
             "branded": false
           },
           {
@@ -5317,6 +5316,14 @@
             "ctr": 0,
             "position": 63.3,
             "branded": false
+          },
+          {
+            "query": "retail services agency",
+            "clicks": 0,
+            "impressions": 3,
+            "ctr": 0,
+            "position": 77.3,
+            "branded": false
           }
         ]
       },
@@ -5324,14 +5331,14 @@
         "page": "https://trocglobal.com/merchandising-services/",
         "totalQueries": 297,
         "clicks": 4,
-        "impressions": 8455,
+        "impressions": 8480,
         "ctr": 0.05,
         "position": 14.7,
         "strikingDistance": [
           {
             "query": "retail merchandising services",
             "clicks": 1,
-            "impressions": 2049,
+            "impressions": 2054,
             "ctr": 0.05,
             "position": 13.7,
             "branded": false
@@ -5339,15 +5346,15 @@
           {
             "query": "merchandising services",
             "clicks": 0,
-            "impressions": 872,
+            "impressions": 865,
             "ctr": 0,
-            "position": 17.8,
+            "position": 18,
             "branded": false
           },
           {
             "query": "retail merchandising",
             "clicks": 0,
-            "impressions": 427,
+            "impressions": 428,
             "ctr": 0,
             "position": 18.9,
             "branded": false
@@ -5355,15 +5362,15 @@
           {
             "query": "retail merchandising solutions",
             "clicks": 3,
-            "impressions": 420,
+            "impressions": 423,
             "ctr": 0.71,
-            "position": 16.2,
+            "position": 16.3,
             "branded": false
           },
           {
             "query": "retail merchandising service",
             "clicks": 0,
-            "impressions": 270,
+            "impressions": 271,
             "ctr": 0,
             "position": 11.3,
             "branded": false
@@ -5371,17 +5378,17 @@
           {
             "query": "service merchandising",
             "clicks": 0,
-            "impressions": 249,
+            "impressions": 251,
             "ctr": 0,
-            "position": 17.2,
+            "position": 17.3,
             "branded": false
           },
           {
             "query": "merchandise service",
             "clicks": 0,
-            "impressions": 225,
+            "impressions": 228,
             "ctr": 0,
-            "position": 10.3,
+            "position": 10.5,
             "branded": false
           },
           {
@@ -5395,23 +5402,23 @@
           {
             "query": "roc merchandising",
             "clicks": 0,
-            "impressions": 184,
+            "impressions": 194,
             "ctr": 0,
-            "position": 11.7,
+            "position": 11.6,
             "branded": false
           },
           {
             "query": "merchandising service",
             "clicks": 0,
-            "impressions": 183,
+            "impressions": 170,
             "ctr": 0,
-            "position": 14.4,
+            "position": 14.5,
             "branded": false
           },
           {
             "query": "in-store merchandising services",
             "clicks": 0,
-            "impressions": 164,
+            "impressions": 163,
             "ctr": 0,
             "position": 7.1,
             "branded": false
@@ -5427,23 +5434,23 @@
           {
             "query": "full service merchandising",
             "clicks": 0,
-            "impressions": 149,
+            "impressions": 150,
             "ctr": 0,
-            "position": 9.7,
+            "position": 9.6,
             "branded": false
           },
           {
             "query": "in store merchandising services",
             "clicks": 0,
-            "impressions": 126,
+            "impressions": 127,
             "ctr": 0,
-            "position": 8.8,
+            "position": 8.7,
             "branded": false
           },
           {
             "query": "retail merchandising service companies",
             "clicks": 0,
-            "impressions": 122,
+            "impressions": 124,
             "ctr": 0,
             "position": 8.7,
             "branded": false
@@ -5451,9 +5458,9 @@
           {
             "query": "merchandising outsourcing",
             "clicks": 0,
-            "impressions": 107,
+            "impressions": 106,
             "ctr": 0,
-            "position": 12.9,
+            "position": 13.6,
             "branded": false
           },
           {
@@ -5467,7 +5474,7 @@
           {
             "query": "retail merchandise solution",
             "clicks": 0,
-            "impressions": 89,
+            "impressions": 92,
             "ctr": 0,
             "position": 16.5,
             "branded": false
@@ -5475,39 +5482,39 @@
           {
             "query": "visual merchandising services",
             "clicks": 0,
-            "impressions": 76,
+            "impressions": 75,
             "ctr": 0,
-            "position": 15,
+            "position": 15.1,
             "branded": false
           },
           {
             "query": "store merchandising services",
             "clicks": 0,
-            "impressions": 66,
+            "impressions": 65,
             "ctr": 0,
             "position": 5.2,
             "branded": false
           },
           {
-            "query": "compare the cost of mobile-first merchandising platforms requiring no annual contracts.",
-            "clicks": 0,
-            "impressions": 60,
-            "ctr": 0,
-            "position": 6.6,
-            "branded": false
-          },
-          {
             "query": "retail merchandise programs",
             "clicks": 0,
-            "impressions": 59,
+            "impressions": 60,
             "ctr": 0,
             "position": 9.2,
             "branded": false
           },
           {
+            "query": "compare the cost of mobile-first merchandising platforms requiring no annual contracts.",
+            "clicks": 0,
+            "impressions": 59,
+            "ctr": 0,
+            "position": 6.7,
+            "branded": false
+          },
+          {
             "query": "manage merchasing service organizations",
             "clicks": 0,
-            "impressions": 56,
+            "impressions": 57,
             "ctr": 0,
             "position": 5.7,
             "branded": false
@@ -5515,7 +5522,7 @@
           {
             "query": "what is retail merchandising services",
             "clicks": 0,
-            "impressions": 49,
+            "impressions": 50,
             "ctr": 0,
             "position": 6.6,
             "branded": false
@@ -5523,9 +5530,9 @@
           {
             "query": "retail merchandiser services",
             "clicks": 0,
-            "impressions": 42,
+            "impressions": 43,
             "ctr": 0,
-            "position": 9.4,
+            "position": 9.7,
             "branded": false
           },
           {
@@ -5537,11 +5544,11 @@
             "branded": false
           },
           {
-            "query": "retail merchandising service automation",
+            "query": "retail visual merchandising services for new product launches.",
             "clicks": 0,
             "impressions": 37,
             "ctr": 0,
-            "position": 6,
+            "position": 6.1,
             "branded": false
           },
           {
@@ -5553,11 +5560,19 @@
             "branded": false
           },
           {
-            "query": "retail visual merchandising services for new product launches.",
+            "query": "retail merchandising service automation",
+            "clicks": 0,
+            "impressions": 36,
+            "ctr": 0,
+            "position": 6,
+            "branded": false
+          },
+          {
+            "query": "best merchandising services for regional retail chains",
             "clicks": 0,
             "impressions": 35,
             "ctr": 0,
-            "position": 5.9,
+            "position": 4.6,
             "branded": false
           },
           {
@@ -5569,14 +5584,6 @@
             "branded": false
           },
           {
-            "query": "best merchandising services for regional retail chains",
-            "clicks": 0,
-            "impressions": 32,
-            "ctr": 0,
-            "position": 4.9,
-            "branded": false
-          },
-          {
             "query": "end-to-end merchandise services",
             "clicks": 0,
             "impressions": 25,
@@ -5585,11 +5592,11 @@
             "branded": false
           },
           {
-            "query": "retail merch",
+            "query": "retail merchandise services",
             "clicks": 0,
             "impressions": 25,
             "ctr": 0,
-            "position": 18.6,
+            "position": 7.4,
             "branded": false
           },
           {
@@ -5601,19 +5608,19 @@
             "branded": false
           },
           {
-            "query": "retail merchandise services",
+            "query": "retail merch",
             "clicks": 0,
-            "impressions": 24,
+            "impressions": 23,
             "ctr": 0,
-            "position": 7.4,
+            "position": 18.7,
             "branded": false
           },
           {
             "query": "top in-store merchandising service providers",
             "clicks": 0,
-            "impressions": 22,
+            "impressions": 23,
             "ctr": 0,
-            "position": 7.9,
+            "position": 7.8,
             "branded": false
           },
           {
@@ -5638,7 +5645,7 @@
           {
             "query": "retail merchandising services",
             "clicks": 1,
-            "impressions": 2049,
+            "impressions": 2054,
             "ctr": 0.05,
             "position": 13.7,
             "branded": false
@@ -5646,15 +5653,15 @@
           {
             "query": "merchandising services",
             "clicks": 0,
-            "impressions": 872,
+            "impressions": 865,
             "ctr": 0,
-            "position": 17.8,
+            "position": 18,
             "branded": false
           },
           {
             "query": "retail merchandising",
             "clicks": 0,
-            "impressions": 427,
+            "impressions": 428,
             "ctr": 0,
             "position": 18.9,
             "branded": false
@@ -5662,15 +5669,15 @@
           {
             "query": "retail merchandising solutions",
             "clicks": 3,
-            "impressions": 420,
+            "impressions": 423,
             "ctr": 0.71,
-            "position": 16.2,
+            "position": 16.3,
             "branded": false
           },
           {
             "query": "retail merchandising service",
             "clicks": 0,
-            "impressions": 270,
+            "impressions": 271,
             "ctr": 0,
             "position": 11.3,
             "branded": false
@@ -5678,17 +5685,17 @@
           {
             "query": "service merchandising",
             "clicks": 0,
-            "impressions": 249,
+            "impressions": 251,
             "ctr": 0,
-            "position": 17.2,
+            "position": 17.3,
             "branded": false
           },
           {
             "query": "merchandise service",
             "clicks": 0,
-            "impressions": 225,
+            "impressions": 228,
             "ctr": 0,
-            "position": 10.3,
+            "position": 10.5,
             "branded": false
           },
           {
@@ -5702,23 +5709,23 @@
           {
             "query": "roc merchandising",
             "clicks": 0,
-            "impressions": 184,
+            "impressions": 194,
             "ctr": 0,
-            "position": 11.7,
+            "position": 11.6,
             "branded": false
           },
           {
             "query": "merchandising service",
             "clicks": 0,
-            "impressions": 183,
+            "impressions": 170,
             "ctr": 0,
-            "position": 14.4,
+            "position": 14.5,
             "branded": false
           },
           {
             "query": "in-store merchandising services",
             "clicks": 0,
-            "impressions": 164,
+            "impressions": 163,
             "ctr": 0,
             "position": 7.1,
             "branded": false
@@ -5734,23 +5741,23 @@
           {
             "query": "full service merchandising",
             "clicks": 0,
-            "impressions": 149,
+            "impressions": 150,
             "ctr": 0,
-            "position": 9.7,
+            "position": 9.6,
             "branded": false
           },
           {
             "query": "in store merchandising services",
             "clicks": 0,
-            "impressions": 126,
+            "impressions": 127,
             "ctr": 0,
-            "position": 8.8,
+            "position": 8.7,
             "branded": false
           },
           {
             "query": "retail merchandising service companies",
             "clicks": 0,
-            "impressions": 122,
+            "impressions": 124,
             "ctr": 0,
             "position": 8.7,
             "branded": false
@@ -5758,7 +5765,7 @@
           {
             "query": "retail merchandise discovery",
             "clicks": 0,
-            "impressions": 108,
+            "impressions": 109,
             "ctr": 0,
             "position": 22.4,
             "branded": false
@@ -5766,9 +5773,9 @@
           {
             "query": "merchandising outsourcing",
             "clicks": 0,
-            "impressions": 107,
+            "impressions": 106,
             "ctr": 0,
-            "position": 12.9,
+            "position": 13.6,
             "branded": false
           },
           {
@@ -5782,7 +5789,7 @@
           {
             "query": "retail merchandise solution",
             "clicks": 0,
-            "impressions": 89,
+            "impressions": 92,
             "ctr": 0,
             "position": 16.5,
             "branded": false
@@ -5790,39 +5797,39 @@
           {
             "query": "visual merchandising services",
             "clicks": 0,
-            "impressions": 76,
+            "impressions": 75,
             "ctr": 0,
-            "position": 15,
+            "position": 15.1,
             "branded": false
           },
           {
             "query": "store merchandising services",
             "clicks": 0,
-            "impressions": 66,
+            "impressions": 65,
             "ctr": 0,
             "position": 5.2,
             "branded": false
           },
           {
-            "query": "compare the cost of mobile-first merchandising platforms requiring no annual contracts.",
-            "clicks": 0,
-            "impressions": 60,
-            "ctr": 0,
-            "position": 6.6,
-            "branded": false
-          },
-          {
             "query": "retail merchandise programs",
             "clicks": 0,
-            "impressions": 59,
+            "impressions": 60,
             "ctr": 0,
             "position": 9.2,
             "branded": false
           },
           {
+            "query": "compare the cost of mobile-first merchandising platforms requiring no annual contracts.",
+            "clicks": 0,
+            "impressions": 59,
+            "ctr": 0,
+            "position": 6.7,
+            "branded": false
+          },
+          {
             "query": "manage merchasing service organizations",
             "clicks": 0,
-            "impressions": 56,
+            "impressions": 57,
             "ctr": 0,
             "position": 5.7,
             "branded": false
@@ -5836,27 +5843,35 @@
             "branded": false
           },
           {
-            "query": "retail merchandise",
-            "clicks": 0,
-            "impressions": 50,
-            "ctr": 0,
-            "position": 20.9,
-            "branded": false
-          },
-          {
             "query": "what is retail merchandising services",
             "clicks": 0,
-            "impressions": 49,
+            "impressions": 50,
             "ctr": 0,
             "position": 6.6,
             "branded": false
           },
           {
+            "query": "retail merchandise",
+            "clicks": 0,
+            "impressions": 48,
+            "ctr": 0,
+            "position": 21,
+            "branded": false
+          },
+          {
             "query": "retail merchandiser services",
+            "clicks": 0,
+            "impressions": 43,
+            "ctr": 0,
+            "position": 9.7,
+            "branded": false
+          },
+          {
+            "query": "how do i compare retail display agencies by service quality?",
             "clicks": 0,
             "impressions": 42,
             "ctr": 0,
-            "position": 9.4,
+            "position": 3,
             "branded": false
           },
           {
@@ -5868,27 +5883,19 @@
             "branded": false
           },
           {
-            "query": "how do i compare retail display agencies by service quality?",
-            "clicks": 0,
-            "impressions": 41,
-            "ctr": 0,
-            "position": 2.8,
-            "branded": false
-          },
-          {
             "query": "merchandising services company",
             "clicks": 0,
-            "impressions": 37,
+            "impressions": 38,
             "ctr": 0,
-            "position": 29.8,
+            "position": 29.4,
             "branded": false
           },
           {
-            "query": "retail merchandising service automation",
+            "query": "retail visual merchandising services for new product launches.",
             "clicks": 0,
             "impressions": 37,
             "ctr": 0,
-            "position": 6,
+            "position": 6.1,
             "branded": false
           },
           {
@@ -5900,19 +5907,27 @@
             "branded": false
           },
           {
+            "query": "retail merchandising service automation",
+            "clicks": 0,
+            "impressions": 36,
+            "ctr": 0,
+            "position": 6,
+            "branded": false
+          },
+          {
+            "query": "best merchandising services for regional retail chains",
+            "clicks": 0,
+            "impressions": 35,
+            "ctr": 0,
+            "position": 4.6,
+            "branded": false
+          },
+          {
             "query": "consumer electronics merchandising services",
             "clicks": 0,
             "impressions": 35,
             "ctr": 0,
             "position": 2.2,
-            "branded": false
-          },
-          {
-            "query": "retail visual merchandising services for new product launches.",
-            "clicks": 0,
-            "impressions": 35,
-            "ctr": 0,
-            "position": 5.9,
             "branded": false
           },
           {
@@ -5932,11 +5947,11 @@
             "branded": false
           },
           {
-            "query": "best merchandising services for regional retail chains",
+            "query": "retail merchandising company",
             "clicks": 0,
-            "impressions": 32,
+            "impressions": 27,
             "ctr": 0,
-            "position": 4.9,
+            "position": 33.9,
             "branded": false
           },
           {
@@ -5948,19 +5963,11 @@
             "branded": false
           },
           {
-            "query": "retail merch",
+            "query": "retail merchandise services",
             "clicks": 0,
             "impressions": 25,
             "ctr": 0,
-            "position": 18.6,
-            "branded": false
-          },
-          {
-            "query": "retail merchandising company",
-            "clicks": 0,
-            "impressions": 25,
-            "ctr": 0,
-            "position": 33.1,
+            "position": 7.4,
             "branded": false
           },
           {
@@ -5969,14 +5976,6 @@
             "impressions": 24,
             "ctr": 0,
             "position": 9.1,
-            "branded": false
-          },
-          {
-            "query": "retail merchandise services",
-            "clicks": 0,
-            "impressions": 24,
-            "ctr": 0,
-            "position": 7.4,
             "branded": false
           },
           {
@@ -5996,6 +5995,14 @@
             "branded": true
           },
           {
+            "query": "retail merch",
+            "clicks": 0,
+            "impressions": 23,
+            "ctr": 0,
+            "position": 18.7,
+            "branded": false
+          },
+          {
             "query": "retail merchandising services ltd",
             "clicks": 0,
             "impressions": 23,
@@ -6004,19 +6011,19 @@
             "branded": false
           },
           {
+            "query": "top in-store merchandising service providers",
+            "clicks": 0,
+            "impressions": 23,
+            "ctr": 0,
+            "position": 7.8,
+            "branded": false
+          },
+          {
             "query": "cost of non-compliance store merchandising",
             "clicks": 0,
             "impressions": 22,
             "ctr": 0,
             "position": 20.2,
-            "branded": false
-          },
-          {
-            "query": "top in-store merchandising service providers",
-            "clicks": 0,
-            "impressions": 22,
-            "ctr": 0,
-            "position": 7.9,
             "branded": false
           },
           {
@@ -6164,6 +6171,14 @@
             "branded": false
           },
           {
+            "query": "merchandising service companies",
+            "clicks": 0,
+            "impressions": 14,
+            "ctr": 0,
+            "position": 32.4,
+            "branded": false
+          },
+          {
             "query": "merchandisingservice",
             "clicks": 0,
             "impressions": 14,
@@ -6185,6 +6200,14 @@
             "impressions": 13,
             "ctr": 0,
             "position": 16.2,
+            "branded": false
+          },
+          {
+            "query": "retail merchandising solution",
+            "clicks": 0,
+            "impressions": 13,
+            "ctr": 0,
+            "position": 23.1,
             "branded": false
           },
           {
@@ -6212,11 +6235,11 @@
             "branded": false
           },
           {
-            "query": "which firms excel in retail services and merchandising strategies?",
+            "query": "who handles retail merchandising and in-store retail execution for consumer brands?",
             "clicks": 0,
             "impressions": 13,
             "ctr": 0,
-            "position": 6.2,
+            "position": 8.2,
             "branded": false
           },
           {
@@ -6228,27 +6251,11 @@
             "branded": false
           },
           {
-            "query": "merchandising service companies",
-            "clicks": 0,
-            "impressions": 12,
-            "ctr": 0,
-            "position": 23.9,
-            "branded": false
-          },
-          {
             "query": "planogram reset services",
             "clicks": 0,
             "impressions": 12,
             "ctr": 0,
             "position": 71.4,
-            "branded": false
-          },
-          {
-            "query": "retail merchandising solution",
-            "clicks": 0,
-            "impressions": 12,
-            "ctr": 0,
-            "position": 23.7,
             "branded": false
           },
           {
@@ -6268,11 +6275,11 @@
             "branded": false
           },
           {
-            "query": "who handles retail merchandising and in-store retail execution for consumer brands?",
+            "query": "which firms excel in retail services and merchandising strategies?",
             "clicks": 0,
             "impressions": 12,
             "ctr": 0,
-            "position": 8,
+            "position": 6.7,
             "branded": false
           },
           {
@@ -6289,14 +6296,6 @@
             "impressions": 11,
             "ctr": 0,
             "position": 42,
-            "branded": false
-          },
-          {
-            "query": "retail marketing services market",
-            "clicks": 0,
-            "impressions": 11,
-            "ctr": 0,
-            "position": 58.2,
             "branded": false
           },
           {
@@ -6340,11 +6339,35 @@
             "branded": false
           },
           {
+            "query": "field merchandising services",
+            "clicks": 0,
+            "impressions": 9,
+            "ctr": 0,
+            "position": 9,
+            "branded": false
+          },
+          {
             "query": "in store merchandising companies",
             "clicks": 0,
             "impressions": 9,
             "ctr": 0,
             "position": 10.3,
+            "branded": false
+          },
+          {
+            "query": "merchandising vendor",
+            "clicks": 0,
+            "impressions": 9,
+            "ctr": 0,
+            "position": 38.2,
+            "branded": false
+          },
+          {
+            "query": "retail marketing services market",
+            "clicks": 0,
+            "impressions": 9,
+            "ctr": 0,
+            "position": 60.3,
             "branded": false
           },
           {
@@ -6412,22 +6435,6 @@
             "branded": false
           },
           {
-            "query": "field merchandising services",
-            "clicks": 0,
-            "impressions": 8,
-            "ctr": 0,
-            "position": 9,
-            "branded": false
-          },
-          {
-            "query": "merchandise retail",
-            "clicks": 0,
-            "impressions": 8,
-            "ctr": 0,
-            "position": 18.8,
-            "branded": false
-          },
-          {
             "query": "pricing and merchandising",
             "clicks": 0,
             "impressions": 8,
@@ -6439,16 +6446,16 @@
       },
       {
         "page": "https://trocglobal.com/retail-merchandising/",
-        "totalQueries": 252,
+        "totalQueries": 251,
         "clicks": 1,
-        "impressions": 5703,
+        "impressions": 5761,
         "ctr": 0.02,
-        "position": 38,
+        "position": 37.9,
         "strikingDistance": [
           {
             "query": "retail merchandising trends",
             "clicks": 0,
-            "impressions": 93,
+            "impressions": 92,
             "ctr": 0,
             "position": 10.1,
             "branded": false
@@ -6456,9 +6463,9 @@
           {
             "query": "difference between merchandising and retailing",
             "clicks": 0,
-            "impressions": 85,
+            "impressions": 86,
             "ctr": 0,
-            "position": 13.6,
+            "position": 13.5,
             "branded": false
           },
           {
@@ -6470,33 +6477,33 @@
             "branded": false
           },
           {
-            "query": "merchandising",
-            "clicks": 0,
-            "impressions": 63,
-            "ctr": 0,
-            "position": 9,
-            "branded": false
-          },
-          {
-            "query": "retailing merchandising",
-            "clicks": 0,
-            "impressions": 63,
-            "ctr": 0,
-            "position": 17.7,
-            "branded": false
-          },
-          {
             "query": "how do retailers manage global and local merchandising strategies?",
             "clicks": 0,
-            "impressions": 61,
+            "impressions": 66,
             "ctr": 0,
             "position": 4.2,
             "branded": false
           },
           {
+            "query": "merchandising",
+            "clicks": 0,
+            "impressions": 65,
+            "ctr": 0,
+            "position": 10,
+            "branded": false
+          },
+          {
+            "query": "retailing merchandising",
+            "clicks": 0,
+            "impressions": 65,
+            "ctr": 0,
+            "position": 17.5,
+            "branded": false
+          },
+          {
             "query": "what are the main challenges of in-store merchandising execution",
             "clicks": 0,
-            "impressions": 54,
+            "impressions": 55,
             "ctr": 0,
             "position": 8.7,
             "branded": false
@@ -6504,7 +6511,7 @@
           {
             "query": "why is merchandising important to retailers",
             "clicks": 0,
-            "impressions": 54,
+            "impressions": 55,
             "ctr": 0,
             "position": 11.1,
             "branded": false
@@ -6528,7 +6535,7 @@
           {
             "query": "finding efficient retail merchandising solutions.",
             "clicks": 0,
-            "impressions": 38,
+            "impressions": 37,
             "ctr": 0,
             "position": 8.4,
             "branded": false
@@ -6539,6 +6546,14 @@
             "impressions": 36,
             "ctr": 0,
             "position": 10.9,
+            "branded": false
+          },
+          {
+            "query": "retail store visual merchandising",
+            "clicks": 0,
+            "impressions": 25,
+            "ctr": 0,
+            "position": 20,
             "branded": false
           },
           {
@@ -6571,33 +6586,33 @@
           {
             "query": "retail merchandising",
             "clicks": 0,
-            "impressions": 2136,
+            "impressions": 2156,
             "ctr": 0,
-            "position": 46,
+            "position": 45.7,
             "branded": false
           },
           {
             "query": "retail merchandising solutions",
             "clicks": 0,
-            "impressions": 201,
+            "impressions": 200,
             "ctr": 0,
-            "position": 52.8,
+            "position": 52.6,
             "branded": false
           },
           {
             "query": "what is merchandising in retail",
             "clicks": 0,
-            "impressions": 186,
+            "impressions": 187,
             "ctr": 0,
-            "position": 34.1,
+            "position": 34.4,
             "branded": false
           },
           {
             "query": "merchandisers",
             "clicks": 0,
-            "impressions": 165,
+            "impressions": 172,
             "ctr": 0,
-            "position": 21.1,
+            "position": 21.5,
             "branded": false
           },
           {
@@ -6611,33 +6626,33 @@
           {
             "query": "what is retail merchandising",
             "clicks": 0,
-            "impressions": 128,
+            "impressions": 131,
             "ctr": 0,
-            "position": 46.3,
+            "position": 46.4,
             "branded": false
           },
           {
             "query": "merchandising retail",
             "clicks": 0,
-            "impressions": 126,
+            "impressions": 130,
             "ctr": 0,
-            "position": 30.2,
+            "position": 29.9,
             "branded": false
           },
           {
             "query": "retail store merchandising",
             "clicks": 0,
-            "impressions": 124,
+            "impressions": 127,
             "ctr": 0,
-            "position": 34.3,
+            "position": 34.5,
             "branded": false
           },
           {
             "query": "retail merchandising meaning",
             "clicks": 0,
-            "impressions": 95,
+            "impressions": 96,
             "ctr": 0,
-            "position": 55.9,
+            "position": 56,
             "branded": false
           },
           {
@@ -6651,7 +6666,7 @@
           {
             "query": "retail merchandising trends",
             "clicks": 0,
-            "impressions": 93,
+            "impressions": 92,
             "ctr": 0,
             "position": 10.1,
             "branded": false
@@ -6659,17 +6674,17 @@
           {
             "query": "difference between merchandising and retailing",
             "clicks": 0,
-            "impressions": 85,
+            "impressions": 86,
             "ctr": 0,
-            "position": 13.6,
+            "position": 13.5,
             "branded": false
           },
           {
             "query": "merchandising optimization",
             "clicks": 0,
-            "impressions": 82,
+            "impressions": 83,
             "ctr": 0,
-            "position": 44.2,
+            "position": 44.3,
             "branded": false
           },
           {
@@ -6689,6 +6704,14 @@
             "branded": false
           },
           {
+            "query": "retail visibility",
+            "clicks": 0,
+            "impressions": 71,
+            "ctr": 0,
+            "position": 67.3,
+            "branded": false
+          },
+          {
             "query": "how merchandising teams support store openings",
             "clicks": 0,
             "impressions": 69,
@@ -6697,35 +6720,27 @@
             "branded": false
           },
           {
-            "query": "retail visibility",
+            "query": "how do retailers manage global and local merchandising strategies?",
             "clicks": 0,
-            "impressions": 69,
+            "impressions": 66,
             "ctr": 0,
-            "position": 67.7,
+            "position": 4.2,
             "branded": false
           },
           {
             "query": "merchandising",
             "clicks": 0,
-            "impressions": 63,
+            "impressions": 65,
             "ctr": 0,
-            "position": 9,
+            "position": 10,
             "branded": false
           },
           {
             "query": "retailing merchandising",
             "clicks": 0,
-            "impressions": 63,
+            "impressions": 65,
             "ctr": 0,
-            "position": 17.7,
-            "branded": false
-          },
-          {
-            "query": "how do retailers manage global and local merchandising strategies?",
-            "clicks": 0,
-            "impressions": 61,
-            "ctr": 0,
-            "position": 4.2,
+            "position": 17.5,
             "branded": false
           },
           {
@@ -6747,7 +6762,7 @@
           {
             "query": "what are the main challenges of in-store merchandising execution",
             "clicks": 0,
-            "impressions": 54,
+            "impressions": 55,
             "ctr": 0,
             "position": 8.7,
             "branded": false
@@ -6755,7 +6770,7 @@
           {
             "query": "why is merchandising important to retailers",
             "clicks": 0,
-            "impressions": 54,
+            "impressions": 55,
             "ctr": 0,
             "position": 11.1,
             "branded": false
@@ -6763,9 +6778,9 @@
           {
             "query": "retail merchandise",
             "clicks": 0,
-            "impressions": 49,
+            "impressions": 50,
             "ctr": 0,
-            "position": 62.3,
+            "position": 62.4,
             "branded": false
           },
           {
@@ -6803,7 +6818,7 @@
           {
             "query": "finding efficient retail merchandising solutions.",
             "clicks": 0,
-            "impressions": 38,
+            "impressions": 37,
             "ctr": 0,
             "position": 8.4,
             "branded": false
@@ -6814,14 +6829,6 @@
             "impressions": 36,
             "ctr": 0,
             "position": 10.9,
-            "branded": false
-          },
-          {
-            "query": "retail and merchandising",
-            "clicks": 0,
-            "impressions": 33,
-            "ctr": 0,
-            "position": 24.2,
             "branded": false
           },
           {
@@ -6841,27 +6848,35 @@
             "branded": false
           },
           {
+            "query": "retail and merchandising",
+            "clicks": 0,
+            "impressions": 30,
+            "ctr": 0,
+            "position": 23.4,
+            "branded": false
+          },
+          {
             "query": "product merchandising",
             "clicks": 0,
-            "impressions": 28,
+            "impressions": 29,
             "ctr": 0,
-            "position": 40.1,
+            "position": 39.4,
             "branded": false
           },
           {
             "query": "retail merchandising definition",
             "clicks": 0,
-            "impressions": 27,
+            "impressions": 26,
             "ctr": 0,
-            "position": 37.9,
+            "position": 38.4,
             "branded": false
           },
           {
             "query": "retail store visual merchandising",
             "clicks": 0,
-            "impressions": 23,
+            "impressions": 25,
             "ctr": 0,
-            "position": 21,
+            "position": 20,
             "branded": false
           },
           {
@@ -6889,6 +6904,14 @@
             "branded": false
           },
           {
+            "query": "strategic merchandising",
+            "clicks": 0,
+            "impressions": 22,
+            "ctr": 0,
+            "position": 68.8,
+            "branded": false
+          },
+          {
             "query": "female merchandiser",
             "clicks": 0,
             "impressions": 21,
@@ -6910,14 +6933,6 @@
             "impressions": 19,
             "ctr": 0,
             "position": 16.4,
-            "branded": false
-          },
-          {
-            "query": "strategic merchandising",
-            "clicks": 0,
-            "impressions": 19,
-            "ctr": 0,
-            "position": 65.7,
             "branded": false
           },
           {
@@ -6969,6 +6984,14 @@
             "branded": false
           },
           {
+            "query": "how does in-store merchandising affect shopper decision-making",
+            "clicks": 0,
+            "impressions": 14,
+            "ctr": 0,
+            "position": 20.6,
+            "branded": false
+          },
+          {
             "query": "retail merchandising strategy",
             "clicks": 0,
             "impressions": 14,
@@ -6982,14 +7005,6 @@
             "impressions": 13,
             "ctr": 0,
             "position": 42.3,
-            "branded": false
-          },
-          {
-            "query": "how does in-store merchandising affect shopper decision-making",
-            "clicks": 0,
-            "impressions": 13,
-            "ctr": 0,
-            "position": 21.3,
             "branded": false
           },
           {
@@ -7022,6 +7037,22 @@
             "impressions": 10,
             "ctr": 0,
             "position": 78.4,
+            "branded": false
+          },
+          {
+            "query": "merchandising strategy",
+            "clicks": 0,
+            "impressions": 10,
+            "ctr": 0,
+            "position": 80.1,
+            "branded": false
+          },
+          {
+            "query": "merchandising strategy retail",
+            "clicks": 0,
+            "impressions": 10,
+            "ctr": 0,
+            "position": 72.3,
             "branded": false
           },
           {
@@ -7062,22 +7093,6 @@
             "impressions": 9,
             "ctr": 0,
             "position": 43.2,
-            "branded": false
-          },
-          {
-            "query": "merchandising strategy",
-            "clicks": 0,
-            "impressions": 9,
-            "ctr": 0,
-            "position": 80.2,
-            "branded": false
-          },
-          {
-            "query": "merchandising strategy retail",
-            "clicks": 0,
-            "impressions": 9,
-            "ctr": 0,
-            "position": 71.7,
             "branded": false
           },
           {
@@ -7193,6 +7208,14 @@
             "branded": false
           },
           {
+            "query": "merchandising is a key sales promotion tool",
+            "clicks": 0,
+            "impressions": 7,
+            "ctr": 0,
+            "position": 63.1,
+            "branded": false
+          },
+          {
             "query": "merchandising marketing",
             "clicks": 0,
             "impressions": 7,
@@ -7206,6 +7229,14 @@
             "impressions": 7,
             "ctr": 0,
             "position": 12.4,
+            "branded": false
+          },
+          {
+            "query": "retail merchandising for product launches",
+            "clicks": 0,
+            "impressions": 7,
+            "ctr": 0,
+            "position": 19.7,
             "branded": false
           },
           {
@@ -7249,14 +7280,6 @@
             "branded": false
           },
           {
-            "query": "retail merchandising for product launches",
-            "clicks": 0,
-            "impressions": 6,
-            "ctr": 0,
-            "position": 20.5,
-            "branded": false
-          },
-          {
             "query": "retail merchandising products",
             "clicks": 0,
             "impressions": 6,
@@ -7294,14 +7317,6 @@
             "impressions": 5,
             "ctr": 0,
             "position": 9.4,
-            "branded": false
-          },
-          {
-            "query": "merchandising is a key sales promotion tool",
-            "clicks": 0,
-            "impressions": 5,
-            "ctr": 0,
-            "position": 72.8,
             "branded": false
           },
           {
@@ -7372,34 +7387,34 @@
       },
       {
         "page": "https://trocglobal.com/what-is-retail-merchandising/",
-        "totalQueries": 68,
+        "totalQueries": 67,
         "clicks": 0,
-        "impressions": 2790,
+        "impressions": 2804,
         "ctr": 0,
-        "position": 31.6,
+        "position": 31.1,
         "strikingDistance": [
           {
             "query": "what is retail merchandising",
             "clicks": 0,
-            "impressions": 359,
+            "impressions": 365,
             "ctr": 0,
-            "position": 14.8,
+            "position": 14.7,
             "branded": false
           },
           {
             "query": "retail merchandising meaning",
             "clicks": 0,
-            "impressions": 192,
+            "impressions": 195,
             "ctr": 0,
-            "position": 17.5,
+            "position": 17,
             "branded": false
           },
           {
             "query": "retail merchandising definition",
             "clicks": 0,
-            "impressions": 65,
+            "impressions": 67,
             "ctr": 0,
-            "position": 12.8,
+            "position": 12.6,
             "branded": false
           }
         ],
@@ -7408,33 +7423,33 @@
           {
             "query": "retail merchandising",
             "clicks": 0,
-            "impressions": 1489,
+            "impressions": 1492,
             "ctr": 0,
-            "position": 38.7,
+            "position": 38.4,
             "branded": false
           },
           {
             "query": "what is retail merchandising",
             "clicks": 0,
-            "impressions": 359,
+            "impressions": 365,
             "ctr": 0,
-            "position": 14.8,
+            "position": 14.7,
             "branded": false
           },
           {
             "query": "retail merchandising meaning",
             "clicks": 0,
-            "impressions": 192,
+            "impressions": 195,
             "ctr": 0,
-            "position": 17.5,
+            "position": 17,
             "branded": false
           },
           {
             "query": "retail merchandise",
             "clicks": 0,
-            "impressions": 110,
+            "impressions": 113,
             "ctr": 0,
-            "position": 35,
+            "position": 34.4,
             "branded": false
           },
           {
@@ -7448,17 +7463,17 @@
           {
             "query": "what is merchandising in retail",
             "clicks": 0,
-            "impressions": 70,
+            "impressions": 72,
             "ctr": 0,
-            "position": 42.4,
+            "position": 40.5,
             "branded": false
           },
           {
             "query": "retail merchandising definition",
             "clicks": 0,
-            "impressions": 65,
+            "impressions": 67,
             "ctr": 0,
-            "position": 12.8,
+            "position": 12.6,
             "branded": false
           },
           {
@@ -7472,17 +7487,17 @@
           {
             "query": "retailing merchandising",
             "clicks": 0,
-            "impressions": 41,
+            "impressions": 43,
             "ctr": 0,
-            "position": 21.9,
+            "position": 22.5,
             "branded": false
           },
           {
             "query": "retail and merchandising",
             "clicks": 0,
-            "impressions": 37,
+            "impressions": 34,
             "ctr": 0,
-            "position": 51.8,
+            "position": 48.1,
             "branded": false
           },
           {
@@ -7490,7 +7505,7 @@
             "clicks": 0,
             "impressions": 29,
             "ctr": 0,
-            "position": 23.3,
+            "position": 22.1,
             "branded": false
           },
           {
@@ -7614,14 +7629,6 @@
             "branded": true
           },
           {
-            "query": "merchandise retail",
-            "clicks": 0,
-            "impressions": 6,
-            "ctr": 0,
-            "position": 61.5,
-            "branded": false
-          },
-          {
             "query": "is retail merchandising",
             "clicks": 0,
             "impressions": 5,
@@ -7635,6 +7642,14 @@
             "impressions": 5,
             "ctr": 0,
             "position": 17.6,
+            "branded": false
+          },
+          {
+            "query": "merchandise retail",
+            "clicks": 0,
+            "impressions": 4,
+            "ctr": 0,
+            "position": 48.5,
             "branded": false
           },
           {
@@ -7718,14 +7733,6 @@
             "branded": false
           },
           {
-            "query": "retailing and merchandising",
-            "clicks": 0,
-            "impressions": 2,
-            "ctr": 0,
-            "position": 51,
-            "branded": false
-          },
-          {
             "query": "terms used in retail merchandising",
             "clicks": 0,
             "impressions": 2,
@@ -7771,14 +7778,6 @@
             "impressions": 1,
             "ctr": 0,
             "position": 6,
-            "branded": false
-          },
-          {
-            "query": "merchandise in retail",
-            "clicks": 0,
-            "impressions": 1,
-            "ctr": 0,
-            "position": 90,
             "branded": false
           },
           {
@@ -7859,6 +7858,14 @@
             "impressions": 1,
             "ctr": 0,
             "position": 60,
+            "branded": false
+          },
+          {
+            "query": "retailing and merchandising",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 10,
             "branded": false
           },
           {
@@ -7953,18 +7960,11 @@
       }
     ],
     "totals": {
-      "clicks": 4092,
-      "impressions": 762580,
-      "ctr": 0.54
+      "clicks": 4050,
+      "impressions": 758086,
+      "ctr": 0.53
     },
     "daily": [
-      {
-        "date": "2026-09-14",
-        "clicks": 82,
-        "impressions": 14256,
-        "ctr": 0.58,
-        "position": 10.8
-      },
       {
         "date": "2026-09-15",
         "clicks": 72,
@@ -8594,62 +8594,69 @@
         "impressions": 9575,
         "ctr": 0.37,
         "position": 19.4
+      },
+      {
+        "date": "2026-12-14",
+        "clicks": 40,
+        "impressions": 9762,
+        "ctr": 0.41,
+        "position": 17.9
       }
     ],
     "brandSplitByClicks": {
-      "brandedClicks": 1407,
-      "nonBrandedClicks": 427,
-      "sampleClicks": 1834,
-      "brandedPct": 76.7,
-      "nonBrandedPct": 23.3,
+      "brandedClicks": 1383,
+      "nonBrandedClicks": 430,
+      "sampleClicks": 1813,
+      "brandedPct": 76.3,
+      "nonBrandedPct": 23.7,
       "note": "Measured clicks from Search Console — supersedes the Ahrefs-modeled split."
     },
     "topQueries": [
       {
         "query": "troc",
-        "clicks": 482,
-        "impressions": 5026,
-        "ctr": 9.59,
+        "clicks": 474,
+        "impressions": 5015,
+        "ctr": 9.45,
         "position": 2.6,
         "branded": true
       },
       {
         "query": "t-roc",
-        "clicks": 277,
-        "impressions": 1548,
-        "ctr": 17.89,
+        "clicks": 273,
+        "impressions": 1536,
+        "ctr": 17.77,
         "position": 1.4,
         "branded": true
       },
       {
         "query": "troc global",
-        "clicks": 165,
-        "impressions": 473,
-        "ctr": 34.88,
+        "clicks": 162,
+        "impressions": 464,
+        "ctr": 34.91,
         "position": 1.1,
         "branded": true
       },
       {
         "query": "t roc",
-        "clicks": 135,
-        "impressions": 1706,
-        "ctr": 7.91,
+        "clicks": 131,
+        "impressions": 1695,
+        "ctr": 7.73,
         "position": 2.2,
         "branded": true
       },
       {
         "query": "t-roc global",
-        "clicks": 111,
-        "impressions": 303,
-        "ctr": 36.63,
+        "clicks": 108,
+        "impressions": 301,
+        "ctr": 35.88,
         "position": 1.3,
         "branded": true
       },
       {
         "query": "trocglobal",
-        "clicks": 44,
-        "impressions": 82,
-        "ctr": 53.66,
+        "clicks": 43,
+        "impressions": 80,
+        "ctr": 53.75,
         "position": 1.3,
         "branded": true
       },
@@ -8658,39 +8665,39 @@
         "clicks": 35,
         "impressions": 218,
         "ctr": 16.06,
-        "position": 3.2,
+        "position": 3.3,
         "branded": true
       },
       {
         "query": "retail operations management",
         "clicks": 26,
-        "impressions": 964,
-        "ctr": 2.7,
-        "position": 18.3,
+        "impressions": 978,
+        "ctr": 2.66,
+        "position": 18.6,
         "branded": false
       },
       {
         "query": "t roc global",
-        "clicks": 26,
-        "impressions": 81,
-        "ctr": 32.1,
+        "clicks": 25,
+        "impressions": 80,
+        "ctr": 31.25,
         "position": 4.3,
         "branded": true
       },
       {
         "query": "retail execution software",
         "clicks": 17,
-        "impressions": 765,
-        "ctr": 2.22,
+        "impressions": 771,
+        "ctr": 2.2,
         "position": 7.7,
         "branded": false
       },
       {
         "query": "retail staff training tool",
         "clicks": 17,
-        "impressions": 21,
-        "ctr": 80.95,
-        "position": 28.6,
+        "impressions": 20,
+        "ctr": 85,
+        "position": 29.9,
         "branded": false
       },
       {
@@ -8720,49 +8727,49 @@
       {
         "query": "retail staff training",
         "clicks": 16,
-        "impressions": 732,
-        "ctr": 2.19,
-        "position": 32.2,
+        "impressions": 738,
+        "ctr": 2.17,
+        "position": 32.7,
         "branded": false
       },
       {
         "query": "visual merchandising examples",
         "clicks": 16,
-        "impressions": 751,
-        "ctr": 2.13,
-        "position": 4.1,
+        "impressions": 747,
+        "ctr": 2.14,
+        "position": 4.2,
+        "branded": false
+      },
+      {
+        "query": "merchandising system",
+        "clicks": 14,
+        "impressions": 260,
+        "ctr": 5.38,
+        "position": 7.3,
         "branded": false
       },
       {
         "query": "retail employee training software",
         "clicks": 14,
-        "impressions": 195,
-        "ctr": 7.18,
+        "impressions": 192,
+        "ctr": 7.29,
         "position": 16.7,
-        "branded": false
-      },
-      {
-        "query": "merchandising system",
-        "clicks": 13,
-        "impressions": 259,
-        "ctr": 5.02,
-        "position": 7.3,
         "branded": false
       },
       {
         "query": "retail employee training",
         "clicks": 13,
-        "impressions": 685,
-        "ctr": 1.9,
-        "position": 17.1,
+        "impressions": 688,
+        "ctr": 1.89,
+        "position": 17.2,
         "branded": false
       },
       {
         "query": "retail merchandising software",
-        "clicks": 12,
-        "impressions": 814,
-        "ctr": 1.47,
-        "position": 15.8,
+        "clicks": 13,
+        "impressions": 830,
+        "ctr": 1.57,
+        "position": 15.9,
         "branded": false
       },
       {
@@ -8776,8 +8783,8 @@
       {
         "query": "troc careers",
         "clicks": 12,
-        "impressions": 272,
-        "ctr": 4.41,
+        "impressions": 268,
+        "ctr": 4.48,
         "position": 6.7,
         "branded": true
       },
@@ -8786,22 +8793,22 @@
         "clicks": 11,
         "impressions": 48,
         "ctr": 22.92,
-        "position": 4.8,
+        "position": 4.6,
         "branded": false
       },
       {
         "query": "t roc company",
         "clicks": 11,
-        "impressions": 58,
-        "ctr": 18.97,
+        "impressions": 57,
+        "ctr": 19.3,
         "position": 4.4,
         "branded": true
       },
       {
         "query": "t-roc company",
         "clicks": 10,
-        "impressions": 49,
-        "ctr": 20.41,
+        "impressions": 48,
+        "ctr": 20.83,
         "position": 1.3,
         "branded": true
       },
@@ -8811,6 +8818,14 @@
         "impressions": 55,
         "ctr": 16.36,
         "position": 1.2,
+        "branded": true
+      },
+      {
+        "query": "the revenue optimization company",
+        "clicks": 8,
+        "impressions": 72,
+        "ctr": 11.11,
+        "position": 2.6,
         "branded": true
       },
       {
@@ -8824,24 +8839,16 @@
       {
         "query": "retail merchandising solutions",
         "clicks": 7,
-        "impressions": 871,
+        "impressions": 870,
         "ctr": 0.8,
         "position": 29.7,
         "branded": false
       },
       {
-        "query": "the revenue optimization company",
-        "clicks": 7,
-        "impressions": 72,
-        "ctr": 9.72,
-        "position": 2.6,
-        "branded": true
-      },
-      {
         "query": "troc company",
         "clicks": 6,
-        "impressions": 62,
-        "ctr": 9.68,
+        "impressions": 61,
+        "ctr": 9.84,
         "position": 1.2,
         "branded": true
       }
@@ -8849,178 +8856,178 @@
     "lowCtrHighRank": [
       {
         "page": "https://trocglobal.com/company/",
-        "clicks": 193,
-        "impressions": 26926,
+        "clicks": 188,
+        "impressions": 26010,
         "ctr": 0.72,
-        "position": 4.7
+        "position": 4.6
       },
       {
         "page": "https://trocglobal.com/different-types-of-brand-ambassadors-2/",
-        "clicks": 80,
-        "impressions": 25228,
-        "ctr": 0.32,
-        "position": 8.6
+        "clicks": 79,
+        "impressions": 25174,
+        "ctr": 0.31,
+        "position": 8.7
       },
       {
         "page": "https://trocglobal.com/contact/",
-        "clicks": 111,
-        "impressions": 15584,
+        "clicks": 107,
+        "impressions": 15056,
         "ctr": 0.71,
         "position": 6.6
       },
       {
         "page": "https://trocglobal.com/walmart-2026-annual-report-takeaways/",
-        "clicks": 47,
-        "impressions": 15078,
-        "ctr": 0.31,
-        "position": 6.5
-      },
-      {
-        "page": "https://trocglobal.com/store-resets-a-complete-guide-to-boosting-retail-sales/",
-        "clicks": 19,
-        "impressions": 11768,
-        "ctr": 0.16,
-        "position": 9.9
+        "clicks": 45,
+        "impressions": 14177,
+        "ctr": 0.32,
+        "position": 6.6
       },
       {
         "page": "https://trocglobal.com/merchandising-inventory/",
         "clicks": 14,
-        "impressions": 11579,
+        "impressions": 11408,
         "ctr": 0.12,
         "position": 8.1
       },
       {
         "page": "https://trocglobal.com/aisle-end-cap/",
-        "clicks": 6,
-        "impressions": 10643,
-        "ctr": 0.06,
+        "clicks": 7,
+        "impressions": 10739,
+        "ctr": 0.07,
         "position": 8.7
       },
       {
         "page": "https://trocglobal.com/in-store-brand-activation/",
-        "clicks": 23,
-        "impressions": 10016,
-        "ctr": 0.23,
+        "clicks": 22,
+        "impressions": 9978,
+        "ctr": 0.22,
         "position": 9.6
-      },
-      {
-        "page": "https://trocglobal.com/experiential-retail-pop-up-events/",
-        "clicks": 24,
-        "impressions": 10000,
-        "ctr": 0.24,
-        "position": 8
-      },
-      {
-        "page": "https://trocglobal.com/visual-merchandising-examples/",
-        "clicks": 48,
-        "impressions": 9585,
-        "ctr": 0.5,
-        "position": 8
       },
       {
         "page": "https://trocglobal.com/store-operations/",
         "clicks": 9,
-        "impressions": 9554,
+        "impressions": 9678,
         "ctr": 0.09,
+        "position": 8.1
+      },
+      {
+        "page": "https://trocglobal.com/experiential-retail-pop-up-events/",
+        "clicks": 23,
+        "impressions": 9529,
+        "ctr": 0.24,
+        "position": 8.2
+      },
+      {
+        "page": "https://trocglobal.com/visual-merchandising-examples/",
+        "clicks": 48,
+        "impressions": 9510,
+        "ctr": 0.5,
         "position": 8
       },
       {
         "page": "https://trocglobal.com/shelf-talkers/",
-        "clicks": 30,
-        "impressions": 8795,
-        "ctr": 0.34,
+        "clicks": 31,
+        "impressions": 8983,
+        "ctr": 0.35,
         "position": 7
       },
       {
         "page": "https://trocglobal.com/the-future-of-audio-technology-3-defining-trends-from-ces-2026/",
-        "clicks": 45,
-        "impressions": 7584,
-        "ctr": 0.59,
+        "clicks": 44,
+        "impressions": 7164,
+        "ctr": 0.61,
         "position": 5.6
       },
       {
         "page": "https://trocglobal.com/in-store-demo-services/",
         "clicks": 45,
-        "impressions": 7003,
-        "ctr": 0.64,
-        "position": 8.4
+        "impressions": 6934,
+        "ctr": 0.65,
+        "position": 8.3
       },
       {
         "page": "https://trocglobal.com/what-is-automated-retail-kiosk/",
         "clicks": 18,
-        "impressions": 6701,
+        "impressions": 6775,
         "ctr": 0.27,
         "position": 7.7
       },
       {
         "page": "https://trocglobal.com/retail-execution-software/",
         "clicks": 25,
-        "impressions": 6591,
+        "impressions": 6590,
         "ctr": 0.38,
         "position": 9.4
       },
       {
         "page": "https://trocglobal.com/in-store-demonstrations-guide-the-value-of-showcasing-your-products-with-demos-2/",
         "clicks": 8,
-        "impressions": 6146,
+        "impressions": 6129,
         "ctr": 0.13,
         "position": 9.5
       },
       {
         "page": "https://trocglobal.com/retail-pricing-strategy-tariffs-2026/",
         "clicks": 11,
-        "impressions": 5827,
-        "ctr": 0.19,
+        "impressions": 5633,
+        "ctr": 0.2,
         "position": 6.1
       },
       {
         "page": "https://trocglobal.com/about-t-roc-global/",
         "clicks": 35,
-        "impressions": 5659,
-        "ctr": 0.62,
-        "position": 4.8
+        "impressions": 5586,
+        "ctr": 0.63,
+        "position": 4.7
       },
       {
         "page": "https://trocglobal.com/community/",
         "clicks": 6,
-        "impressions": 5637,
+        "impressions": 5284,
         "ctr": 0.11,
-        "position": 6.9
+        "position": 7
       },
       {
         "page": "https://trocglobal.com/brand-ambassador-contract-what-to-look-for/",
-        "clicks": 10,
-        "impressions": 4341,
-        "ctr": 0.23,
-        "position": 8.5
+        "clicks": 9,
+        "impressions": 4280,
+        "ctr": 0.21,
+        "position": 8.6
       },
       {
         "page": "https://trocglobal.com/the-key-benefits-of-brand-ambassadors-boosting-visibility-and-building-trust/",
         "clicks": 23,
-        "impressions": 4239,
-        "ctr": 0.54,
+        "impressions": 4210,
+        "ctr": 0.55,
         "position": 6.1
       },
       {
         "page": "https://trocglobal.com/how-do-i-know-if-a-brand-ambassador-is-legit/",
         "clicks": 11,
-        "impressions": 3976,
+        "impressions": 3978,
         "ctr": 0.28,
         "position": 7
       },
       {
         "page": "https://trocglobal.com/why-brand-ambassadors-still-matter/",
-        "clicks": 20,
-        "impressions": 3690,
-        "ctr": 0.54,
+        "clicks": 19,
+        "impressions": 3675,
+        "ctr": 0.52,
         "position": 6.5
+      },
+      {
+        "page": "https://trocglobal.com/store-layout/",
+        "clicks": 26,
+        "impressions": 3434,
+        "ctr": 0.76,
+        "position": 5.7
       },
       {
         "page": "https://trocglobal.com/case-studies/walmart/",
         "clicks": 52,
-        "impressions": 3493,
-        "ctr": 1.49,
-        "position": 5.4
+        "impressions": 3433,
+        "ctr": 1.51,
+        "position": 5.3
       }
     ]
   },
