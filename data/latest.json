@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T17:21:30.041Z",
+  "generatedAt": "2026-12-22T17:37:38.394Z",
   "target": "trocglobal.com",
   "scope": "subdomains · US",
   "sources": {
@@ -11,12 +11,12 @@
     "pageSpeed": {
       "ok": true,
       "error": null,
-      "asOf": "2026-12-22T17:21:30.041Z"
+      "asOf": "2026-12-22T17:37:38.394Z"
     },
     "searchConsole": {
       "ok": true,
       "error": null,
-      "asOf": "2026-12-22T17:21:30.041Z"
+      "asOf": "2026-12-22T17:37:38.394Z"
     }
   },
   "summary": {
@@ -539,7 +539,7 @@
       "cls": 7,
       "inp": 148,
       "inpScope": "url",
-      "performanceScore": 94
+      "performanceScore": 93
     },
     "desktop": {
       "strategy": "desktop",
@@ -548,7 +548,7 @@
       "cls": 4,
       "inp": 80,
       "inpScope": "url",
-      "performanceScore": 99
+      "performanceScore": 63
     }
   },
   "ahrefsHistory": [
