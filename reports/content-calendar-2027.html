@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>2027 Content Calendar &middot; Blog, LinkedIn, Instagram, Facebook &middot; T-ROC</title>
+<title>2027 Content Calendar &middot; Day by day, by pillar and service &middot; T-ROC</title>
 <style>
   :root{
     --bg:#F5F7F9; --surface:#FFFFFF; --surface-2:#FBFCFD;
@@ -119,137 +119,172 @@
   :root{
     --ch-blog:#157347; --ch-li:#0A66C2; --ch-ig:#C2185B; --ch-fb:#C65B08;
     --ch-blog-bg:#E7F4EC; --ch-li-bg:#E6F0FA; --ch-ig-bg:#FBE8F0; --ch-fb-bg:#FBEEDF;
+    --cell:#FFFFFF; --cell-off:#F0F3F6; --today:#FFF8E6;
   }
   @media (prefers-color-scheme:dark){
     :root:where(:not([data-theme="light"])){
       --ch-blog:#54D183; --ch-li:#6CB2F0; --ch-ig:#F27BAE; --ch-fb:#F0A64B;
       --ch-blog-bg:#12291C; --ch-li-bg:#10243A; --ch-ig-bg:#301421; --ch-fb-bg:#2C2110;
+      --cell:#151D27; --cell-off:#111922; --today:#2A2310;
     }
   }
   :root[data-theme="dark"]{
     --ch-blog:#54D183; --ch-li:#6CB2F0; --ch-ig:#F27BAE; --ch-fb:#F0A64B;
     --ch-blog-bg:#12291C; --ch-li-bg:#10243A; --ch-ig-bg:#301421; --ch-fb-bg:#2C2110;
+    --cell:#151D27; --cell-off:#111922; --today:#2A2310;
   }
 
-  .kpis{ display:grid; grid-template-columns:repeat(auto-fit,minmax(158px,1fr)); gap:12px; }
+  .kpis{ display:grid; grid-template-columns:repeat(auto-fit,minmax(152px,1fr)); gap:11px; }
   .kpi{ background:var(--surface); border:1px solid var(--line); border-radius:10px;
-    padding:14px 15px; display:flex; flex-direction:column; gap:3px; }
-  .kpi .lbl{ font-size:.73rem; color:var(--muted); font-weight:560; }
-  .kpi .val{ font-size:1.55rem; font-weight:660; letter-spacing:-.025em;
+    padding:13px 14px; display:flex; flex-direction:column; gap:3px; }
+  .kpi .lbl{ font-size:.72rem; color:var(--muted); font-weight:560; }
+  .kpi .val{ font-size:1.5rem; font-weight:660; letter-spacing:-.025em;
     font-variant-numeric:tabular-nums; line-height:1.05; }
-  .kpi .sub{ font-size:.75rem; color:var(--faint); }
+  .kpi .sub{ font-size:.74rem; color:var(--faint); }
 
   .card{ background:var(--surface); border:1px solid var(--line); border-radius:10px;
-    padding:16px 17px; display:flex; flex-direction:column; gap:9px; }
-  .grid-2{ display:grid; grid-template-columns:repeat(auto-fit,minmax(310px,1fr)); gap:12px; }
+    padding:15px 16px; display:flex; flex-direction:column; gap:8px; }
+  .grid-2{ display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:12px; }
 
-  /* toolbar */
-  .toolbar{ position:sticky; top:0; z-index:20; background:var(--bg);
-    border-bottom:1px solid var(--line-strong); padding:12px 0 11px;
-    display:flex; flex-direction:column; gap:9px; }
-  .fgroup{ display:flex; flex-wrap:wrap; align-items:center; gap:7px; }
-  .fgroup > .flabel{ font-size:.68rem; font-weight:700; letter-spacing:.11em;
-    text-transform:uppercase; color:var(--faint); margin-right:4px; min-width:54px; }
-  .fchip{ font:inherit; font-size:.8rem; font-weight:560; cursor:pointer;
+  /* ---------- taxonomy legend ---------- */
+  .tax{ display:grid; grid-template-columns:repeat(auto-fit,minmax(210px,1fr)); gap:10px; }
+  .tax-item{ border:1px solid var(--line); border-left:4px solid var(--pc,var(--navy));
+    border-radius:8px; padding:10px 12px; background:var(--surface); }
+  .tax-item h4{ margin:0 0 2px; font-size:.85rem; font-weight:660; }
+  .tax-item p{ font-size:.77rem; color:var(--muted); }
+
+  /* ---------- toolbar ---------- */
+  .toolbar{ position:sticky; top:0; z-index:30; background:var(--bg);
+    border-bottom:1px solid var(--line-strong); padding:11px 0 10px;
+    display:flex; flex-direction:column; gap:8px; }
+  .fgroup{ display:flex; flex-wrap:wrap; align-items:center; gap:6px; }
+  .fgroup > .flabel{ font-size:.67rem; font-weight:700; letter-spacing:.11em;
+    text-transform:uppercase; color:var(--faint); margin-right:3px; min-width:52px; }
+  .fchip{ font:inherit; font-size:.785rem; font-weight:560; cursor:pointer;
     border:1px solid var(--line-strong); background:var(--surface); color:var(--muted);
-    border-radius:100px; padding:4px 12px; display:inline-flex; align-items:center; gap:6px;
-    transition:background .12s, color .12s, border-color .12s; }
+    border-radius:100px; padding:3px 11px; display:inline-flex; align-items:center; gap:6px; }
   .fchip:hover{ border-color:var(--navy); color:var(--ink); }
   .fchip:focus-visible{ outline:2px solid var(--navy); outline-offset:2px; }
   .fchip .dot{ width:8px; height:8px; border-radius:50%; background:currentColor; flex:none; }
   .fchip[aria-pressed="true"]{ background:var(--navy-wash); border-color:var(--navy); color:var(--ink); }
+  .fchip.ch-blog .dot{ color:var(--ch-blog); } .fchip.ch-li .dot{ color:var(--ch-li); }
+  .fchip.ch-ig .dot{ color:var(--ch-ig); }   .fchip.ch-fb .dot{ color:var(--ch-fb); }
   .fchip.ch-blog[aria-pressed="true"]{ background:var(--ch-blog-bg); border-color:var(--ch-blog); }
   .fchip.ch-li[aria-pressed="true"]{ background:var(--ch-li-bg); border-color:var(--ch-li); }
   .fchip.ch-ig[aria-pressed="true"]{ background:var(--ch-ig-bg); border-color:var(--ch-ig); }
   .fchip.ch-fb[aria-pressed="true"]{ background:var(--ch-fb-bg); border-color:var(--ch-fb); }
-  .fchip.ch-blog .dot{ color:var(--ch-blog); }
-  .fchip.ch-li .dot{ color:var(--ch-li); }
-  .fchip.ch-ig .dot{ color:var(--ch-ig); }
-  .fchip.ch-fb .dot{ color:var(--ch-fb); }
-  .toolbar .status{ font-size:.8rem; color:var(--muted); font-variant-numeric:tabular-nums; }
+  .toolbar .status{ font-size:.79rem; color:var(--muted); font-variant-numeric:tabular-nums; }
   .toolbar .status b{ color:var(--ink); font-weight:650; }
-  .linkbtn{ font:inherit; font-size:.8rem; background:none; border:none; padding:0;
+  .linkbtn{ font:inherit; font-size:.79rem; background:none; border:none; padding:0;
     color:var(--navy); cursor:pointer; text-decoration:underline; }
+  .seg{ display:inline-flex; border:1px solid var(--line-strong); border-radius:7px; overflow:hidden; }
+  .seg button{ font:inherit; font-size:.78rem; font-weight:600; border:none; cursor:pointer;
+    background:var(--surface); color:var(--muted); padding:4px 11px; }
+  .seg button[aria-pressed="true"]{ background:var(--navy); color:#fff; }
 
-  /* month grid */
-  .months{ display:grid; grid-template-columns:repeat(auto-fit,minmax(330px,1fr)); gap:12px; }
-  .mon{ background:var(--surface); border:1px solid var(--line); border-radius:11px;
-    display:flex; flex-direction:column; overflow:hidden; }
-  .mon.is-open{ border-color:var(--navy); grid-column:1 / -1; }
-  .mon.is-empty{ display:none; }
-  .mon-top{ font:inherit; text-align:left; width:100%; background:none; border:none;
-    padding:15px 16px 13px; cursor:pointer; display:flex; flex-direction:column; gap:8px;
-    color:inherit; border-bottom:1px solid transparent; }
-  .mon-top:hover{ background:var(--surface-2); }
-  .mon-top:focus-visible{ outline:2px solid var(--navy); outline-offset:-2px; }
-  .mon.is-open .mon-top{ border-bottom-color:var(--line); background:var(--surface-2); }
-  .mon-head{ display:flex; align-items:baseline; gap:9px; }
-  .mon-name{ font-size:1.04rem; font-weight:660; letter-spacing:-.01em; }
-  .mon-shows{ font-size:.72rem; font-weight:620; color:var(--navy);
-    background:var(--navy-wash); border-radius:100px; padding:2px 9px; }
-  .mon-caret{ margin-left:auto; color:var(--faint); font-size:.95rem; line-height:1;
-    transition:transform .15s; }
-  .mon.is-open .mon-caret{ transform:rotate(90deg); }
-  .mon-theme{ font-size:.92rem; font-weight:600; color:var(--ink); }
-  .mon-why{ font-size:.81rem; color:var(--muted); }
-  .bars{ display:flex; gap:5px; margin-top:2px; }
-  .bar{ display:flex; align-items:center; gap:5px; font-size:.74rem; font-weight:620;
-    font-variant-numeric:tabular-nums; border-radius:6px; padding:3px 8px; }
-  .bar .dot{ width:7px; height:7px; border-radius:50%; flex:none; }
-  .bar.b-blog{ background:var(--ch-blog-bg); color:var(--ch-blog); }
-  .bar.b-li{ background:var(--ch-li-bg); color:var(--ch-li); }
-  .bar.b-ig{ background:var(--ch-ig-bg); color:var(--ch-ig); }
-  .bar.b-fb{ background:var(--ch-fb-bg); color:var(--ch-fb); }
-  .bar .dot{ background:currentColor; }
-  .bar.is-dim{ opacity:.26; }
+  /* ---------- month ---------- */
+  .mon{ background:var(--surface); border:1px solid var(--line); border-radius:12px;
+    overflow:hidden; margin-bottom:14px; }
+  .mon-hd{ padding:14px 16px 12px; border-bottom:1px solid var(--line); background:var(--surface-2);
+    display:flex; flex-wrap:wrap; gap:4px 16px; align-items:baseline; }
+  .mon-hd .mname{ font-size:1.16rem; font-weight:680; letter-spacing:-.015em; }
+  .mon-hd .mtheme{ font-size:.93rem; font-weight:600; color:var(--navy); }
+  .mon-hd .mfocus{ font-size:.72rem; font-weight:650; background:var(--navy-wash);
+    color:var(--navy); border-radius:100px; padding:2px 10px; }
+  .mon-hd .mshow{ font-size:.72rem; font-weight:650; background:var(--warn-bg);
+    color:var(--warn); border-radius:100px; padding:2px 10px; }
+  .mon-hd .mwhy{ flex-basis:100%; font-size:.82rem; color:var(--muted); margin-top:3px; }
+  .pillbar{ flex-basis:100%; display:flex; flex-wrap:wrap; gap:5px; margin-top:7px; }
+  .pillbar .pb{ font-size:.68rem; font-weight:650; border-radius:5px; padding:2px 7px;
+    border:1px solid transparent; }
+  .pillbar .pb.off{ opacity:.3; }
 
-  .mon-body{ padding:4px 16px 16px; display:none; flex-direction:column; gap:3px; }
-  .mon.is-open .mon-body{ display:flex; }
-  .ch-head{ display:flex; align-items:center; gap:8px; margin:13px 0 5px;
-    font-size:.7rem; font-weight:700; letter-spacing:.11em; text-transform:uppercase; }
-  .ch-head .dot{ width:9px; height:9px; border-radius:50%; flex:none; background:currentColor; }
-  .ch-head .cnt{ margin-left:auto; font-weight:600; letter-spacing:0; text-transform:none;
-    font-size:.76rem; color:var(--faint); font-variant-numeric:tabular-nums; }
-  .ch-head.h-blog{ color:var(--ch-blog); }
-  .ch-head.h-li{ color:var(--ch-li); }
-  .ch-head.h-ig{ color:var(--ch-ig); }
-  .ch-head.h-fb{ color:var(--ch-fb); }
+  /* calendar grid */
+  .cal{ display:grid; grid-template-columns:repeat(7,1fr); gap:1px; background:var(--line);
+    border-top:1px solid var(--line); }
+  .cal .wd{ background:var(--surface-2); text-align:center; padding:6px 2px;
+    font-size:.66rem; font-weight:700; letter-spacing:.09em; text-transform:uppercase;
+    color:var(--faint); }
+  .cal .cell{ background:var(--cell); min-height:104px; padding:5px 5px 7px;
+    display:flex; flex-direction:column; gap:3px; }
+  .cal .cell.pad{ background:var(--cell-off); }
+  .cal .cell.we{ background:var(--cell-off); }
+  .cal .cell .dn{ font-size:.72rem; font-weight:650; color:var(--faint);
+    font-variant-numeric:tabular-nums; }
+  .cal .cell.tent{ background:var(--today); }
+  .cal .cell.tent .dn{ color:var(--warn); }
+  .cal .cell.hol{ background:repeating-linear-gradient(135deg,
+      var(--cell-off), var(--cell-off) 6px, transparent 6px, transparent 12px); }
+  .holn{ font-weight:600; color:var(--faint); font-size:.64rem; }
 
-  .post{ display:flex; gap:10px; align-items:flex-start; padding:7px 0;
-    border-top:1px solid var(--line); font-size:.86rem; }
-  .post:first-of-type{ border-top:none; }
-  .post .pt{ flex:1 1 auto; min-width:0; }
-  .post .pm{ display:flex; flex-wrap:wrap; gap:5px 9px; margin-top:3px;
-    font-size:.74rem; color:var(--faint); }
-  .post .fmt{ font-weight:620; }
-  .pill{ font-size:.71rem; font-weight:600; border:1px solid var(--line-strong);
-    border-radius:100px; padding:1px 8px; color:var(--muted); background:var(--surface-2);
-    white-space:nowrap; flex:none; align-self:flex-start; margin-top:1px; }
-  .recur{ font-size:.79rem; color:var(--muted); background:var(--surface-2);
-    border:1px dashed var(--line-strong); border-radius:8px; padding:8px 10px; margin-top:7px; }
+  .ev{ font:inherit; text-align:left; width:100%; cursor:pointer; display:block;
+    border:1px solid var(--line); border-left:3px solid var(--ec,var(--navy));
+    background:var(--surface); color:var(--ink); border-radius:5px;
+    padding:3px 5px; font-size:.7rem; line-height:1.25; }
+  .ev:hover{ border-color:var(--ec); background:var(--surface-2); }
+  .ev:focus-visible{ outline:2px solid var(--navy); outline-offset:1px; }
+  .ev .et{ display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical;
+    overflow:hidden; font-weight:570; }
+  .ev .ep{ font-size:.62rem; color:var(--faint); margin-top:1px;
+    white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+  .ev.is-rec{ border-style:dashed; }
+  .ev.is-rec .et{ color:var(--muted); font-weight:500; }
+  .ev.dim{ opacity:.17; }
+  .ev.is-sel{ box-shadow:0 0 0 2px var(--navy); }
 
-  .nores{ padding:26px 4px; color:var(--muted); font-size:.9rem; }
-  .fmt-grid{ display:grid; grid-template-columns:repeat(auto-fit,minmax(248px,1fr)); gap:11px; }
-  .fmt-card{ border:1px solid var(--line); border-radius:9px; padding:12px 13px;
-    background:var(--surface); display:flex; flex-direction:column; gap:4px; }
-  .fmt-card h4{ margin:0; font-size:.88rem; font-weight:650; }
-  .fmt-card .ch-tags{ display:flex; gap:5px; flex-wrap:wrap; margin-top:3px; }
-  .tag{ font-size:.68rem; font-weight:650; border-radius:5px; padding:1px 6px; }
-  .tag.t-blog{ background:var(--ch-blog-bg); color:var(--ch-blog); }
-  .tag.t-li{ background:var(--ch-li-bg); color:var(--ch-li); }
-  .tag.t-ig{ background:var(--ch-ig-bg); color:var(--ch-ig); }
-  .tag.t-fb{ background:var(--ch-fb-bg); color:var(--ch-fb); }
+  /* list view */
+  .lst{ display:flex; flex-direction:column; }
+  .lrow{ display:grid; grid-template-columns:68px 1fr auto; gap:11px; align-items:start;
+    padding:9px 16px; border-top:1px solid var(--line); font-size:.86rem; }
+  .lrow:hover{ background:var(--surface-2); }
+  .lrow .ld{ font-size:.75rem; color:var(--faint); font-variant-numeric:tabular-nums;
+    font-weight:620; padding-top:1px; }
+  .lrow .lm{ display:flex; flex-wrap:wrap; gap:4px 9px; margin-top:3px;
+    font-size:.73rem; color:var(--faint); }
+  .lrow.is-rec .lt{ color:var(--muted); }
 
-  table.tbl{ width:100%; border-collapse:collapse; font-size:.86rem; }
-  table.tbl th, table.tbl td{ text-align:left; padding:8px 10px; border-bottom:1px solid var(--line);
-    vertical-align:top; }
-  table.tbl th{ font-size:.71rem; letter-spacing:.09em; text-transform:uppercase;
+  .sw{ display:inline-block; width:8px; height:8px; border-radius:50%; flex:none;
+    vertical-align:-1px; margin-right:5px; }
+
+  /* detail panel */
+  .detail{ position:sticky; bottom:0; z-index:25; margin-top:10px;
+    background:var(--surface); border:1px solid var(--navy); border-radius:11px;
+    box-shadow:0 -6px 28px -14px rgba(0,0,0,.4); padding:14px 16px;
+    display:flex; flex-direction:column; gap:8px; }
+  .detail[hidden]{ display:none; }
+  .detail .dh{ display:flex; align-items:flex-start; gap:12px; }
+  .detail .dt{ font-size:1rem; font-weight:650; flex:1 1 auto; }
+  .detail .dclose{ font:inherit; background:none; border:1px solid var(--line-strong);
+    border-radius:6px; cursor:pointer; color:var(--muted); padding:2px 9px; font-size:.78rem; }
+  .dfields{ display:grid; grid-template-columns:repeat(auto-fit,minmax(138px,1fr)); gap:9px; }
+  .dfield .k{ font-size:.65rem; font-weight:700; letter-spacing:.1em; text-transform:uppercase;
+    color:var(--faint); }
+  .dfield .v{ font-size:.85rem; font-weight:560; }
+
+  .tag{ font-size:.68rem; font-weight:650; border-radius:5px; padding:1px 7px; }
+  .pill{ font-size:.7rem; font-weight:600; border:1px solid var(--warn); color:var(--warn);
+    background:var(--warn-bg); border-radius:100px; padding:1px 8px; white-space:nowrap; }
+
+  table.tbl{ width:100%; border-collapse:collapse; font-size:.85rem; }
+  table.tbl th, table.tbl td{ text-align:left; padding:8px 10px;
+    border-bottom:1px solid var(--line); vertical-align:top; }
+  table.tbl th{ font-size:.7rem; letter-spacing:.09em; text-transform:uppercase;
     color:var(--faint); font-weight:700; }
   table.tbl td.num{ font-variant-numeric:tabular-nums; white-space:nowrap; }
 
+  @media (max-width:860px){
+    .cal{ grid-template-columns:1fr; }
+    .cal .wd{ display:none; }
+    .cal .cell{ min-height:0; flex-direction:row; flex-wrap:wrap; align-items:flex-start;
+      gap:6px; padding:8px 12px; }
+    .cal .cell.pad{ display:none; }
+    .cal .cell.we:not(:has(.ev)){ display:none; }
+    .cal .cell .dn{ width:46px; flex:none; padding-top:2px; }
+    .ev{ flex:1 1 180px; }
+    .ev .et{ -webkit-line-clamp:3; }
+  }
   @media print{
-    .toolbar{ display:none; }
-    .mon-body{ display:flex !important; }
+    .toolbar, .detail{ display:none !important; }
     .mon{ break-inside:avoid; }
   }
 </style>
@@ -268,10 +303,10 @@
 
   <header class="top">
     <span class="eyebrow">2027 content calendar</span>
-    <h1>444 pieces of content, every one tied to a 2027 priority</h1>
-    <p>The publishing grid for blog, LinkedIn, Instagram and Facebook across 2027 &mdash; built backwards from the 352 MQLs and 173 meetings in the ELT plan, anchored on the 18 trade shows, and written around the questions buyers actually asked us.</p>
+    <h1 id="hl">The 2027 publishing calendar, day by day</h1>
+    <p>Every post and article placed on a real 2027 date, tagged with the content pillar it belongs to and the service it pushes. Built backwards from the ELT plan&rsquo;s 352 MQLs and 173 meetings, and anchored on the 18 trade shows.</p>
     <div class="meta-row">
-      <span class="chip">January &ndash; December 2027</span>
+      <span class="chip">1 January &ndash; 31 December 2027</span>
       <span class="chip c-info">Source: Dec ELT Marketing review</span>
       <span class="chip c-info">Source: Retailer capabilities brief, Dec 2026</span>
       <span class="chip c-next">Plan &mdash; not yet approved</span>
@@ -279,46 +314,64 @@
   </header>
 
   <section>
-    <div class="sec-head"><h2>What the year adds up to</h2><span class="small">Cadence &times; 12 months</span></div>
-    <div class="kpis">
-      <div class="kpi"><span class="lbl">Pieces of content</span><span class="val">444</span><span class="sub">48 blog &middot; 396 social</span></div>
-      <div class="kpi"><span class="lbl">Blog articles</span><span class="val" style="color:var(--ch-blog)">48</span><span class="sub">4 a month, one a week</span></div>
-      <div class="kpi"><span class="lbl">LinkedIn posts</span><span class="val" style="color:var(--ch-li)">156</span><span class="sub">3 a week</span></div>
-      <div class="kpi"><span class="lbl">Instagram posts</span><span class="val" style="color:var(--ch-ig)">96</span><span class="sub">2 a week</span></div>
-      <div class="kpi"><span class="lbl">Facebook posts</span><span class="val" style="color:var(--ch-fb)">96</span><span class="sub">2 a week</span></div>
-      <div class="kpi"><span class="lbl">Show campaigns</span><span class="val">18</span><span class="sub">before, during and after each</span></div>
-    </div>
-    <div class="callout">
-      <p class="small"><strong>How to read this.</strong> Every month below opens to show the specific pieces planned for it. The grid is filterable by channel and by priority, so you can answer &ldquo;what is Instagram doing for automated retail this year&rdquo; in two clicks. <strong>180 pieces are named here</strong>; the rest are recurring formats that repeat weekly and are defined once in the format library at the bottom, rather than retyped 264 times.</p>
+    <div class="sec-head"><h2>The year at a glance</h2><span class="small">Counted from the calendar below, not estimated</span></div>
+    <div class="kpis" id="kpis"></div>
+  </section>
+
+  <section>
+    <div class="sec-head"><h2>Step one: the six content pillars</h2><span class="small">Pillars before dates</span></div>
+    <p class="small">Every professional calendar I looked at agrees on one thing: <strong>define the pillars before you touch a date</strong>, or the calendar becomes a list of chores with no strategy behind it. These six are T&#8209;ROC&rsquo;s. Each has exactly one content format attached to it, so a piece can never be ambiguous about which pillar it serves.</p>
+    <p class="small">Every month carries a <strong>coverage bar</strong> showing which pillars it hits and which it misses &mdash; a balance check, run on the real schedule rather than asserted. Right now the year passes it everywhere except one: <strong>October has no <em>Presence</em></strong>, because October is the only month in the ELT plan with no trade show. That gap is real and left visible rather than papered over.</p>
+    <div class="tax" id="tax"></div>
+  </section>
+
+  <section>
+    <div class="sec-head"><h2>Step two: the weekly rhythm</h2><span class="small">Sized to real capacity, not to a benchmark</span></div>
+    <div class="grid-2">
+      <div class="card">
+        <h3 style="font-size:.95rem">What goes out on which day</h3>
+        <div class="t-wrap">
+          <table class="tbl">
+            <thead><tr><th>Day</th><th>Goes out</th></tr></thead>
+            <tbody>
+              <tr><td><strong>Monday</strong></td><td><span class="sw" style="background:var(--ch-ig)"></span>Instagram</td></tr>
+              <tr><td><strong>Tuesday</strong></td><td><span class="sw" style="background:var(--ch-blog)"></span>Blog &nbsp; <span class="sw" style="background:var(--ch-li)"></span>LinkedIn</td></tr>
+              <tr><td><strong>Wednesday</strong></td><td><span class="sw" style="background:var(--ch-li)"></span>LinkedIn &nbsp; <span class="sw" style="background:var(--ch-fb)"></span>Facebook</td></tr>
+              <tr><td><strong>Thursday</strong></td><td><span class="sw" style="background:var(--ch-ig)"></span>Instagram &nbsp; <span class="sw" style="background:var(--ch-li)"></span>LinkedIn</td></tr>
+              <tr><td><strong>Friday</strong></td><td><span class="sw" style="background:var(--ch-fb)"></span>Facebook</td></tr>
+              <tr><td><strong>Weekend</strong></td><td class="small">Nothing scheduled. These are B2B buyers.</td></tr>
+              <tr><td><strong>Holidays</strong></td><td class="small">Seven U.S. holidays fall on a working day in 2027 and are blocked out on the grid: New Year&rsquo;s Day, Memorial Day, 5 July (the 4th is a Sunday), Labor Day, Thanksgiving and the day after, and Christmas Eve.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+      <div class="card">
+        <h3 style="font-size:.95rem">Why this cadence and not a bigger one</h3>
+        <p class="small">One blog article, three LinkedIn posts, two Instagram and two Facebook a week. That is <strong>a planning choice sized to what one person can sustain for 52 weeks</strong>, not a number taken from a benchmark study. The published &ldquo;2027 social benchmarks&rdquo; I checked disagree with each other by wide margins and none showed a methodology, so none of them is used to justify anything here.</p>
+        <p class="small">The guidance I did take from how agencies run these: pillars before dates, one fixed taxonomy reused everywhere, a named owner on every piece, every pillar appearing each month, and a calendar sized to real capacity. The owner column is the one field only T&#8209;ROC can fill &mdash; it is left blank on purpose.</p>
+      </div>
     </div>
   </section>
 
   <section>
-    <div class="sec-head"><h2>The calendar</h2><span class="small">Click any month to open it</span></div>
+    <div class="sec-head"><h2>Step three: the calendar</h2><span class="small">Click any piece to open its full record</span></div>
 
     <div class="toolbar">
-      <div class="fgroup" id="f-ch">
-        <span class="flabel">Channel</span>
-      </div>
-      <div class="fgroup" id="f-pi">
-        <span class="flabel">Priority</span>
-      </div>
+      <div class="fgroup" id="f-ch"><span class="flabel">Channel</span></div>
+      <div class="fgroup" id="f-pl"><span class="flabel">Pillar</span></div>
+      <div class="fgroup" id="f-sv"><span class="flabel">Service</span></div>
       <div class="fgroup">
+        <span class="seg">
+          <button type="button" id="v-cal" aria-pressed="true">Calendar</button>
+          <button type="button" id="v-lst" aria-pressed="false">List</button>
+        </span>
         <span class="status" id="status"></span>
-        <button class="linkbtn" id="btn-all" type="button">Open all months</button>
-        <button class="linkbtn" id="btn-none" type="button">Close all</button>
         <button class="linkbtn" id="btn-reset" type="button">Clear filters</button>
       </div>
     </div>
 
-    <div class="months" id="months"></div>
-    <div class="nores" id="nores" hidden>No content matches those filters. <button class="linkbtn" id="btn-reset2" type="button">Clear them</button>.</div>
-  </section>
-
-  <section>
-    <div class="sec-head"><h2>The recurring formats</h2><span class="small">What fills the weeks between the named pieces</span></div>
-    <p class="small">Nine formats carry the whole year. Each one has a fixed shape, so a post can be produced in under an hour instead of being invented from scratch every week. The named pieces in the calendar above are instances of these.</p>
-    <div class="fmt-grid" id="fmts"></div>
+    <div id="cal"></div>
+    <div class="detail" id="detail" hidden></div>
   </section>
 
   <section>
@@ -327,12 +380,12 @@
       <table class="tbl">
         <thead><tr><th>2027 target</th><th class="num">2026</th><th class="num">2027</th><th>What the calendar contributes</th></tr></thead>
         <tbody>
-          <tr><td>MQLs</td><td class="num">234</td><td class="num">352</td><td>48 blog articles written as answer pages for the services buyers asked about, plus 156 LinkedIn posts aimed at director-level and above &mdash; the group that was 63% of 2026 MQLs.</td></tr>
-          <tr><td>Meetings booked</td><td class="num">116</td><td class="num">173</td><td>Every show gets a before / during / after campaign. 2026 averaged 5 meetings a show across 3 shows; 2027 runs 18.</td></tr>
-          <tr><td>Form fills from search and AI</td><td class="num">14</td><td class="num">120&ndash;168</td><td>Four articles a month, every one built from a real buyer question, is what turns the September&ndash;November pilot into a year-round pipeline.</td></tr>
-          <tr><td>Cost per MQL</td><td class="num">$823</td><td class="num">$648</td><td>Organic content and employee posting carry no media cost. The only paid line here is $500&ndash;750 a month in recruiting ads.</td></tr>
-          <tr><td>AI answers citing our site</td><td class="num">186</td><td class="num">&mdash;</td><td>Citations grew 68% in two months on three months of SEO work. Answer-shaped articles are the format AI engines quote.</td></tr>
-          <tr><td>Talent pipeline</td><td class="num">32,000</td><td class="num">&mdash;</td><td>Instagram and Facebook carry the recruiting campaign and the 12 monthly newsletters, keeping the prospect list warm before a role opens.</td></tr>
+          <tr><td>MQLs</td><td class="num">234</td><td class="num">352</td><td>Every Tuesday article is an answer page for a service buyers actually asked about, and the LinkedIn rhythm is aimed at director level and above &mdash; 63% of 2026 MQLs.</td></tr>
+          <tr><td>Meetings booked</td><td class="num">116</td><td class="num">173</td><td>Each of the 18 shows gets a before / during / after campaign. 2026 averaged 5 meetings a show across 3 shows.</td></tr>
+          <tr><td>Form fills from search and AI</td><td class="num">14</td><td class="num">120&ndash;168</td><td>An article every week, each built from a real buyer question, is what turns the September&ndash;November pilot into a year-round pipeline.</td></tr>
+          <tr><td>Cost per MQL</td><td class="num">$823</td><td class="num">$648</td><td>Organic content and employee posting carry no media cost. The only paid line is $500&ndash;750 a month in recruiting ads.</td></tr>
+          <tr><td>AI answers citing our site</td><td class="num">186</td><td class="num">&mdash;</td><td>Citations grew 68% in two months on three months of work. The <em>Expertise</em> pillar is the format AI engines quote.</td></tr>
+          <tr><td>Talent pipeline</td><td class="num">32,000</td><td class="num">&mdash;</td><td>The <em>People</em> pillar carries the recruiting campaign and the 12 monthly newsletters on Instagram and Facebook.</td></tr>
         </tbody>
       </table>
     </div>
@@ -342,24 +395,25 @@
     <div class="sec-head"><h2>Before this can run</h2><span class="small">Decisions and inputs, not work</span></div>
     <div class="grid-2">
       <div class="card">
-        <h3 style="font-size:.95rem">Four things I need</h3>
+        <h3 style="font-size:.95rem">Five things I need</h3>
         <ol class="small" style="margin:0; padding-left:18px; display:flex; flex-direction:column; gap:5px">
-          <li><strong>Client-name approval.</strong> Seven of the named posts use a client result by name &mdash; Walmart, Apple, Bose, Hisense, Lovesac. They are marked <span class="pill">needs approval</span> in the grid. The ELT deck already flags the Verizon case study as pending; the same gate applies here.</li>
-          <li><strong>Final show dates for all 18.</strong> The deck gives a count per month, not dates. Show weeks drive the campaign calendar, so the months below place campaigns on the count and name only the shows already confirmed.</li>
-          <li><strong>Photo and video access in stores.</strong> Field notes are the one format we cannot produce from a desk. Twenty of the named pieces are field notes, and they are the natural filler for the recurring Instagram slots too. One shared folder and a standing clearance to shoot in stores unblocks all of them.</li>
-          <li><strong>One agreed headcount figure.</strong> The December capabilities brief says <strong>4,000+ employees</strong>; other T-ROC materials in circulation use different figures. Pick one before it goes on 444 pieces of content.</li>
+          <li><strong>An owner for every piece.</strong> The one field on this calendar I cannot fill. Every source on running these properly puts a named owner on each item and a standing weekly review.</li>
+          <li><strong>Client-name approval.</strong> Seven pieces cite a client result by name &mdash; Walmart, Apple, Bose, Hisense, Lovesac. They carry a <span class="pill">needs approval</span> flag. The ELT deck already applies this gate to the Verizon case study.</li>
+          <li><strong>Final dates for all 18 shows.</strong> The deck gives a count per month, not dates. Only CES is placed on the grid, because our own CES landing page already publishes 6&ndash;9 January. The rest show as a month badge until someone confirms the weeks.</li>
+          <li><strong>Photo and video access in stores.</strong> Field notes are the one format that cannot be produced from a desk, and they carry the <em>Proof</em> pillar on Instagram all year.</li>
+          <li><strong>One agreed headcount figure.</strong> The December capabilities brief says <strong>4,000+ employees</strong>; other T&#8209;ROC materials in circulation use different numbers. Pick one before it goes on a year of content.</li>
         </ol>
       </div>
       <div class="card">
-        <h3 style="font-size:.95rem">What I am not claiming</h3>
-        <p class="small">The cadence here &mdash; 4 blog, 3 LinkedIn, 2 Instagram, 2 Facebook a week &mdash; is a <strong>planning choice</strong>, sized to what one person can produce and sustain, not a benchmark pulled from a vendor study. Published &ldquo;2027 social media benchmark&rdquo; figures conflict with each other by wide margins and none of the ones I checked showed a methodology, so I have not used any of them to justify a number here.</p>
-        <p class="small">The one piece of evidence I do lean on is our own: <strong>AI answers citing trocglobal.com went from 111 to 186 in two months</strong>, measured in Ahrefs, off three months of answer-shaped content. That is the result this calendar is built to repeat for every service.</p>
+        <h3 style="font-size:.95rem">What is named and what is a slot</h3>
+        <p class="small">Pieces shown in solid boxes are <strong>written and named</strong> &mdash; a specific title, pillar, service and format. Pieces in dashed boxes are <strong>recurring slots</strong>: the day, channel, pillar and service are fixed, the headline gets written in the weekly review.</p>
+        <p class="small">That split is deliberate. Naming all 400+ a year out would produce filler nobody publishes. Fixing the <em>shape</em> of every slot means no week ever starts from a blank page, and the pillar balance holds even when a headline changes.</p>
       </div>
     </div>
   </section>
 
   <footer>
-    <p><strong>Sources.</strong> All MQL, meeting, cost and priority figures come from the <em>December ELT Retreat Meeting &mdash; Marketing</em> review. All client results and capability figures come from the <em>T-ROC Capabilities Brief for Retailers</em>, Coral Gables, December 2026. Trade-show counts per month are from the events priority page of the ELT deck; where a show is named below, the month is one already confirmed in that deck or in the CES 2027 campaign. Nothing on this page is estimated or invented &mdash; where a number is missing it is left blank.</p>
+    <p><strong>Sources.</strong> MQL, meeting, cost, priority and trade-show figures come from the <em>December ELT Retreat Meeting &mdash; Marketing</em> review. Client results and capability figures come from the <em>T-ROC Capabilities Brief for Retailers</em>, December 2026. Calendar structure follows common practice in published editorial-calendar guidance: pillars defined before dates, one reused taxonomy, a named owner per piece, and every pillar appearing in every month. Nothing here is estimated &mdash; where a figure is missing it is left blank.</p>
   </footer>
 </div>
 
@@ -367,491 +421,605 @@
 (function(){
   "use strict";
 
-  var CH = {
-    blog:{n:"Blog", k:"blog"},
-    li:{n:"LinkedIn", k:"li"},
-    ig:{n:"Instagram", k:"ig"},
-    fb:{n:"Facebook", k:"fb"}
-  };
+  var YEAR = 2027;
+
+  var CH = { blog:"Blog", li:"LinkedIn", ig:"Instagram", fb:"Facebook" };
   var CHORDER = ["blog","li","ig","fb"];
 
-  var PI = {
-    ba:"Brand ambassadors",
-    ar:"Automated retail",
-    viba:"VIBA",
-    r360:"Retail360",
-    mbf:"Merchandising & break-fix",
-    asm:"Assembly & roadshows",
-    tci:"The Consumer Insight",
-    ev:"Events",
-    hr:"Recruiting"
+  var PILLARS = {
+    proof:    {n:"Proof",         c:"#157347", d:"What we actually delivered, with the number attached. Client results, capability figures, and photographs from live store visits."},
+    expertise:{n:"Expertise",     c:"#0A66C2", d:"How this work really gets done, answered in full. One real buyer question per piece. This is the pillar AI engines quote."},
+    pov:      {n:"Point of view", c:"#7F24E5", d:"A position on where retail execution is going, posted from a person rather than the company page."},
+    product:  {n:"Product",       c:"#C2185B", d:"Retail360 and VIBA doing one specific thing in under 40 seconds. No feature tours."},
+    people:   {n:"People",        c:"#C65B08", d:"The field teams, open roles and the talent community. Carries the recruiting campaign to the 32,000-prospect list."},
+    presence: {n:"Presence",      c:"#0E7490", d:"Being where the buyers are. Each of the 18 shows gets a book-before, live-during and recap-after beat."}
   };
-  var PIORDER = ["ba","ar","viba","r360","mbf","asm","tci","ev","hr"];
+  var PLORDER = ["proof","expertise","pov","product","people","presence"];
 
-  var FORMATS = [
-    {n:"Proof point", ch:["li","fb"], d:"One verified client result, one number, one sentence on how it was done. The highest-trust format we have and the one BD can reuse in a deal."},
-    {n:"Answer card", ch:["li","ig","blog"], d:"One question a buyer actually asked, answered in full. These are the pieces AI engines quote, and they feed the blog article they are cut from."},
-    {n:"Field note", ch:["ig","li"], d:"A photo or 20-second clip from a live store visit. Nothing staged. The only format that cannot be produced from a desk, and the one that performs."},
-    {n:"Show campaign", ch:["li","ig","fb"], d:"Three beats per show: book-a-meeting before, from-the-floor during, what-we-heard after. Runs 18 times in 2027."},
-    {n:"Platform demo", ch:["li","ig"], d:"Retail360 or VIBA doing one specific thing in under 40 seconds. No voiceover tour, no feature list."},
-    {n:"Executive POV", ch:["li"], d:"Posted from a personal profile, not the company page. A point of view on the category, not a product pitch."},
-    {n:"Careers", ch:["ig","fb"], d:"Open roles, team spotlights and the talent-community signup. Carries the HR campaign to the 32,000-prospect list."},
-    {n:"By the numbers", ch:["ig","li","fb"], d:"One statistic, one card, no paragraph. Built from the capability figures: 26 years, 3.5M hours, 96% within 60 miles, 28 days to a trained rep."},
-    {n:"Client spotlight", ch:["li","fb"], d:"A named account and what we run for them. Every instance needs approval before it posts."}
+  var SV = {
+    ba:"Brand ambassadors", ar:"Automated retail", viba:"VIBA", r360:"Retail360",
+    mbf:"Merchandising & break-fix", asm:"Assembly & roadshows", tci:"The Consumer Insight",
+    hr:"Recruiting", brand:"Brand & company"
+  };
+  var SVORDER = ["ba","ar","viba","r360","mbf","asm","tci","hr","brand"];
+
+  /* One format maps to exactly one pillar and one funnel stage.
+     This is the taxonomy; nothing else in the file re-decides it. */
+  var FMT = {
+    "Proof point":      {p:"proof",     fn:"Consideration"},
+    "Client spotlight": {p:"proof",     fn:"Consideration"},
+    "By the numbers":   {p:"proof",     fn:"Awareness"},
+    "Field note":       {p:"proof",     fn:"Awareness"},
+    "Answer card":      {p:"expertise", fn:"Awareness"},
+    "Executive POV":    {p:"pov",       fn:"Awareness"},
+    "Platform demo":    {p:"product",   fn:"Consideration"},
+    "Careers":          {p:"people",    fn:"Talent"},
+    "Show campaign":    {p:"presence",  fn:"Decision"}
+  };
+
+  /* Weekday publishing rhythm. 0 = Sunday. */
+  var SLOTS = { 1:["ig"], 2:["blog","li"], 3:["li","fb"], 4:["ig","li"], 5:["fb"] };
+
+  /* Recurring slot rotation, per channel. */
+  var FILL = {
+    blog:["Answer card"],
+    li:["Answer card","By the numbers","Executive POV"],
+    ig:["Field note","Careers"],
+    fb:["Careers","Answer card"]
+  };
+
+  /* Days nothing goes out. U.S. public holidays that fall on a working day in 2027,
+     checked against the calendar: New Year's Day, Memorial Day, Independence Day
+     observed (4 July is a Sunday), Labor Day, Thanksgiving and the day after, and
+     Christmas Eve. */
+  var HOLIDAYS = {
+    "0-1":"New Year's Day", "4-31":"Memorial Day", "6-5":"Independence Day (obs.)",
+    "8-6":"Labor Day", "10-25":"Thanksgiving", "10-26":"Day after Thanksgiving",
+    "11-24":"Christmas Eve"
+  };
+
+  /* Recurring slots rotate across the services that month is pushing, so a filler
+     never repeats the same service twelve times. Careers always pushes recruiting. */
+  var ROT = [
+    ["ar","mbf","r360"], ["ba","mbf","r360"], ["mbf","tci","ba"], ["ar","r360","mbf"],
+    ["asm","ar","mbf"],  ["r360","mbf","viba"], ["viba","mbf","r360"], ["mbf","tci","r360"],
+    ["tci","ba","mbf"],  ["mbf","ba","ar"],   ["r360","mbf","brand"], ["brand","viba","mbf"]
   ];
 
   var MONTHS = [
-  {
-    k:"jan", m:"January", shows:"2 shows &middot; CES, NRF",
+  { k:"jan", m:"January", focus:"ar", shows:"2 shows &middot; CES, NRF",
+    tent:{from:6,to:9,label:"CES 2027"},
     theme:"Proof, not promises",
-    why:"The two biggest retail shows of the year land in the first three weeks, CES meetings are already being booked, and the HR campaign starts this month. The year opens on evidence.",
+    why:"The two biggest retail shows of the year land in the first three weeks, CES meetings are already being booked on our own landing page, and the HR campaign starts this month.",
     items:[
-      {c:"blog", t:"What Retailers Should Expect From a Rollout Partner in 2027", f:"Answer card", p:"mbf"},
-      {c:"blog", t:"Automated Retail in 2027: What a Vending Program Actually Costs", f:"Answer card", p:"ar"},
-      {c:"blog", t:"CES 2027: What In-Store Technology Actually Shipped", f:"Executive POV", p:"ev"},
-      {c:"blog", t:"Retail360 Explained: How a Shelf Photo Becomes a Compliance Score", f:"Platform demo", p:"r360"},
-      {c:"li", t:"We are at CES. Here is the 30-minute agenda, and the link to book it.", f:"Show campaign", p:"ev"},
-      {c:"li", t:"1,200 Walmart stores in 12 months, scaled from a 175-store pilot that launched in 5 weeks", f:"Proof point", p:"mbf", a:true},
-      {c:"li", t:"NRF week: the three questions retailers asked us most on the floor", f:"Show campaign", p:"ev"},
-      {c:"li", t:"Retail360 scoring a shelf photo against the planogram, in 40 seconds", f:"Platform demo", p:"r360"},
-      {c:"li", t:"28 days from request to a trained rep. Here is what happens in those 28 days.", f:"By the numbers", p:"mbf"},
-      {c:"ig", t:"CES booth build, start to finish", f:"Field note", p:"ev"},
-      {c:"ig", t:"Meet the people you will find at our booth", f:"Careers", p:"hr"},
-      {c:"ig", t:"Overnight reset, 11pm to 6am, in one clip", f:"Field note", p:"mbf"},
-      {c:"fb", t:"Your next move starts here &mdash; join the T-ROC talent community", f:"Careers", p:"hr"},
-      {c:"fb", t:"CES 2027 recap album", f:"Show campaign", p:"ev"},
-      {c:"fb", t:"Field rep spotlight: a day in 4 stores", f:"Careers", p:"hr"}
-    ]
-  },
-  {
-    k:"feb", m:"February", shows:"1 show",
+      {c:"blog", t:"What Retailers Should Expect From a Rollout Partner in 2027", f:"Answer card", s:"mbf"},
+      {c:"blog", t:"Automated Retail in 2027: What a Vending Program Actually Costs", f:"Answer card", s:"ar"},
+      {c:"blog", t:"CES 2027: What In-Store Technology Actually Shipped", f:"Executive POV", s:"brand"},
+      {c:"blog", t:"Retail360 Explained: How a Shelf Photo Becomes a Compliance Score", f:"Platform demo", s:"r360"},
+      {c:"li", t:"We are at CES. Here is the 30-minute agenda, and the link to book it.", f:"Show campaign", s:"ar"},
+      {c:"li", t:"1,200 Walmart stores in 12 months, scaled from a 175-store pilot that launched in 5 weeks", f:"Proof point", s:"mbf", a:true},
+      {c:"li", t:"NRF week: the three questions retailers asked us most on the floor", f:"Show campaign", s:"mbf"},
+      {c:"li", t:"Retail360 scoring a shelf photo against the planogram, in 40 seconds", f:"Platform demo", s:"r360"},
+      {c:"li", t:"28 days from request to a trained rep. Here is what happens in those 28 days.", f:"By the numbers", s:"ba"},
+      {c:"ig", t:"CES booth build, start to finish", f:"Field note", s:"ar"},
+      {c:"ig", t:"Meet the people you will find at our booth", f:"Careers", s:"hr"},
+      {c:"ig", t:"Overnight reset, 11pm to 6am, in one clip", f:"Field note", s:"mbf"},
+      {c:"fb", t:"Your next move starts here &mdash; join the T-ROC talent community", f:"Careers", s:"hr"},
+      {c:"fb", t:"CES 2027 recap album", f:"Show campaign", s:"ar"},
+      {c:"fb", t:"Field rep spotlight: a day in four stores", f:"Careers", s:"hr"}
+    ]},
+  { k:"feb", m:"February", focus:"ba", shows:"1 show",
     theme:"The brand ambassador case",
     why:"Brand ambassadors produced 56 MQLs and 25 meetings in 2026 &mdash; one in five of every meeting marketing booked. Q1 is when brands set their field budgets for the year.",
     items:[
-      {c:"blog", t:"What Does a Brand Ambassador Program Cost in 2027?", f:"Answer card", p:"ba"},
-      {c:"blog", t:"Brand Ambassadors vs. In-House Field Teams: Which Model Fits", f:"Answer card", p:"ba"},
-      {c:"blog", t:"How to Staff 500 Stores in 28 Days", f:"Proof point", p:"ba"},
-      {c:"blog", t:"Break-Fix SLAs: What &ldquo;Fixed on This Visit&rdquo; Actually Means", f:"Answer card", p:"mbf"},
-      {c:"li", t:"63% of the people who contact us are director level or higher. Here is what they ask first.", f:"By the numbers", p:"ba"},
-      {c:"li", t:"Apple: 97% break-fix execution to SLA across 950 stores, under 3 days from ticket to report", f:"Proof point", p:"mbf", a:true},
-      {c:"li", t:"A brand ambassador program is not a staffing order", f:"Executive POV", p:"ba"},
-      {c:"li", t:"Five questions to ask any field-team vendor before you sign", f:"Answer card", p:"ba"},
-      {c:"li", t:"96% of Americans live within 60 miles of our team. That is the whole coverage story.", f:"By the numbers", p:"mbf"},
-      {c:"ig", t:"A day in the life of a brand ambassador", f:"Field note", p:"ba"},
-      {c:"ig", t:"4,000+ people. 3.5 million hours in stores a year.", f:"By the numbers", p:"hr"},
-      {c:"ig", t:"Demo day: setting up before doors open", f:"Field note", p:"ba"},
-      {c:"fb", t:"We are hiring in 12 markets this quarter", f:"Careers", p:"hr"},
-      {c:"fb", t:"What our field teams actually do, in plain language", f:"Careers", p:"hr"},
-      {c:"fb", t:"Hiring event: walk-in interviews", f:"Careers", p:"hr"}
-    ]
-  },
-  {
-    k:"mar", m:"March", shows:"3 shows &middot; heaviest month of Q1",
+      {c:"blog", t:"What Does a Brand Ambassador Program Cost in 2027?", f:"Answer card", s:"ba"},
+      {c:"blog", t:"Brand Ambassadors vs. In-House Field Teams: Which Model Fits", f:"Answer card", s:"ba"},
+      {c:"blog", t:"How to Staff 500 Stores in 28 Days", f:"Proof point", s:"ba"},
+      {c:"blog", t:"Break-Fix SLAs: What &ldquo;Fixed on This Visit&rdquo; Actually Means", f:"Answer card", s:"mbf"},
+      {c:"li", t:"63% of the people who contact us are director level or higher. Here is what they ask first.", f:"By the numbers", s:"ba"},
+      {c:"li", t:"Apple: 97% break-fix execution to SLA across 950 stores, under 3 days from ticket to report", f:"Proof point", s:"mbf", a:true},
+      {c:"li", t:"A brand ambassador program is not a staffing order", f:"Executive POV", s:"ba"},
+      {c:"li", t:"Five questions to ask any field-team vendor before you sign", f:"Answer card", s:"ba"},
+      {c:"li", t:"Our teams are within 60 miles of 96% of Americans. That is the whole coverage story.", f:"By the numbers", s:"mbf"},
+      {c:"li", t:"Retail360: every brand ambassador visit, photographed and time-stamped", f:"Platform demo", s:"r360"},
+      {c:"li", t:"One show this month. Tell us you are going and we will hold 30 minutes.", f:"Show campaign", s:"ba"},
+      {c:"ig", t:"A day in the life of a brand ambassador", f:"Field note", s:"ba"},
+      {c:"ig", t:"4,000+ people. 3.5 million hours in stores a year.", f:"By the numbers", s:"brand"},
+      {c:"ig", t:"Demo day: setting up before doors open", f:"Field note", s:"ba"},
+      {c:"fb", t:"We are hiring in 12 markets this quarter", f:"Careers", s:"hr"},
+      {c:"fb", t:"What our field teams actually do, in plain language", f:"Careers", s:"hr"},
+      {c:"fb", t:"Hiring event: walk-in interviews", f:"Careers", s:"hr"}
+    ]},
+  { k:"mar", m:"March", focus:"mbf", shows:"3 shows &middot; heaviest month of Q1",
     theme:"Specialty retail",
-    why:"Three shows in one month, aimed at toy, pet and wireless retail. The merchandising and break-fix line produced 39 MQLs and 19 meetings in 2026 and is the service Mark wants more of.",
+    why:"Three shows in one month, aimed at toy, pet and wireless retail. Merchandising and break-fix produced 39 MQLs and 19 meetings in 2026 and is the service Mark wants more of.",
     items:[
-      {c:"blog", t:"Retail Merchandising for Specialty Categories: Toy, Pet and Wireless", f:"Answer card", p:"mbf"},
-      {c:"blog", t:"What Is a Store Reset, and How Long Does One Actually Take?", f:"Answer card", p:"mbf"},
-      {c:"blog", t:"Mystery Shopping vs. Compliance Audits: What Each One Tells You", f:"Answer card", p:"tci"},
-      {c:"blog", t:"Why Clustered Store Programs Work and Scattered Ones Fail", f:"Executive POV", p:"mbf"},
-      {c:"li", t:"Lovesac: 300+ Costco showrooms installed at 99%+ compliance, one day each", f:"Proof point", p:"mbf", a:true},
-      {c:"li", t:"Ten locations in one market works. Fifty scattered across twelve does not.", f:"Executive POV", p:"mbf"},
-      {c:"li", t:"Three shows in three weeks. Here is where to find us.", f:"Show campaign", p:"ev"},
-      {c:"li", t:"Up to 30 team members per store, per day. That is what an overnight reset needs.", f:"By the numbers", p:"mbf"},
-      {c:"li", t:"What a mystery shop found that the compliance audit missed", f:"Answer card", p:"tci"},
-      {c:"ig", t:"90,000 fixtures reset. What that looks like at 2am.", f:"Field note", p:"mbf"},
-      {c:"ig", t:"From the floor at the specialty retail shows", f:"Show campaign", p:"ev"},
-      {c:"ig", t:"Before and after: one aisle, one night", f:"Field note", p:"mbf"},
-      {c:"fb", t:"Now hiring overnight reset crews", f:"Careers", p:"hr"},
-      {c:"fb", t:"Meet a merchandising team lead", f:"Careers", p:"hr"},
-      {c:"fb", t:"What we heard at three shows this month", f:"Show campaign", p:"ev"}
-    ]
-  },
-  {
-    k:"apr", m:"April", shows:"1 show &middot; NAMA",
+      {c:"blog", t:"Retail Merchandising for Specialty Categories: Toy, Pet and Wireless", f:"Answer card", s:"mbf"},
+      {c:"blog", t:"What Is a Store Reset, and How Long Does One Actually Take?", f:"Answer card", s:"mbf"},
+      {c:"blog", t:"Mystery Shopping vs. Compliance Audits: What Each One Tells You", f:"Answer card", s:"tci"},
+      {c:"blog", t:"Why Clustered Store Programs Work and Scattered Ones Fail", f:"Executive POV", s:"mbf"},
+      {c:"li", t:"Lovesac: 300+ Costco showrooms installed at 99%+ compliance, one day each", f:"Proof point", s:"mbf", a:true},
+      {c:"li", t:"Ten locations in one market works. Fifty scattered across twelve does not.", f:"Executive POV", s:"mbf"},
+      {c:"li", t:"Three shows in three weeks. Here is where to find us.", f:"Show campaign", s:"mbf"},
+      {c:"li", t:"Up to 30 team members per store, per day. That is what an overnight reset needs.", f:"By the numbers", s:"mbf"},
+      {c:"li", t:"What a mystery shop found that the compliance audit missed", f:"Answer card", s:"tci"},
+      {c:"li", t:"MarketMatch picks the ten stores in one market. The clustering rule, automated.", f:"Platform demo", s:"r360"},
+      {c:"ig", t:"90,000 fixtures reset. What that looks like at 2am.", f:"Field note", s:"mbf"},
+      {c:"ig", t:"From the floor at the specialty retail shows", f:"Show campaign", s:"mbf"},
+      {c:"ig", t:"Before and after: one aisle, one night", f:"Field note", s:"mbf"},
+      {c:"fb", t:"Now hiring overnight reset crews", f:"Careers", s:"hr"},
+      {c:"fb", t:"Meet a merchandising team lead", f:"Careers", s:"hr"},
+      {c:"fb", t:"What we heard at three shows this month", f:"Show campaign", s:"mbf"}
+    ]},
+  { k:"apr", m:"April", focus:"ar", shows:"1 show &middot; NAMA",
     theme:"Automated retail",
     why:"NAMA is the automated-retail show. The category produced 79 MQLs and 37 meetings in 2026 &mdash; one in three of all meetings &mdash; and carries $1.06 million in open deals.",
     items:[
-      {c:"blog", t:"Automated Retail for Brands With No Machines Yet: The First 90 Days", f:"Answer card", p:"ar"},
-      {c:"blog", t:"Where Automated Retail Works: Hospitals, Malls and the Places People Wait", f:"Answer card", p:"ar"},
-      {c:"blog", t:"How to Choose a Vending Program Operator: 9 Criteria", f:"Answer card", p:"ar"},
-      {c:"blog", t:"Field Service for Machines: What Breaks, and How Fast It Gets Fixed", f:"Answer card", p:"ar"},
-      {c:"li", t:"NAMA: book 30 minutes with our automated retail team", f:"Show campaign", p:"ev"},
-      {c:"li", t:"Most brands in this category have no machines yet. That is the opportunity, not the obstacle.", f:"Executive POV", p:"ar"},
-      {c:"li", t:"Brands fill the catalog. The catalog wins locations. Locations draw more brands.", f:"Executive POV", p:"ar"},
-      {c:"li", t:"500 photo booths, restocked and repaired. What a service route looks like.", f:"Proof point", p:"ar"},
-      {c:"li", t:"What a machine operator needs from a service partner to grow", f:"Answer card", p:"ar"},
-      {c:"ig", t:"On the NAMA floor", f:"Show campaign", p:"ev"},
-      {c:"ig", t:"Inside a service visit: restock, repair, verify", f:"Field note", p:"ar"},
-      {c:"ig", t:"$1.06 million in open automated retail deals. The category is real.", f:"By the numbers", p:"ar"},
-      {c:"fb", t:"Hiring service technicians", f:"Careers", p:"hr"},
-      {c:"fb", t:"What automated retail actually is, for people outside the industry", f:"Answer card", p:"ar"},
-      {c:"fb", t:"NAMA recap", f:"Show campaign", p:"ev"}
-    ]
-  },
-  {
-    k:"may", m:"May", shows:"3 shows &middot; ICSC",
+      {c:"blog", t:"Automated Retail for Brands With No Machines Yet: The First 90 Days", f:"Answer card", s:"ar"},
+      {c:"blog", t:"Where Automated Retail Works: Hospitals, Malls and the Places People Wait", f:"Answer card", s:"ar"},
+      {c:"blog", t:"How to Choose a Vending Program Operator: 9 Criteria", f:"Answer card", s:"ar"},
+      {c:"blog", t:"Field Service for Machines: What Breaks, and How Fast It Gets Fixed", f:"Answer card", s:"ar"},
+      {c:"li", t:"NAMA: book 30 minutes with our automated retail team", f:"Show campaign", s:"ar"},
+      {c:"li", t:"Most brands in this category have no machines yet. That is the opportunity, not the obstacle.", f:"Executive POV", s:"ar"},
+      {c:"li", t:"Brands fill the catalog. The catalog wins locations. Locations draw more brands.", f:"Executive POV", s:"ar"},
+      {c:"li", t:"500 photo booths, restocked and repaired. What a service route looks like.", f:"Proof point", s:"ar"},
+      {c:"li", t:"What a machine operator needs from a service partner to grow", f:"Answer card", s:"ar"},
+      {c:"li", t:"Tracking a machine route in Retail360: restock, repair, verify", f:"Platform demo", s:"r360"},
+      {c:"ig", t:"On the NAMA floor", f:"Show campaign", s:"ar"},
+      {c:"ig", t:"Inside a service visit: restock, repair, verify", f:"Field note", s:"ar"},
+      {c:"ig", t:"$1.06 million in open automated retail deals. The category is real.", f:"By the numbers", s:"ar"},
+      {c:"fb", t:"Hiring service technicians", f:"Careers", s:"hr"},
+      {c:"fb", t:"What automated retail actually is, for people outside the industry", f:"Answer card", s:"ar"},
+      {c:"fb", t:"NAMA recap", f:"Show campaign", s:"ar"}
+    ]},
+  { k:"may", m:"May", focus:"asm", shows:"3 shows &middot; ICSC",
     theme:"Locations, venues and assembly",
     why:"ICSC puts us in front of location owners, the third leg of the automated retail story. Assembly produced 15 MQLs and 10 meetings in 2026, ten of them straight from the website, and Lowe&rsquo;s sent an RFP.",
     items:[
-      {c:"blog", t:"Assembly in Stores: Spas, Saunas, Play Sets and Sheds", f:"Answer card", p:"asm"},
-      {c:"blog", t:"What Location Owners Should Ask Before Hosting a Machine", f:"Answer card", p:"ar"},
-      {c:"blog", t:"Responding to a Retail RFP: What a Complete Answer Looks Like", f:"Executive POV", p:"asm"},
-      {c:"blog", t:"Store Operations Support: Seasonal Teams, Pop-Ups and New Store Setup", f:"Answer card", p:"mbf"},
-      {c:"li", t:"ICSC: three days, three teams, one calendar link", f:"Show campaign", p:"ev"},
-      {c:"li", t:"Big items need people who can build them. That is a different skill set.", f:"Executive POV", p:"asm"},
-      {c:"li", t:"A 300-point readiness checklist runs before the first store goes live", f:"By the numbers", p:"mbf"},
-      {c:"li", t:"What we look for in a venue: foot traffic, dwell time, and a power outlet", f:"Answer card", p:"ar"},
-      {c:"li", t:"We started as a retailer. We have owned the stores and run the P&amp;Ls.", f:"Executive POV", p:"mbf"},
-      {c:"ig", t:"Assembly crew building a shed inside a club store", f:"Field note", p:"asm"},
-      {c:"ig", t:"Three shows, one month, from the floor", f:"Show campaign", p:"ev"},
-      {c:"ig", t:"26 years of field execution", f:"By the numbers", p:"mbf"},
-      {c:"fb", t:"Hiring assembly technicians", f:"Careers", p:"hr"},
-      {c:"fb", t:"Team spotlight: the crew that builds the big stuff", f:"Careers", p:"hr"},
-      {c:"fb", t:"What we heard from location owners at ICSC", f:"Show campaign", p:"ev"}
-    ]
-  },
-  {
-    k:"jun", m:"June", shows:"1 show",
+      {c:"blog", t:"Assembly in Stores: Spas, Saunas, Play Sets and Sheds", f:"Answer card", s:"asm"},
+      {c:"blog", t:"What Location Owners Should Ask Before Hosting a Machine", f:"Answer card", s:"ar"},
+      {c:"blog", t:"Responding to a Retail RFP: What a Complete Answer Looks Like", f:"Executive POV", s:"asm"},
+      {c:"blog", t:"Store Operations Support: Seasonal Teams, Pop-Ups and New Store Setup", f:"Answer card", s:"mbf"},
+      {c:"li", t:"ICSC: three days, three teams, one calendar link", f:"Show campaign", s:"asm"},
+      {c:"li", t:"Big items need people who can build them. That is a different skill set.", f:"Executive POV", s:"asm"},
+      {c:"li", t:"A 300-point readiness checklist runs before the first store goes live", f:"By the numbers", s:"mbf"},
+      {c:"li", t:"What we look for in a venue: foot traffic, dwell time, and a power outlet", f:"Answer card", s:"ar"},
+      {c:"li", t:"We started as a retailer. We have owned the stores and run the P&amp;Ls.", f:"Executive POV", s:"brand"},
+      {c:"li", t:"Optinomics builds the route before the crew leaves the warehouse", f:"Platform demo", s:"r360"},
+      {c:"ig", t:"Assembly crew building a shed inside a club store", f:"Field note", s:"asm"},
+      {c:"ig", t:"Three shows, one month, from the floor", f:"Show campaign", s:"asm"},
+      {c:"ig", t:"26 years of field execution", f:"By the numbers", s:"brand"},
+      {c:"fb", t:"Hiring assembly technicians", f:"Careers", s:"hr"},
+      {c:"fb", t:"Team spotlight: the crew that builds the big stuff", f:"Careers", s:"hr"},
+      {c:"fb", t:"What we heard from location owners at ICSC", f:"Show campaign", s:"asm"}
+    ]},
+  { k:"jun", m:"June", focus:"r360", shows:"1 show",
     theme:"Retail360 goes public",
-    why:"The Retail360 website is 80% built and the platform has no public reviews or published customer result yet. The run-rate goal is $500K by late 2027, from $78K today. This is the month the proof goes live.",
+    why:"The Retail360 website is 80% built and the platform still has no public reviews or published customer result. The run-rate goal is $500K by late 2027, from $78K today. This is the month the proof goes live.",
     items:[
-      {c:"blog", t:"Retail360: One View of Every Store, Explained Feature by Feature", f:"Platform demo", p:"r360"},
-      {c:"blog", t:"How AI Checks a Store Visit Photo Against the Planogram", f:"Answer card", p:"r360"},
-      {c:"blog", t:"Field Execution Software: What to Compare Before You Switch", f:"Answer card", p:"r360"},
-      {c:"blog", t:"Photo-Verified Reporting: Why &ldquo;It Was Done&rdquo; Is Not Enough", f:"Executive POV", p:"r360"},
-      {c:"li", t:"Retail360 won the 2025 TWICE VIP Award. Here is the part that earned it.", f:"Proof point", p:"r360"},
-      {c:"li", t:"SmartPix scores the shelf. Optinomics routes the rep. NextStop briefs them on the way.", f:"Platform demo", p:"r360"},
-      {c:"li", t:"Ask Smart Reporting a question in plain English, get the report", f:"Platform demo", p:"r360"},
-      {c:"li", t:"Fixed on this visit, not the next one", f:"Executive POV", p:"r360"},
-      {c:"li", t:"Mid-year: what 2027 buyers are asking that they were not asking in 2026", f:"Executive POV", p:"ba"},
-      {c:"ig", t:"What a rep sees in Retail360 before walking into a store", f:"Platform demo", p:"r360"},
-      {c:"ig", t:"Field note: photo capture on a real visit", f:"Field note", p:"r360"},
-      {c:"ig", t:"Summer hiring push", f:"Careers", p:"hr"},
-      {c:"fb", t:"Retail360 in 60 seconds", f:"Platform demo", p:"r360"},
-      {c:"fb", t:"Hiring field reps for the second half", f:"Careers", p:"hr"},
-      {c:"fb", t:"Half-year team recap", f:"Careers", p:"hr"}
-    ]
-  },
-  {
-    k:"jul", m:"July", shows:"1 show &middot; RetailNOW",
+      {c:"blog", t:"Retail360: One View of Every Store, Explained Feature by Feature", f:"Platform demo", s:"r360"},
+      {c:"blog", t:"How AI Checks a Store Visit Photo Against the Planogram", f:"Answer card", s:"r360"},
+      {c:"blog", t:"Field Execution Software: What to Compare Before You Switch", f:"Answer card", s:"r360"},
+      {c:"blog", t:"Photo-Verified Reporting: Why &ldquo;It Was Done&rdquo; Is Not Enough", f:"Executive POV", s:"r360"},
+      {c:"li", t:"Retail360 won the 2025 TWICE VIP Award. Here is the part that earned it.", f:"Proof point", s:"r360"},
+      {c:"li", t:"SmartPix scores the shelf. Optinomics routes the rep. NextStop briefs them on the way.", f:"Platform demo", s:"r360"},
+      {c:"li", t:"Ask Smart Reporting a question in plain English, get the report", f:"Platform demo", s:"r360"},
+      {c:"li", t:"Fixed on this visit, not the next one", f:"Executive POV", s:"r360"},
+      {c:"li", t:"Mid-year: what 2027 buyers are asking that they were not asking in 2026", f:"Executive POV", s:"brand"},
+      {c:"li", t:"Mid-year show: Retail360 demos running all three days", f:"Show campaign", s:"r360"},
+      {c:"ig", t:"What a rep sees in Retail360 before walking into a store", f:"Platform demo", s:"r360"},
+      {c:"ig", t:"Field note: photo capture on a real visit", f:"Field note", s:"r360"},
+      {c:"ig", t:"Summer hiring push", f:"Careers", s:"hr"},
+      {c:"fb", t:"Retail360 in 60 seconds", f:"Platform demo", s:"r360"},
+      {c:"fb", t:"Hiring field reps for the second half", f:"Careers", s:"hr"},
+      {c:"fb", t:"Half-year team recap", f:"Careers", s:"hr"}
+    ]},
+  { k:"jul", m:"July", focus:"viba", shows:"1 show &middot; RetailNOW",
     theme:"Retail technology",
-    why:"July 2026 produced 46 MQLs, the single best month of either year, on the back of RetailNOW. The content plan treats July as the peak it already proved to be.",
+    why:"July 2026 produced 46 MQLs, the single best month of either year, on the back of RetailNOW. The plan treats July as the peak it already proved to be.",
     items:[
-      {c:"blog", t:"Installing In-Store Technology Across 900 Stores: The Playbook", f:"Answer card", p:"mbf"},
-      {c:"blog", t:"Break-Fix for In-Store Technology: Ticket to Resolution", f:"Answer card", p:"mbf"},
-      {c:"blog", t:"VIBA: What a Digital Labor Kiosk Does on a Store Floor", f:"Answer card", p:"viba"},
-      {c:"blog", t:"Training Store Staff on Your Product, on the Same Visit", f:"Answer card", p:"mbf"},
-      {c:"li", t:"RetailNOW: last year this show produced our best month ever. Book 30 minutes.", f:"Show campaign", p:"ev"},
-      {c:"li", t:"Bose: 100% completion across all 885 U.S. Best Buy stores, 87% in week 1 against a 50% SLA", f:"Proof point", p:"mbf", a:true},
-      {c:"li", t:"VIBA answers the shopper question your rep is not there to answer", f:"Platform demo", p:"viba"},
-      {c:"li", t:"A QR code on a door hanger is a sales extension, not a flyer", f:"Executive POV", p:"viba"},
-      {c:"li", t:"From the RetailNOW floor: what retailers are buying in 2027", f:"Show campaign", p:"ev"},
-      {c:"ig", t:"VIBA demo at the booth", f:"Platform demo", p:"viba"},
-      {c:"ig", t:"Install day: 885 stores starts with one", f:"Field note", p:"mbf"},
-      {c:"ig", t:"RetailNOW, from the floor", f:"Show campaign", p:"ev"},
-      {c:"fb", t:"What VIBA is, for people who have never seen one", f:"Answer card", p:"viba"},
-      {c:"fb", t:"Hiring installers", f:"Careers", p:"hr"},
-      {c:"fb", t:"RetailNOW recap", f:"Show campaign", p:"ev"}
-    ]
-  },
-  {
-    k:"aug", m:"August", shows:"2 shows",
+      {c:"blog", t:"Installing In-Store Technology Across 900 Stores: The Playbook", f:"Answer card", s:"mbf"},
+      {c:"blog", t:"Break-Fix for In-Store Technology: Ticket to Resolution", f:"Answer card", s:"mbf"},
+      {c:"blog", t:"VIBA: What a Digital Labor Kiosk Does on a Store Floor", f:"Answer card", s:"viba"},
+      {c:"blog", t:"Training Store Staff on Your Product, on the Same Visit", f:"Answer card", s:"mbf"},
+      {c:"li", t:"RetailNOW: last year this show produced our best month ever. Book 30 minutes.", f:"Show campaign", s:"viba"},
+      {c:"li", t:"Bose: 100% completion across all 885 U.S. Best Buy stores, 87% in week 1 against a 50% SLA", f:"Proof point", s:"mbf", a:true},
+      {c:"li", t:"VIBA answers the shopper question your rep is not there to answer", f:"Platform demo", s:"viba"},
+      {c:"li", t:"A QR code on a door hanger is a sales extension, not a flyer", f:"Executive POV", s:"viba"},
+      {c:"li", t:"From the RetailNOW floor: what retailers are buying in 2027", f:"Show campaign", s:"viba"},
+      {c:"ig", t:"VIBA demo at the booth", f:"Platform demo", s:"viba"},
+      {c:"ig", t:"Install day: 885 stores starts with one", f:"Field note", s:"mbf"},
+      {c:"ig", t:"RetailNOW, from the floor", f:"Show campaign", s:"viba"},
+      {c:"fb", t:"What VIBA is, for people who have never seen one", f:"Answer card", s:"viba"},
+      {c:"fb", t:"Hiring installers", f:"Careers", s:"hr"},
+      {c:"fb", t:"RetailNOW recap", f:"Show campaign", s:"viba"}
+    ]},
+  { k:"aug", m:"August", focus:"mbf", shows:"2 shows",
     theme:"Reset season",
     why:"August is when chains reset for the back half of the year. This is the month merchandising and break-fix has the clearest reason to be in a buyer&rsquo;s inbox.",
     items:[
-      {c:"blog", t:"Planning a Full-Store Remodel: Timeline, Crew Size and Closeout", f:"Answer card", p:"mbf"},
-      {c:"blog", t:"POP Execution at Scale: 1,636 Stores in Four Weeks", f:"Proof point", p:"mbf"},
-      {c:"blog", t:"How Much Do Merchandising Services Cost? A 2027 Breakdown", f:"Answer card", p:"mbf"},
-      {c:"blog", t:"Audit, Fix, Verify: Closing the Loop on Store Conditions", f:"Answer card", p:"tci"},
-      {c:"li", t:"Hisense: 97.4% POP execution at Lowe&rsquo;s &mdash; 18,000+ decals across 8 SKUs in four weeks", f:"Proof point", p:"mbf", a:true},
-      {c:"li", t:"2.1 million labor hours of store resets. 300+ full remodels.", f:"By the numbers", p:"mbf"},
-      {c:"li", t:"Your reset is only as good as the closeout photo", f:"Executive POV", p:"mbf"},
-      {c:"li", t:"Two shows this month. Here is who should come find us at each.", f:"Show campaign", p:"ev"},
-      {c:"li", t:"433 consumer perception shops ran alongside one POP program. Here is why.", f:"Proof point", p:"tci", a:true},
-      {c:"ig", t:"Reset night, time-lapse", f:"Field note", p:"mbf"},
-      {c:"ig", t:"The closeout photo that ends a job", f:"Field note", p:"mbf"},
-      {c:"ig", t:"Hiring for reset season", f:"Careers", p:"hr"},
-      {c:"fb", t:"Seasonal roles open now", f:"Careers", p:"hr"},
-      {c:"fb", t:"What a reset crew does in one night", f:"Careers", p:"hr"},
-      {c:"fb", t:"From both shows this month", f:"Show campaign", p:"ev"}
-    ]
-  },
-  {
-    k:"sep", m:"September", shows:"1 show",
+      {c:"blog", t:"Planning a Full-Store Remodel: Timeline, Crew Size and Closeout", f:"Answer card", s:"mbf"},
+      {c:"blog", t:"POP Execution at Scale: 1,636 Stores in Four Weeks", f:"Proof point", s:"mbf", a:true},
+      {c:"blog", t:"How Much Do Merchandising Services Cost? A 2027 Breakdown", f:"Answer card", s:"mbf"},
+      {c:"blog", t:"Audit, Fix, Verify: Closing the Loop on Store Conditions", f:"Answer card", s:"tci"},
+      {c:"li", t:"Hisense: 97.4% POP execution at Lowe&rsquo;s &mdash; 18,000+ decals across 8 SKUs in four weeks", f:"Proof point", s:"mbf", a:true},
+      {c:"li", t:"2.1 million labor hours of store resets. 300+ full remodels.", f:"By the numbers", s:"mbf"},
+      {c:"li", t:"Your reset is only as good as the closeout photo", f:"Executive POV", s:"mbf"},
+      {c:"li", t:"Two shows this month. Here is who should come find us at each.", f:"Show campaign", s:"mbf"},
+      {c:"li", t:"433 consumer perception shops ran alongside one POP program. Here is why.", f:"Proof point", s:"tci", a:true},
+      {c:"li", t:"SmartPix grades a reset against the planogram before the crew leaves the store", f:"Platform demo", s:"r360"},
+      {c:"ig", t:"Reset night, time-lapse", f:"Field note", s:"mbf"},
+      {c:"ig", t:"The closeout photo that ends a job", f:"Field note", s:"mbf"},
+      {c:"ig", t:"Hiring for reset season", f:"Careers", s:"hr"},
+      {c:"fb", t:"Seasonal roles open now", f:"Careers", s:"hr"},
+      {c:"fb", t:"What a reset crew does in one night", f:"Careers", s:"hr"},
+      {c:"fb", t:"From both shows this month", f:"Show campaign", s:"mbf"}
+    ]},
+  { k:"sep", m:"September", focus:"tci", shows:"1 show",
     theme:"Holiday readiness",
     why:"September is the last month a retailer can fix anything before peak. It is also the anniversary of the SEO and AIO program, which took form fills from 4 to 14 in its first three months.",
     items:[
-      {c:"blog", t:"Holiday Store Readiness: The 10-Week Countdown", f:"Answer card", p:"mbf"},
-      {c:"blog", t:"Mystery Shopping Before Peak: What You Still Have Time to Fix", f:"Answer card", p:"tci"},
-      {c:"blog", t:"Seasonal Field Teams: Hiring, Training and Deploying in 28 Days", f:"Answer card", p:"ba"},
-      {c:"blog", t:"One Year of Answer Pages: What Buyers Asked and What We Learned", f:"Executive POV", p:"ev"},
-      {c:"li", t:"If it is broken in September, it is broken in December", f:"Executive POV", p:"mbf"},
-      {c:"li", t:"A grocer asked us to check stock and cleanliness. Here is what the shops found.", f:"Answer card", p:"tci"},
-      {c:"li", t:"28 days from request to a trained rep &mdash; which is why September is the deadline", f:"By the numbers", p:"ba"},
-      {c:"li", t:"AI answers citing our site went from 111 to 186 in two months. Here is what we changed.", f:"Executive POV", p:"ev"},
-      {c:"li", t:"Peak staffing: what to lock now and what can wait", f:"Answer card", p:"ba"},
-      {c:"ig", t:"Training day for seasonal reps", f:"Careers", p:"hr"},
-      {c:"ig", t:"A mystery shop, from the shopper&rsquo;s side", f:"Field note", p:"tci"},
-      {c:"ig", t:"Peak season hiring is open", f:"Careers", p:"hr"},
-      {c:"fb", t:"Seasonal jobs: apply now, start in October", f:"Careers", p:"hr"},
-      {c:"fb", t:"Meet a seasonal rep who stayed", f:"Careers", p:"hr"},
-      {c:"fb", t:"What our teams do over the holidays", f:"Careers", p:"hr"}
-    ]
-  },
-  {
-    k:"oct", m:"October", shows:"No shows",
+      {c:"blog", t:"Holiday Store Readiness: The 10-Week Countdown", f:"Answer card", s:"mbf"},
+      {c:"blog", t:"Mystery Shopping Before Peak: What You Still Have Time to Fix", f:"Answer card", s:"tci"},
+      {c:"blog", t:"Seasonal Field Teams: Hiring, Training and Deploying in 28 Days", f:"Answer card", s:"ba"},
+      {c:"blog", t:"One Year of Answer Pages: What Buyers Asked and What We Learned", f:"Executive POV", s:"brand"},
+      {c:"li", t:"If it is broken in September, it is broken in December", f:"Executive POV", s:"mbf"},
+      {c:"li", t:"A grocer asked us to check stock and cleanliness. Here is what the shops found.", f:"Answer card", s:"tci"},
+      {c:"li", t:"28 days from request to a trained rep &mdash; which is why September is the deadline", f:"By the numbers", s:"ba"},
+      {c:"li", t:"AI answers citing our site went from 111 to 186 in two months. Here is what we changed.", f:"Executive POV", s:"brand"},
+      {c:"li", t:"Peak staffing: what to lock now and what can wait", f:"Answer card", s:"ba"},
+      {c:"li", t:"NextStop briefs a seasonal rep on the drive in", f:"Platform demo", s:"r360"},
+      {c:"li", t:"September show: holiday readiness conversations, booked in advance", f:"Show campaign", s:"tci"},
+      {c:"ig", t:"Training day for seasonal reps", f:"Careers", s:"hr"},
+      {c:"ig", t:"A mystery shop, from the shopper&rsquo;s side", f:"Field note", s:"tci"},
+      {c:"ig", t:"Peak season hiring is open", f:"Careers", s:"hr"},
+      {c:"fb", t:"Seasonal jobs: apply now, start in October", f:"Careers", s:"hr"},
+      {c:"fb", t:"Meet a seasonal rep who stayed", f:"Careers", s:"hr"},
+      {c:"fb", t:"What our teams do over the holidays", f:"Careers", s:"hr"}
+    ]},
+  { k:"oct", m:"October", focus:"mbf", shows:"No shows",
     theme:"Peak execution, live",
     why:"The only month in the plan with no trade show, and the one month of 2026 that did not beat 2025. Content has to carry it alone, so October runs on live field proof.",
     items:[
-      {c:"blog", t:"Peak Season Execution: What Goes Wrong in Week One", f:"Executive POV", p:"mbf"},
-      {c:"blog", t:"Break-Fix Over the Holidays: A 1-Day Acknowledgment Is Not Optional", f:"Answer card", p:"mbf"},
-      {c:"blog", t:"Brand Ambassadors in Peak Season: Demo Days That Convert", f:"Answer card", p:"ba"},
-      {c:"blog", t:"Automated Retail Over the Holidays: Restock Frequency and Routes", f:"Answer card", p:"ar"},
-      {c:"li", t:"Live from peak: what 4,000 people in stores are seeing this week", f:"Field note", p:"mbf"},
-      {c:"li", t:"90% first-visit resolution. In October that number is the whole relationship.", f:"By the numbers", p:"mbf"},
-      {c:"li", t:"Demo days convert when the rep knows the product. That is a training problem.", f:"Executive POV", p:"ba"},
-      {c:"li", t:"What a brand should be measuring in-store right now", f:"Answer card", p:"mbf"},
-      {c:"li", t:"No show this month, so we are bringing the floor to you", f:"Field note", p:"mbf"},
-      {c:"ig", t:"Peak week, from four markets", f:"Field note", p:"mbf"},
-      {c:"ig", t:"Demo day, live", f:"Field note", p:"ba"},
-      {c:"ig", t:"Restock route in one morning", f:"Field note", p:"ar"},
-      {c:"fb", t:"Our teams at peak", f:"Careers", p:"hr"},
-      {c:"fb", t:"Still hiring through the season", f:"Careers", p:"hr"},
-      {c:"fb", t:"Thank you to the field", f:"Careers", p:"hr"}
-    ]
-  },
-  {
-    k:"nov", m:"November", shows:"1 show",
+      {c:"blog", t:"Peak Season Execution: What Goes Wrong in Week One", f:"Executive POV", s:"mbf"},
+      {c:"blog", t:"Break-Fix Over the Holidays: A 1-Day Acknowledgment Is Not Optional", f:"Answer card", s:"mbf"},
+      {c:"blog", t:"Brand Ambassadors in Peak Season: Demo Days That Convert", f:"Answer card", s:"ba"},
+      {c:"blog", t:"Automated Retail Over the Holidays: Restock Frequency and Routes", f:"Answer card", s:"ar"},
+      {c:"li", t:"Live from peak: what 4,000 people in stores are seeing this week", f:"Field note", s:"mbf"},
+      {c:"li", t:"90% first-visit resolution. In October that number is the whole relationship.", f:"By the numbers", s:"mbf"},
+      {c:"li", t:"Demo days convert when the rep knows the product. That is a training problem.", f:"Executive POV", s:"ba"},
+      {c:"li", t:"What a brand should be measuring in-store right now", f:"Answer card", s:"mbf"},
+      {c:"li", t:"No show this month, so we are bringing the floor to you", f:"Field note", s:"mbf"},
+      {c:"li", t:"Live dashboards by store, region and program, during peak week", f:"Platform demo", s:"r360"},
+      {c:"ig", t:"Peak week, from four markets", f:"Field note", s:"mbf"},
+      {c:"ig", t:"Demo day, live", f:"Field note", s:"ba"},
+      {c:"ig", t:"Restock route in one morning", f:"Field note", s:"ar"},
+      {c:"fb", t:"Our teams at peak", f:"Careers", s:"hr"},
+      {c:"fb", t:"Still hiring through the season", f:"Careers", s:"hr"},
+      {c:"fb", t:"Thank you to the field", f:"Careers", s:"hr"}
+    ]},
+  { k:"nov", m:"November", focus:"r360", shows:"1 show",
     theme:"Proof from peak",
     why:"Everything executed in October becomes evidence in November, while budgets for next year are still open. This is the highest-value month for case-study content.",
     items:[
-      {c:"blog", t:"What Peak Season Taught Us About Store Execution in 2027", f:"Executive POV", p:"mbf"},
-      {c:"blog", t:"Choosing a Field Execution Partner for 2028: A Buyer&rsquo;s Checklist", f:"Answer card", p:"mbf"},
-      {c:"blog", t:"Retail360 Dashboards: Reading a Season in One View", f:"Platform demo", p:"r360"},
-      {c:"blog", t:"The Cost of a Missed Reset, in Numbers", f:"Answer card", p:"mbf"},
-      {c:"li", t:"What we executed at peak, by the numbers", f:"By the numbers", p:"mbf"},
-      {c:"li", t:"Budgets for 2028 are being set now. Here are the three questions to settle first.", f:"Executive POV", p:"mbf"},
-      {c:"li", t:"A season in one dashboard", f:"Platform demo", p:"r360"},
-      {c:"li", t:"Client spotlight: a program that ran clean through peak", f:"Client spotlight", p:"mbf", a:true},
-      {c:"li", t:"Last show of the year. Come tell us what 2028 looks like for you.", f:"Show campaign", p:"ev"},
-      {c:"ig", t:"Peak, in review", f:"Field note", p:"mbf"},
-      {c:"ig", t:"The team behind the numbers", f:"Careers", p:"hr"},
-      {c:"ig", t:"Final show of the year", f:"Show campaign", p:"ev"},
-      {c:"fb", t:"What our field teams pulled off this season", f:"Careers", p:"hr"},
-      {c:"fb", t:"Permanent roles opening after the season", f:"Careers", p:"hr"},
-      {c:"fb", t:"Show recap", f:"Show campaign", p:"ev"}
-    ]
-  },
-  {
-    k:"dec", m:"December", shows:"1 show",
+      {c:"blog", t:"What Peak Season Taught Us About Store Execution in 2027", f:"Executive POV", s:"mbf"},
+      {c:"blog", t:"Choosing a Field Execution Partner for 2028: A Buyer&rsquo;s Checklist", f:"Answer card", s:"mbf"},
+      {c:"blog", t:"Retail360 Dashboards: Reading a Season in One View", f:"Platform demo", s:"r360"},
+      {c:"blog", t:"The Cost of a Missed Reset, in Numbers", f:"Answer card", s:"mbf"},
+      {c:"li", t:"What we executed at peak, by the numbers", f:"By the numbers", s:"mbf"},
+      {c:"li", t:"Budgets for 2028 are being set now. Here are the three questions to settle first.", f:"Executive POV", s:"mbf"},
+      {c:"li", t:"A season in one dashboard", f:"Platform demo", s:"r360"},
+      {c:"li", t:"Client spotlight: a program that ran clean through peak", f:"Client spotlight", s:"mbf", a:true},
+      {c:"li", t:"Last show of the year. Come tell us what 2028 looks like for you.", f:"Show campaign", s:"brand"},
+      {c:"ig", t:"Peak, in review", f:"Field note", s:"mbf"},
+      {c:"ig", t:"The team behind the numbers", f:"Careers", s:"hr"},
+      {c:"ig", t:"Final show of the year", f:"Show campaign", s:"brand"},
+      {c:"fb", t:"What our field teams pulled off this season", f:"Careers", s:"hr"},
+      {c:"fb", t:"Permanent roles opening after the season", f:"Careers", s:"hr"},
+      {c:"fb", t:"Show recap", f:"Show campaign", s:"brand"}
+    ]},
+  { k:"dec", m:"December", focus:"brand", shows:"1 show",
     theme:"The year in numbers, and 2028",
     why:"December closes the loop: publish what the year produced, restate the capability story for buyers planning 2028, and keep the talent list warm through the quiet weeks.",
     items:[
-      {c:"blog", t:"2027 in Review: What T-ROC Executed, in Stores and in Numbers", f:"By the numbers", p:"mbf"},
-      {c:"blog", t:"Retail Execution in 2028: Four Things Changing", f:"Executive POV", p:"mbf"},
-      {c:"blog", t:"How to Run a Pilot That Actually Tells You Something", f:"Answer card", p:"mbf"},
-      {c:"blog", t:"VIBA in 2028: The Four Pillars, Priced and Explained", f:"Answer card", p:"viba"},
-      {c:"li", t:"The year in one post: hours worked, stores touched, programs delivered", f:"By the numbers", p:"mbf"},
-      {c:"li", t:"Pilot, rollout, ongoing service. The three ways a program starts.", f:"Answer card", p:"mbf"},
-      {c:"li", t:"What we are building in 2028", f:"Executive POV", p:"r360"},
-      {c:"li", t:"Send us your store list and we will send back a plan you can take to your team", f:"Answer card", p:"mbf"},
-      {c:"li", t:"Thank you from the field &mdash; 3.5 million hours of it", f:"By the numbers", p:"hr"},
-      {c:"ig", t:"2027, in twelve photos", f:"Field note", p:"mbf"},
-      {c:"ig", t:"Holiday message from the team", f:"Careers", p:"hr"},
-      {c:"ig", t:"January roles, posted early", f:"Careers", p:"hr"},
-      {c:"fb", t:"Our year in the field", f:"Careers", p:"hr"},
-      {c:"fb", t:"Join the talent community before January", f:"Careers", p:"hr"},
-      {c:"fb", t:"Happy holidays from T-ROC", f:"Careers", p:"hr"}
-    ]
-  }
+      {c:"blog", t:"2027 in Review: What T-ROC Executed, in Stores and in Numbers", f:"By the numbers", s:"brand"},
+      {c:"blog", t:"Retail Execution in 2028: Four Things Changing", f:"Executive POV", s:"brand"},
+      {c:"blog", t:"How to Run a Pilot That Actually Tells You Something", f:"Answer card", s:"mbf"},
+      {c:"blog", t:"VIBA in 2028: The Four Pillars, Priced and Explained", f:"Answer card", s:"viba"},
+      {c:"li", t:"The year in one post: hours worked, stores touched, programs delivered", f:"By the numbers", s:"brand"},
+      {c:"li", t:"Pilot, rollout, ongoing service. The three ways a program starts.", f:"Answer card", s:"mbf"},
+      {c:"li", t:"What we are building in 2028", f:"Executive POV", s:"r360"},
+      {c:"li", t:"Send us your store list and we will send back a plan you can take to your team", f:"Answer card", s:"mbf"},
+      {c:"li", t:"Thank you from the field &mdash; 3.5 million hours of it", f:"By the numbers", s:"brand"},
+      {c:"li", t:"VIBA on the web: the avatar that sells while the store is closed", f:"Platform demo", s:"viba"},
+      {c:"li", t:"First show of the 2028 season. Here is who is going.", f:"Show campaign", s:"brand"},
+      {c:"ig", t:"2027, in twelve photos", f:"Field note", s:"brand"},
+      {c:"ig", t:"Holiday message from the team", f:"Careers", s:"hr"},
+      {c:"ig", t:"January roles, posted early", f:"Careers", s:"hr"},
+      {c:"fb", t:"Our year in the field", f:"Careers", s:"hr"},
+      {c:"fb", t:"Join the talent community before January", f:"Careers", s:"hr"},
+      {c:"fb", t:"Happy holidays from T-ROC", f:"Careers", s:"hr"}
+    ]}
   ];
 
-  var CADENCE = {blog:4, li:13, ig:8, fb:8};
+  // ---------- build the dated schedule ----------
+  var SCHEDULE = [];      // one entry per month: {mo, days:[{d, wd, pad, we, tent, items:[]}]}
+  var ALL = [];           // every piece, flat
+
+  function build(){
+    MONTHS.forEach(function(mo, mi){
+      var q = {blog:[], li:[], ig:[], fb:[]};
+      mo.items.forEach(function(it){ q[it.c].push(it); });
+      var fi = {blog:0, li:0, ig:0, fb:0};
+      var si = 0;
+
+      var first = new Date(Date.UTC(YEAR, mi, 1)).getUTCDay();   // 0 Sun
+      var lead  = (first + 6) % 7;                                // Monday-first grid
+      var ndays = new Date(Date.UTC(YEAR, mi + 1, 0)).getUTCDate();
+      var days = [];
+      var i;
+      for(i = 0; i < lead; i++){ days.push({pad:true}); }
+
+      for(var d = 1; d <= ndays; d++){
+        var wd = new Date(Date.UTC(YEAR, mi, d)).getUTCDay();
+        var slots = SLOTS[wd] || [];
+        var tent = !!(mo.tent && d >= mo.tent.from && d <= mo.tent.to);
+        var hol = HOLIDAYS[mi + "-" + d] || null;
+        var cell = {d:d, wd:wd, we:(wd === 0 || wd === 6), tent:tent, hol:hol, items:[]};
+        if(hol){ slots = []; }
+        slots.forEach(function(ch){
+          var src = q[ch].shift(), it;
+          if(src){
+            it = {c:ch, t:src.t, f:src.f, s:src.s, a:!!src.a, r:false};
+          } else {
+            var rot = FILL[ch];
+            var f = rot[fi[ch] % rot.length];
+            fi[ch]++;
+            var svc;
+            if(f === "Careers"){ svc = "hr"; }
+            else { svc = ROT[mi][si % ROT[mi].length]; si++; }
+            it = {c:ch, t:f + " &mdash; " + SV[svc], f:f, s:svc, a:false, r:true};
+          }
+          it.p = FMT[it.f].p;
+          it.fn = FMT[it.f].fn;
+          it.date = new Date(Date.UTC(YEAR, mi, d));
+          it.mi = mi;
+          it.id = "e" + mi + "_" + d + "_" + ch;
+          cell.items.push(it);
+          ALL.push(it);
+        });
+        days.push(cell);
+      }
+      while(days.length % 7 !== 0){ days.push({pad:true}); }
+      SCHEDULE.push({mo:mo, mi:mi, days:days});
+    });
+  }
 
   // ---------- state ----------
-  var activeCh = {}, activePi = {};
-  var monthsEl = document.getElementById("months");
-  var statusEl = document.getElementById("status");
-  var noresEl  = document.getElementById("nores");
-
-  function anyCh(){ for(var k in activeCh){ if(activeCh[k]) return true; } return false; }
-  function anyPi(){ for(var k in activePi){ if(activePi[k]) return true; } return false; }
-
-  function matches(it){
-    if(anyCh() && !activeCh[it.c]) return false;
-    if(anyPi() && !activePi[it.p]) return false;
+  var aCh = {}, aPl = {}, aSv = {}, view = "cal", selId = null;
+  function any(o){ for(var k in o){ if(o[k]) return true; } return false; }
+  function ok(it){
+    if(any(aCh) && !aCh[it.c]) return false;
+    if(any(aPl) && !aPl[it.p]) return false;
+    if(any(aSv) && !aSv[it.s]) return false;
     return true;
   }
 
+  var el = function(id){ return document.getElementById(id); };
+
   // ---------- filters ----------
+  function chip(parent, cls, label, store, key){
+    var b = document.createElement("button");
+    b.type = "button";
+    b.className = "fchip" + (cls ? " " + cls : "");
+    b.setAttribute("aria-pressed", "false");
+    b.innerHTML = label;
+    b.addEventListener("click", function(){
+      store[key] = !store[key];
+      b.setAttribute("aria-pressed", store[key] ? "true" : "false");
+      draw();
+    });
+    parent.appendChild(b);
+    return b;
+  }
+
   function buildFilters(){
-    var fch = document.getElementById("f-ch");
     CHORDER.forEach(function(k){
-      var b = document.createElement("button");
-      b.type = "button";
-      b.className = "fchip ch-" + k;
-      b.setAttribute("aria-pressed","false");
-      b.innerHTML = '<span class="dot"></span>' + CH[k].n;
-      b.addEventListener("click", function(){
-        activeCh[k] = !activeCh[k];
-        b.setAttribute("aria-pressed", activeCh[k] ? "true" : "false");
-        render();
-      });
-      fch.appendChild(b);
+      chip(el("f-ch"), "ch-" + k, '<span class="dot"></span>' + CH[k], aCh, k);
     });
-    var fpi = document.getElementById("f-pi");
-    PIORDER.forEach(function(k){
-      var b = document.createElement("button");
-      b.type = "button";
-      b.className = "fchip";
-      b.setAttribute("aria-pressed","false");
-      b.textContent = PI[k];
-      b.addEventListener("click", function(){
-        activePi[k] = !activePi[k];
-        b.setAttribute("aria-pressed", activePi[k] ? "true" : "false");
-        render();
-      });
-      fpi.appendChild(b);
+    PLORDER.forEach(function(k){
+      chip(el("f-pl"), "", '<span class="dot" style="background:' + PILLARS[k].c + '"></span>' + PILLARS[k].n, aPl, k);
+    });
+    SVORDER.forEach(function(k){ chip(el("f-sv"), "", SV[k], aSv, k); });
+  }
+
+  function clearF(){
+    aCh = {}; aPl = {}; aSv = {};
+    var n = document.querySelectorAll(".fchip");
+    for(var i = 0; i < n.length; i++){ n[i].setAttribute("aria-pressed", "false"); }
+    draw();
+  }
+
+  // ---------- taxonomy legend ----------
+  function drawTax(){
+    var g = el("tax");
+    PLORDER.forEach(function(k){
+      var p = PILLARS[k];
+      var fmts = [];
+      for(var f in FMT){ if(FMT[f].p === k) fmts.push(f); }
+      var d = document.createElement("div");
+      d.className = "tax-item";
+      d.style.setProperty("--pc", p.c);
+      d.innerHTML = '<h4>' + p.n + '</h4><p class="small">' + p.d + '</p>' +
+        '<p class="small" style="margin-top:5px;color:var(--faint)"><strong>Format:</strong> ' +
+        fmts.join(", ") + '</p>';
+      g.appendChild(d);
     });
   }
 
-  function clearFilters(){
-    activeCh = {}; activePi = {};
-    var all = document.querySelectorAll(".fchip");
-    for(var i=0;i<all.length;i++){ all[i].setAttribute("aria-pressed","false"); }
-    render();
+  // ---------- KPIs ----------
+  function drawKpis(){
+    var per = {blog:0, li:0, ig:0, fb:0}, named = 0;
+    ALL.forEach(function(it){ per[it.c]++; if(!it.r) named++; });
+    var tiles = [
+      {l:"Pieces in 2027", v:ALL.length, s:named + " named &middot; " + (ALL.length - named) + " recurring slots"},
+      {l:"Blog articles", v:per.blog, s:"Tuesdays", c:"var(--ch-blog)"},
+      {l:"LinkedIn posts", v:per.li, s:"Tue, Wed, Thu", c:"var(--ch-li)"},
+      {l:"Instagram posts", v:per.ig, s:"Mon, Thu", c:"var(--ch-ig)"},
+      {l:"Facebook posts", v:per.fb, s:"Wed, Fri", c:"var(--ch-fb)"},
+      {l:"Content pillars", v:6, s:"all six every month but October"}
+    ];
+    var h = "";
+    tiles.forEach(function(t){
+      h += '<div class="kpi"><span class="lbl">' + t.l + '</span><span class="val"' +
+        (t.c ? ' style="color:' + t.c + '"' : '') + '>' + t.v + '</span><span class="sub">' + t.s + '</span></div>';
+    });
+    el("kpis").innerHTML = h;
+    el("hl").textContent = ALL.length + " pieces, placed on a real 2027 date";
   }
 
-  // ---------- render ----------
-  function esc(s){ return s; } // titles are authored here, already entity-safe
+  // ---------- event chip ----------
+  function evBtn(it){
+    var b = document.createElement("button");
+    b.type = "button";
+    b.className = "ev" + (it.r ? " is-rec" : "") + (ok(it) ? "" : " dim") + (selId === it.id ? " is-sel" : "");
+    b.style.setProperty("--ec", "var(--ch-" + it.c + ")");
+    b.title = it.t.replace(/&mdash;/g, "-").replace(/&rsquo;/g, "'");
+    b.innerHTML = '<span class="et">' + it.t + '</span>' +
+                  '<span class="ep">' + PILLARS[it.p].n + ' &middot; ' + SV[it.s] + '</span>';
+    b.addEventListener("click", function(){ select(it); });
+    return b;
+  }
 
-  function postRow(it){
-    var row = document.createElement("div");
-    row.className = "post";
-    var txt = document.createElement("div");
-    txt.className = "pt";
-    var t = document.createElement("div");
-    t.innerHTML = it.t;
-    var meta = document.createElement("div");
-    meta.className = "pm";
-    meta.innerHTML = '<span class="fmt">' + it.f + '</span><span>' + PI[it.p] + '</span>';
-    txt.appendChild(t); txt.appendChild(meta);
-    row.appendChild(txt);
+  // ---------- detail ----------
+  var MN = ["January","February","March","April","May","June","July","August","September","October","November","December"];
+  var DN = ["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"];
+
+  function select(it){
+    selId = it.id;
+    var d = el("detail");
+    var dt = it.date;
+    var when = DN[dt.getUTCDay()] + ", " + dt.getUTCDate() + " " + MN[dt.getUTCMonth()] + " " + YEAR;
+    var f = [
+      ["Publish date", when],
+      ["Channel", '<span class="sw" style="background:var(--ch-' + it.c + ')"></span>' + CH[it.c]],
+      ["Content pillar", '<span class="sw" style="background:' + PILLARS[it.p].c + '"></span>' + PILLARS[it.p].n],
+      ["Service pushed", SV[it.s]],
+      ["Format", it.f],
+      ["Funnel stage", it.fn],
+      ["Status", it.r ? "Recurring slot &mdash; headline to be written" : "Named and written"],
+      ["Owner", '<span style="color:var(--faint)">Unassigned</span>']
+    ];
+    var h = '<div class="dh"><div class="dt">' + it.t + '</div>' +
+      (it.a ? '<span class="pill">needs approval</span>' : '') +
+      '<button class="dclose" type="button" id="dclose">Close</button></div><div class="dfields">';
+    f.forEach(function(x){
+      h += '<div class="dfield"><div class="k">' + x[0] + '</div><div class="v">' + x[1] + '</div></div>';
+    });
+    h += '</div>';
     if(it.a){
-      var pill = document.createElement("span");
-      pill.className = "pill";
-      pill.textContent = "needs approval";
-      row.appendChild(pill);
+      h += '<p class="small" style="color:var(--warn)">This piece names a client result. It cannot publish until T-ROC approves the use of that name &mdash; the same gate the ELT deck applies to the Verizon case study.</p>';
     }
-    return row;
+    d.innerHTML = h;
+    d.hidden = false;
+    el("dclose").addEventListener("click", function(){ d.hidden = true; selId = null; draw(); });
+    draw();
   }
 
-  function render(){
-    monthsEl.innerHTML = "";
-    var shownItems = 0, shownMonths = 0;
+  // ---------- draw ----------
+  function draw(){
+    var root = el("cal");
+    root.innerHTML = "";
+    var shown = 0;
 
-    MONTHS.forEach(function(mo){
-      var vis = mo.items.filter(matches);
+    SCHEDULE.forEach(function(S){
+      var mo = S.mo;
+      var vis = [];
+      S.days.forEach(function(c){ if(c.items){ c.items.forEach(function(i){ if(ok(i)) vis.push(i); }); } });
+      shown += vis.length;
+
       var card = document.createElement("article");
-      card.className = "mon" + (vis.length ? "" : " is-empty");
-      if(openSet[mo.k]) card.className += " is-open";
+      card.className = "mon";
 
-      // header button
-      var top = document.createElement("button");
-      top.type = "button";
-      top.className = "mon-top";
-      top.setAttribute("aria-expanded", openSet[mo.k] ? "true" : "false");
-
-      var head = document.createElement("div");
-      head.className = "mon-head";
-      head.innerHTML = '<span class="mon-name">' + mo.m + '</span>' +
-                       '<span class="mon-shows">' + mo.shows + '</span>' +
-                       '<span class="mon-caret">&#9656;</span>';
-      var th = document.createElement("div");
-      th.className = "mon-theme"; th.innerHTML = mo.theme;
-      var wh = document.createElement("div");
-      wh.className = "mon-why"; wh.innerHTML = mo.why;
-
-      var bars = document.createElement("div");
-      bars.className = "bars";
-      CHORDER.forEach(function(k){
-        var n = vis.filter(function(x){ return x.c === k; }).length;
-        var sp = document.createElement("span");
-        sp.className = "bar b-" + k + (n ? "" : " is-dim");
-        sp.innerHTML = '<span class="dot"></span>' + CADENCE[k] + ' ' + CH[k].n;
-        bars.appendChild(sp);
+      // header
+      var hd = document.createElement("div");
+      hd.className = "mon-hd";
+      var pills = "";
+      PLORDER.forEach(function(pk){
+        var on = vis.some(function(i){ return i.p === pk; });
+        pills += '<span class="pb' + (on ? "" : " off") + '" style="color:' + PILLARS[pk].c +
+          ';background:' + PILLARS[pk].c + '1a;border-color:' + PILLARS[pk].c + '">' + PILLARS[pk].n + '</span>';
       });
+      hd.innerHTML =
+        '<span class="mname">' + mo.m + ' ' + YEAR + '</span>' +
+        '<span class="mtheme">' + mo.theme + '</span>' +
+        '<span class="mfocus">Focus: ' + SV[mo.focus] + '</span>' +
+        '<span class="mshow">' + mo.shows + '</span>' +
+        '<span class="mwhy">' + mo.why + '</span>' +
+        '<span class="pillbar">' + pills + '</span>';
+      card.appendChild(hd);
 
-      top.appendChild(head); top.appendChild(th); top.appendChild(wh); top.appendChild(bars);
-      top.addEventListener("click", function(){
-        openSet[mo.k] = !openSet[mo.k];
-        render();
-      });
-      card.appendChild(top);
-
-      // body
-      var body = document.createElement("div");
-      body.className = "mon-body";
-      CHORDER.forEach(function(k){
-        var list = vis.filter(function(x){ return x.c === k; });
-        if(!list.length) return;
-        var h = document.createElement("div");
-        h.className = "ch-head h-" + k;
-        h.innerHTML = '<span class="dot"></span>' + CH[k].n +
-          '<span class="cnt">' + list.length + ' named &middot; ' + CADENCE[k] + ' planned</span>';
-        body.appendChild(h);
-        list.forEach(function(it){ body.appendChild(postRow(it)); });
-        var extra = CADENCE[k] - list.length;
-        if(extra > 0){
-          var r = document.createElement("div");
-          r.className = "recur";
-          r.innerHTML = '+ ' + extra + ' recurring ' + (extra === 1 ? 'post' : 'posts') +
-            ' from the format library &mdash; answer cards, field notes, by-the-numbers and careers, rotated weekly.';
-          body.appendChild(r);
-        }
-      });
-      card.appendChild(body);
-
-      monthsEl.appendChild(card);
-      if(vis.length){ shownMonths++; shownItems += vis.length; }
+      if(view === "cal"){
+        var grid = document.createElement("div");
+        grid.className = "cal";
+        ["Mon","Tue","Wed","Thu","Fri","Sat","Sun"].forEach(function(w){
+          var h = document.createElement("div"); h.className = "wd"; h.textContent = w; grid.appendChild(h);
+        });
+        S.days.forEach(function(c){
+          var cell = document.createElement("div");
+          if(c.pad){ cell.className = "cell pad"; grid.appendChild(cell); return; }
+          cell.className = "cell" + (c.we ? " we" : "") + (c.tent ? " tent" : "") + (c.hol ? " hol" : "");
+          var dn = document.createElement("div");
+          dn.className = "dn";
+          dn.innerHTML = c.d + (c.tent ? ' <span style="font-weight:700">' + mo.tent.label + '</span>' : '');
+          if(c.hol){ dn.innerHTML += ' <span class="holn">' + c.hol + '</span>'; }
+          cell.appendChild(dn);
+          c.items.forEach(function(i){ cell.appendChild(evBtn(i)); });
+          grid.appendChild(cell);
+        });
+        card.appendChild(grid);
+      } else {
+        var lst = document.createElement("div");
+        lst.className = "lst";
+        S.days.forEach(function(c){
+          if(!c.items) return;
+          c.items.forEach(function(i){
+            if(!ok(i)) return;
+            var r = document.createElement("div");
+            r.className = "lrow" + (i.r ? " is-rec" : "");
+            r.innerHTML =
+              '<div class="ld">' + ["Sun","Mon","Tue","Wed","Thu","Fri","Sat"][c.wd] + ' ' + c.d + '</div>' +
+              '<div><div class="lt"><span class="sw" style="background:var(--ch-' + i.c + ')"></span>' + i.t + '</div>' +
+              '<div class="lm"><span>' + CH[i.c] + '</span><span>' + PILLARS[i.p].n + '</span><span>' +
+              SV[i.s] + '</span><span>' + i.f + '</span><span>' + i.fn + '</span></div></div>' +
+              '<div>' + (i.a ? '<span class="pill">needs approval</span>' : '') + '</div>';
+            r.addEventListener("click", function(){ select(i); });
+            lst.appendChild(r);
+          });
+        });
+        card.appendChild(lst);
+      }
+      root.appendChild(card);
     });
 
-    var total = 0;
-    MONTHS.forEach(function(m){ total += m.items.length; });
-    statusEl.innerHTML = "<b>" + shownItems + "</b> of " + total + " named pieces &middot; <b>" +
-      shownMonths + "</b> of 12 months";
-    noresEl.hidden = shownItems > 0;
+    el("status").innerHTML = "<b>" + shown + "</b> of " + ALL.length + " pieces shown";
   }
 
-  var openSet = {};
-
-  function buildFormats(){
-    var g = document.getElementById("fmts");
-    FORMATS.forEach(function(f){
-      var c = document.createElement("div");
-      c.className = "fmt-card";
-      var tags = f.ch.map(function(k){
-        return '<span class="tag t-' + k + '">' + CH[k].n + '</span>';
-      }).join("");
-      c.innerHTML = '<h4>' + f.n + '</h4><p class="small">' + f.d + '</p>' +
-                    '<div class="ch-tags">' + tags + '</div>';
-      g.appendChild(c);
-    });
-  }
-
-  document.getElementById("btn-all").addEventListener("click", function(){
-    MONTHS.forEach(function(m){ openSet[m.k] = true; }); render();
+  el("v-cal").addEventListener("click", function(){
+    view = "cal"; this.setAttribute("aria-pressed","true");
+    el("v-lst").setAttribute("aria-pressed","false"); draw();
   });
-  document.getElementById("btn-none").addEventListener("click", function(){
-    openSet = {}; render();
+  el("v-lst").addEventListener("click", function(){
+    view = "lst"; this.setAttribute("aria-pressed","true");
+    el("v-cal").setAttribute("aria-pressed","false"); draw();
   });
-  document.getElementById("btn-reset").addEventListener("click", clearFilters);
-  document.getElementById("btn-reset2").addEventListener("click", clearFilters);
+  el("btn-reset").addEventListener("click", clearF);
 
+  build();
   buildFilters();
-  buildFormats();
-  render();
+  drawTax();
+  drawKpis();
+  draw();
 })();
 </script>
 </body>
